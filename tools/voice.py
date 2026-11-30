@@ -17,7 +17,7 @@ for lf in sorted(glob.glob('voice/*/lines.json')):
     durs = {}
     for l in lines:
         body = json.dumps({'text': l.get('say', l['text']), 'model_id': model, 'voice_settings': settings}).encode()
-        req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_192',
+        req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=mp3_44100_128',
                                      data=body, headers={'xi-api-key': KEY, 'Content-Type': 'application/json'})
         for attempt in range(3):
             try:
