@@ -1,7 +1,7 @@
 name: voice
 on:
   push:
-    paths: ['voice/**/lines.json']
+    paths: ['voice/**/lines.json', 'voice/_list']
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,6 +13,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+      - run: python3 tools/list_voices.py
+        env:
+          ELEVEN_KEY: ${{ secrets.ELEVENLABS_API_KEYY }}
       - run: python3 tools/voice.py
         env:
           ELEVEN_KEY: ${{ secrets.ELEVENLABS_API_KEYY }}
