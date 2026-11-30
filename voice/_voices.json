@@ -1,0 +1,125 @@
+{
+ "voices": [
+  {
+   "name": "Roger - Laid-Back, Casual, Resonant",
+   "id": "CwhRBWXzGAHq8TQ4Fs17",
+   "category": "premade"
+  },
+  {
+   "name": "Sarah - Mature, Reassuring, Confident",
+   "id": "EXAVITQu4vr4xnSDxMaL",
+   "category": "premade"
+  },
+  {
+   "name": "Laura - Enthusiast, Quirky Attitude",
+   "id": "FGY2WhTYpPnrIDTdsKH5",
+   "category": "premade"
+  },
+  {
+   "name": "Charlie - Deep, Confident, Energetic",
+   "id": "IKne3meq5aSn9XLyUdCD",
+   "category": "premade"
+  },
+  {
+   "name": "George - Warm, Captivating Storyteller",
+   "id": "JBFqnCBsd6RMkjVDRZzb",
+   "category": "premade"
+  },
+  {
+   "name": "Callum - Husky Trickster",
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "category": "premade"
+  },
+  {
+   "name": "River - Relaxed, Neutral, Informative",
+   "id": "SAz9YHcvj6GT2YYXdXww",
+   "category": "premade"
+  },
+  {
+   "name": "Harry - Fierce Warrior",
+   "id": "SOYHLrjzK2X1ezoPC6cr",
+   "category": "premade"
+  },
+  {
+   "name": "Liam - Energetic, Social Media Creator",
+   "id": "TX3LPaxmHKxFdv7VOQHJ",
+   "category": "premade"
+  },
+  {
+   "name": "Alice - Clear, Engaging Educator",
+   "id": "Xb7hH8MSUJpSbSDYk0k2",
+   "category": "premade"
+  },
+  {
+   "name": "Matilda - Knowledgable, Professional",
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "category": "premade"
+  },
+  {
+   "name": "Will - Relaxed Optimist",
+   "id": "bIHbv24MWmeRgasZH58o",
+   "category": "premade"
+  },
+  {
+   "name": "Jessica - Playful, Bright, Warm",
+   "id": "cgSgspJ2msm6clMCkdW9",
+   "category": "premade"
+  },
+  {
+   "name": "Eric - Smooth, Trustworthy",
+   "id": "cjVigY5qzO86Huf0OWal",
+   "category": "premade"
+  },
+  {
+   "name": "Bella - Professional, Bright, Warm",
+   "id": "hpp4J3VqNfWAUOO0d1Us",
+   "category": "premade"
+  },
+  {
+   "name": "Chris - Charming, Down-to-Earth",
+   "id": "iP95p4xoKVk53GoZ742B",
+   "category": "premade"
+  },
+  {
+   "name": "Brian - Deep, Resonant and Comforting",
+   "id": "nPczCjzI2devNBz1zQrb",
+   "category": "premade"
+  },
+  {
+   "name": "Daniel - Steady Broadcaster",
+   "id": "onwK4e9ZLuTAKqWW03F9",
+   "category": "premade"
+  },
+  {
+   "name": "Lily - Velvety Actress",
+   "id": "pFZP5JQG7iQjIQuC4Bku",
+   "category": "premade"
+  },
+  {
+   "name": "Adam - Dominant, Firm",
+   "id": "pNInz6obpgDQGcFmaJgB",
+   "category": "premade"
+  },
+  {
+   "name": "Bill - Wise, Mature, Balanced",
+   "id": "pqHfZKP75CvOlQylNhV4",
+   "category": "premade"
+  },
+  {
+   "name": "Haytham - Dramatic and Narrative",
+   "id": "wxweiHvoC2r2jFM7mS8b",
+   "category": "professional"
+  },
+  {
+   "name": "Daniel - Warm, Confident & Compelling",
+   "id": "8GmsjNWRZ3Rk8VmRpvBZ",
+   "category": "professional"
+  }
+ ],
+ "plan": {
+  "tier": "starter",
+  "character_count": 0,
+  "character_limit": 32653,
+  "status": "active"
+ }
+}
