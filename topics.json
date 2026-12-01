@@ -1,0 +1,215 @@
+{
+ "note": "Topic queue for the Peekside daily video. The daily task takes the first 'pending' item (lowest 'priority' first, then list order) and marks it 'done' with the date. The weekly review may add, reorder (priority) or drop items.",
+ "topics": [
+  {
+   "id": 1,
+   "hook": "This is how your dog really sees you",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-11-30"
+  },
+  {
+   "id": 2,
+   "hook": "What happens to your body when you crack your knuckles?",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 3,
+   "hook": "Never do this if your brakes fail on the highway",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 4,
+   "hook": "Why you should never hold in a sneeze",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 5,
+   "hook": "Why your cat's eyes glow in the dark",
+   "pillar": "pets",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 6,
+   "hook": "What really happens when you get a brain freeze",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 7,
+   "hook": "Where does the fat go when you lose weight?",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 8,
+   "hook": "What happens if you swallow chewing gum?",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 9,
+   "hook": "How a car airbag inflates faster than you can blink",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 10,
+   "hook": "Your brain cleans itself while you sleep \u2014 here's how",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 11,
+   "hook": "What a dog's nose smells that you can't",
+   "pillar": "pets",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 12,
+   "hook": "Why you should never use your phone while it charges in bed",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 13,
+   "hook": "What happens inside your mouth when you get a cavity",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 14,
+   "hook": "Why you get goosebumps",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 15,
+   "hook": "What happens if you get locked in a hot car",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 16,
+   "hook": "Why cats always land on their feet",
+   "pillar": "pets",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 17,
+   "hook": "How laser hair removal actually works",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 18,
+   "hook": "How a mosquito finds you in a dark room",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 19,
+   "hook": "What a blood donation does inside your body",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 20,
+   "hook": "What happens to your body when you drink an energy drink",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 21,
+   "hook": "Why you should never jump into a lake on a hot day",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 22,
+   "hook": "How a cloud weighs as much as elephants and still floats",
+   "pillar": "world",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 23,
+   "hook": "Why your stomach growls",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 24,
+   "hook": "What your parrot's brain does when it talks",
+   "pillar": "pets",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 25,
+   "hook": "How a microwave heats food from the inside",
+   "pillar": "world",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 26,
+   "hook": "What happens when lightning hits a plane",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 27,
+   "hook": "Why you remember your dreams only sometimes",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 28,
+   "hook": "How a fish breathes underwater",
+   "pillar": "pets",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 29,
+   "hook": "What happens inside an elevator when the cable snaps",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null
+  },
+  {
+   "id": 30,
+   "hook": "What actually happens inside you during a C-section?",
+   "pillar": "body",
+   "status": "pending",
+   "published": null
+  }
+ ]
+}
