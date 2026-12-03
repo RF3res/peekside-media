@@ -2,6 +2,24 @@
  "note": "Topic queue for the Peekside daily video. The daily task takes the first 'pending' item (lowest 'priority' first, then list order) and marks it 'done' with the date. The weekly review may add, reorder (priority) or drop items.",
  "topics": [
   {
+   "id": 31,
+   "hook": "What actually happens to your muscles the day after the gym",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 1,
+   "note": "TikTok trending: gym training (35.7M). Owner picked it. Mechanism: delayed onset muscle soreness (DOMS), micro-tears, repair; avoid the lactic-acid myth, no treatment advice."
+  },
+  {
+   "id": 32,
+   "hook": "How a spoon cancels the shaking in your hand",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 5,
+   "note": "TikTok trending: tremor spoon (+1000%). Mechanism only: sensors + motors move opposite to the tremor; no medical/treatment advice, no brand names."
+  },
+  {
    "id": 1,
    "hook": "This is how your dog really sees you",
    "pillar": "pets",
