@@ -26,8 +26,8 @@
    "id": 4,
    "hook": "Why you should never hold in a sneeze",
    "pillar": "body",
-   "status": "pending",
-   "published": null
+   "status": "done",
+   "published": "2026-12-03"
   },
   {
    "id": 5,
@@ -66,7 +66,7 @@
   },
   {
    "id": 10,
-   "hook": "Your brain cleans itself while you sleep \u2014 here's how",
+   "hook": "Your brain cleans itself while you sleep — here's how",
    "pillar": "body",
    "status": "pending",
    "published": null
