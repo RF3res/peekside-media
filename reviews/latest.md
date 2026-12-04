@@ -5,19 +5,20 @@ Window: 2026-11-27 → 2026-12-04 (Metricool brand 8475762). The account started
 
 ## 1. The week in numbers
 
-| Video (hook) | Pillar · hook type · length | IG views / reach | IG avg watch (% of video) | IG 3s view rate / skip | FB views | FB avg watch | TikTok views | Likes / comments / shares / saves |
-|---|---|---|---|---|---|---|---|---|
-| dog-vision — "Your dog has never seen a red ball." | pets · claim · 60.0s | 171 / 154 | 13.2s (22%) | 56.9% / 43.1% | not posted to FB | – | 0 | IG 3 likes · 0 · 0 · 0 |
-| knuckle-crack — "That pop in your knuckles? It's not your bones." | body · myth-bust claim · 46.1s | 145 / 124 | 12.3s (27%) | 56.1% / 43.9% | 210 | 3s | 1 | 0 · 0 · 0 · 0 |
-| brake-failure — "Brakes die on the highway? Never touch the key." | danger · "never do this" · 38.1s | 132 / 107 | 11.9s (31%) | 43.4% / 56.6% | 209 | 4s | **482** | FB 1 like, TT 1 like · 0 · 0 · 0 |
-| hold-sneeze — "Never hold in a sneeze like this." | body · "never" · 38.5s | not synced yet | – | – | not synced yet | – | 16 (<1 day) | 0 |
-| muscle-soreness — "Leg day pain isn't lactic acid." | body · myth-bust · 43.5s | scheduled 2026-12-05 02:00 SGT (TikTok = draft) | | | | | | |
+| Video (hook) | Pillar · hook type · length | **YouTube views** | IG views / reach | IG avg watch (% of video) | IG 3s view rate / skip | FB views | FB avg watch | TikTok views | Likes / comments / shares / saves |
+|---|---|---|---|---|---|---|---|---|---|
+| dog-vision — "Your dog has never seen a red ball." | pets · claim · 60.0s | **1.0K** | 171 / 154 | 13.2s (22%) | 56.9% / 43.1% | not posted to FB | – | 0 | IG 3 likes · 0 · 0 · 0 |
+| knuckle-crack — "That pop in your knuckles? It's not your bones." | body · myth-bust claim · 46.1s | **1.2K** | 145 / 124 | 12.3s (27%) | 56.1% / 43.9% | 210 | 3s | 1 | 0 · 0 · 0 · 0 |
+| brake-failure — "Brakes die on the highway? Never touch the key." | danger · "never do this" · 38.1s | **1.1K** | 132 / 107 | 11.9s (31%) | 43.4% / 56.6% | 209 | 4s | **482** | FB 1 like, TT 1 like · 0 · 0 · 0 |
+| hold-sneeze — "Never hold in a sneeze like this." | body · "never" · 38.5s | 236 (~1 day) | not synced yet | – | – | not synced yet | – | 16 (<1 day) | 0 |
+| muscle-soreness — "Leg day pain isn't lactic acid." | body · myth-bust · 43.5s | – | scheduled 2026-12-05 02:00 SGT (TikTok = draft) | | | | | | |
 
-Totals (measured): ~1,600 views (IG 448, FB 623, TikTok 537). **Zero comments, zero shares, zero saves anywhere.**
-Followers: IG 0, FB 0, TikTok 0 new in Metricool; YouTube 5 subscribers.
+Totals: **~5,100 views** — YouTube ~3,540 (from the owner's YouTube app screenshot, 2026-12-04), FB 623, TikTok 537, IG 448. **YouTube Shorts is the main distributor (~70% of all views).**
+Per video, all networks: brake-failure ~1,920 · knuckle-crack ~1,560 · dog-vision ~1,375 · hold-sneeze ~250 after one day. **Zero comments, zero shares, zero saves anywhere.**
+Followers: IG 0, FB 0, TikTok 0 new in Metricool; YouTube 4 subscribers (channel page; Metricool said 5).
 
 Not available / gaps:
-- **YouTube per-video views, watch time, likes, shares: Metricool returned empty** for every Short (published and "all videos" connectors). Only channel subscribers (5) came through.
+- **YouTube per-video data: Metricool returned empty.** Views above come from the owner's screenshot; YouTube watch time / swipe-away rate / likes still unknown (YouTube Studio > Analytics has them).
 - Facebook reach per reel = 0 in Metricool (not reported); FB saves/shares not exposed for reels.
 - TikTok reach, full-watch rate, average watch time and traffic source (For You / search) = not returned for this account yet.
 - IG "retention" field not returned; used average watch time ÷ duration instead.
@@ -28,8 +29,9 @@ Not available / gaps:
 - **People leave at ~12 seconds no matter how long the video is.** IG average watch was 11.9–13.2s on 38–60s videos. So the 60s dog video was 78% unwatched; the 38s brake video kept the best share (31%). Shorter wins on % watched, which is what the algorithm sees.
 - **The first 3 seconds lose half the audience.** IG skip rate 43–57%. Brake-failure had the worst IG skip (56.6%) — its opening is a question + abstract highway scene; dog and knuckle opened on a concrete, surprising image and held better (~43%).
 - **Facebook is basically a swipe-past:** 3–4s average watch on ~200 views each. FB is serving the reels but nobody stops. The first frame on FB must already be the hook image with motion, not a title.
-- **Best video: brake-failure** (~823 measured views, 482 on TikTok — the only TikTok that got distributed). "Never do this" + real-world danger + shortest length. Likely reason: high-stakes, useful, and TikTok pushed it beyond the first batch.
-- **Weakest: knuckle-crack / dog-vision on TikTok** (0–1 views). These are TikTok distribution failures, not just content: the first two TikToks got essentially no first-batch delivery (new account, possibly the 60s length or first-post throttling). Watch whether sneeze (16 views at <1 day) recovers.
+- **Best video: brake-failure** (~1,920 views: YouTube 1.1K, TikTok 482 — the only TikTok that got distributed). "Never do this" + real-world danger + shortest length.
+- **YouTube is where the reach is:** each of the first three Shorts got 1.0–1.2K views there vs 130–210 on IG/FB. Strongest YouTube Short was knuckle-crack (1.2K) — a myth-bust claim ("isn't bone") on the cover. The three are within 20% of each other, so no hook type clearly wins on YouTube yet.
+- **Weak spot is TikTok, not a video:** knuckle-crack and dog-vision got 0–1 TikTok views even though both did 1K+ on YouTube. So it's TikTok distribution, not the content: the first two TikToks got essentially no first-batch delivery (new account, possibly the 60s length or first-post throttling). Watch whether sneeze (16 views at <1 day) recovers.
 - **Pets did best on Instagram** (dog: highest views, reach, watch time and the only likes). One data point.
 - **Engagement is zero.** No comments despite question CTAs in the caption. The questions are open-ended ("How often?") — too much effort to answer.
 
@@ -84,4 +86,4 @@ Dropped: C-section (sensitive, low broad curiosity), laser hair removal (niche, 
 - Did 28–35s videos raise IG avg-watch % above 31% and lower 3s skip below 43%?
 - Did binary-choice CTAs produce any comments?
 - TikTok: is distribution recovering after brake-failure (482)?
-- Get YouTube Shorts per-video stats from YouTube Studio if Metricool keeps returning empty.
+- YouTube per-video views still need the owner's screenshot (Metricool empty; YouTube not connected in Windsor). Ask for YouTube Studio > Shorts: views + "stayed to watch" %.
