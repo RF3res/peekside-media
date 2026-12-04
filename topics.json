@@ -1,233 +1,362 @@
 {
- "note": "Topic queue for the Peekside daily video. The daily task takes the first 'pending' item (lowest 'priority' first, then list order) and marks it 'done' with the date. The weekly review may add, reorder (priority) or drop items.",
- "topics": [
-  {
-   "id": 31,
-   "hook": "What actually happens to your muscles the day after the gym",
-   "pillar": "body",
-   "status": "done",
-   "published": "2026-12-04",
-   "priority": 1,
-   "note": "TikTok trending: gym training (35.7M). Owner picked it. Mechanism: delayed onset muscle soreness (DOMS), micro-tears, repair; avoid the lactic-acid myth, no treatment advice."
-  },
-  {
-   "id": 32,
-   "hook": "How a spoon cancels the shaking in your hand",
-   "pillar": "body",
-   "status": "pending",
-   "published": null,
-   "priority": 5,
-   "note": "TikTok trending: tremor spoon (+1000%). Mechanism only: sensors + motors move opposite to the tremor; no medical/treatment advice, no brand names."
-  },
-  {
-   "id": 1,
-   "hook": "This is how your dog really sees you",
-   "pillar": "pets",
-   "status": "done",
-   "published": "2026-11-30"
-  },
-  {
-   "id": 2,
-   "hook": "What happens to your body when you crack your knuckles?",
-   "pillar": "body",
-   "status": "done",
-   "published": "2026-12-01"
-  },
-  {
-   "id": 3,
-   "hook": "Never do this if your brakes fail on the highway",
-   "pillar": "danger",
-   "status": "done",
-   "published": "2026-12-02"
-  },
-  {
-   "id": 4,
-   "hook": "Why you should never hold in a sneeze",
-   "pillar": "body",
-   "status": "done",
-   "published": "2026-12-03"
-  },
-  {
-   "id": 5,
-   "hook": "Why your cat's eyes glow in the dark",
-   "pillar": "pets",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 6,
-   "hook": "What really happens when you get a brain freeze",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 7,
-   "hook": "Where does the fat go when you lose weight?",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 8,
-   "hook": "What happens if you swallow chewing gum?",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 9,
-   "hook": "How a car airbag inflates faster than you can blink",
-   "pillar": "danger",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 10,
-   "hook": "Your brain cleans itself while you sleep — here's how",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 11,
-   "hook": "What a dog's nose smells that you can't",
-   "pillar": "pets",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 12,
-   "hook": "Why you should never use your phone while it charges in bed",
-   "pillar": "danger",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 13,
-   "hook": "What happens inside your mouth when you get a cavity",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 14,
-   "hook": "Why you get goosebumps",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 15,
-   "hook": "What happens if you get locked in a hot car",
-   "pillar": "danger",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 16,
-   "hook": "Why cats always land on their feet",
-   "pillar": "pets",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 17,
-   "hook": "How laser hair removal actually works",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 18,
-   "hook": "How a mosquito finds you in a dark room",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 19,
-   "hook": "What a blood donation does inside your body",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 20,
-   "hook": "What happens to your body when you drink an energy drink",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 21,
-   "hook": "Why you should never jump into a lake on a hot day",
-   "pillar": "danger",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 22,
-   "hook": "How a cloud weighs as much as elephants and still floats",
-   "pillar": "world",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 23,
-   "hook": "Why your stomach growls",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 24,
-   "hook": "What your parrot's brain does when it talks",
-   "pillar": "pets",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 25,
-   "hook": "How a microwave heats food from the inside",
-   "pillar": "world",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 26,
-   "hook": "What happens when lightning hits a plane",
-   "pillar": "danger",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 27,
-   "hook": "Why you remember your dreams only sometimes",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 28,
-   "hook": "How a fish breathes underwater",
-   "pillar": "pets",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 29,
-   "hook": "What happens inside an elevator when the cable snaps",
-   "pillar": "danger",
-   "status": "pending",
-   "published": null
-  },
-  {
-   "id": 30,
-   "hook": "What actually happens inside you during a C-section?",
-   "pillar": "body",
-   "status": "pending",
-   "published": null
-  }
- ]
+  "note": "Topic queue for the Peekside daily video. The daily task takes the first 'pending' item (lowest 'priority' first, then list order) and marks it 'done' with the date. The weekly review may add, reorder (priority) or drop items.",
+  "topics": [
+    {
+      "id": 31,
+      "hook": "What actually happens to your muscles the day after the gym",
+      "pillar": "body",
+      "status": "done",
+      "published": "2026-12-04",
+      "priority": 1,
+      "note": "TikTok trending: gym training (35.7M). Owner picked it. Mechanism: delayed onset muscle soreness (DOMS), micro-tears, repair; avoid the lactic-acid myth, no treatment advice."
+    },
+    {
+      "id": 32,
+      "hook": "How a spoon cancels the shaking in your hand",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 10,
+      "note": "TikTok trending: tremor spoon (+1000%). Mechanism only: sensors + motors move opposite to the tremor; no medical/treatment advice, no brand names."
+    },
+    {
+      "id": 1,
+      "hook": "This is how your dog really sees you",
+      "pillar": "pets",
+      "status": "done",
+      "published": "2026-11-30"
+    },
+    {
+      "id": 2,
+      "hook": "What happens to your body when you crack your knuckles?",
+      "pillar": "body",
+      "status": "done",
+      "published": "2026-12-01"
+    },
+    {
+      "id": 3,
+      "hook": "Never do this if your brakes fail on the highway",
+      "pillar": "danger",
+      "status": "done",
+      "published": "2026-12-02"
+    },
+    {
+      "id": 4,
+      "hook": "Why you should never hold in a sneeze",
+      "pillar": "body",
+      "status": "done",
+      "published": "2026-12-03"
+    },
+    {
+      "id": 5,
+      "hook": "Why your cat's eyes glow in the dark",
+      "pillar": "pets",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 6,
+      "hook": "What really happens when you get a brain freeze",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 7,
+      "hook": "Where does the fat go when you lose weight?",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 8,
+      "hook": "What happens if you swallow chewing gum?",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 9,
+      "hook": "How a car airbag inflates faster than you can blink",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 10,
+      "hook": "Your brain cleans itself while you sleep — here's how",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 11,
+      "hook": "What a dog's nose smells that you can't",
+      "pillar": "pets",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 12,
+      "hook": "Why you should never use your phone while it charges in bed",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 13,
+      "hook": "What happens inside your mouth when you get a cavity",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 14,
+      "hook": "Why you get goosebumps",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 15,
+      "hook": "What happens if you get locked in a hot car",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 16,
+      "hook": "Why cats always land on their feet",
+      "pillar": "pets",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 17,
+      "hook": "How laser hair removal actually works",
+      "pillar": "body",
+      "status": "dropped",
+      "published": null,
+      "dropped_reason": "Dropped 2026-12-04: niche and reads like a clinic ad; low relevance to the broad US/UK audience.",
+      "priority": null
+    },
+    {
+      "id": 18,
+      "hook": "How a mosquito finds you in a dark room",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 19,
+      "hook": "What a blood donation does inside your body",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 20,
+      "hook": "What happens to your body when you drink an energy drink",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 21,
+      "hook": "Why you should never jump into a lake on a hot day",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 90,
+      "note": "Deprioritised 2026-12-04: summer topic, revisit in June."
+    },
+    {
+      "id": 22,
+      "hook": "How a cloud weighs as much as elephants and still floats",
+      "pillar": "world",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 23,
+      "hook": "Why your stomach growls",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 24,
+      "hook": "What your parrot's brain does when it talks",
+      "pillar": "pets",
+      "status": "dropped",
+      "published": null,
+      "dropped_reason": "Dropped 2026-12-04: parrots are a small-owner niche in US/UK; dogs/cats far stronger.",
+      "priority": null
+    },
+    {
+      "id": 25,
+      "hook": "How a microwave heats food from the inside",
+      "pillar": "world",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 26,
+      "hook": "What happens when lightning hits a plane",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 27,
+      "hook": "Why you remember your dreams only sometimes",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 28,
+      "hook": "How a fish breathes underwater",
+      "pillar": "pets",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 29,
+      "hook": "What happens inside an elevator when the cable snaps",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 20
+    },
+    {
+      "id": 30,
+      "hook": "What actually happens inside you during a C-section?",
+      "pillar": "body",
+      "status": "dropped",
+      "published": null,
+      "dropped_reason": "Dropped 2026-12-04: sensitive medical topic, low broad curiosity, off-brand for a light explainer page.",
+      "priority": null
+    },
+    {
+      "id": 33,
+      "hook": "Why you should never warm your car in a closed garage",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 5,
+      "hook_line": "Never warm up your car with the garage door shut.",
+      "note": "Winter: US extreme-cold/winter storm warnings (NWS, Dec 2026). Mechanism: carbon monoxide is invisible/odourless, builds fast in enclosed space, binds to blood instead of oxygen. Safety framing only.",
+      "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 34,
+      "hook": "What the flu actually does inside your body",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 3,
+      "hook_line": "The flu isn't what makes you ache. Your body is.",
+      "note": "Timely: record flu hospitalisations in England for time of year (UKHSA wk49, Guardian 3 Dec 2026); early US surge. Mechanism: virus hijacks airway cells, immune signals cause fever/aches. No treatment advice.",
+      "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 35,
+      "hook": "Why grapes are dangerous for dogs",
+      "pillar": "pets",
+      "status": "pending",
+      "published": null,
+      "priority": 9,
+      "hook_line": "One grape can hurt a dog's kidneys. Scientists finally found why.",
+      "note": "Christmas pet hazards (mince pies, raisins). Tartaric acid hypothesis; say 'leading theory'. Tell people to call a vet, no home remedies.",
+      "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 36,
+      "hook": "Why the cold attacks your fingers first",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 7,
+      "hook_line": "In freezing cold, your body gives up your fingers on purpose.",
+      "note": "Winter. Mechanism: blood vessels narrow to protect core temperature; frostbite basics. No treatment steps beyond 'get warm, get help'.",
+      "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 37,
+      "hook": "Why cats purr (it's not just happiness)",
+      "pillar": "pets",
+      "status": "pending",
+      "published": null,
+      "priority": 6,
+      "hook_line": "Your cat isn't always purring because it's happy.",
+      "note": "Evergreen top search: 'why do cats purr' ~650k US/month. Purring when content, stressed or hurt; low-frequency vibration theories (say theory).",
+      "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 38,
+      "hook": "Why yawns are contagious",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 4,
+      "hook_line": "You'll probably yawn before this video ends.",
+      "note": "Evergreen 'why do we yawn'. Built-in retention hook. Contagious yawning theories (empathy/social mirroring) — call them theories.",
+      "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 39,
+      "hook": "What to do when your car hits black ice",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 1,
+      "hook_line": "Hit black ice? Never slam the brakes.",
+      "note": "Follows best performer (brake-failure). Winter driving advice (RAC/NWS). Ease off gas, steer gently where you want to go, don't slam brakes; ABS note. Keep 'never' hook.",
+      "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 40,
+      "hook": "What chocolate does to a dog's heart",
+      "pillar": "pets",
+      "status": "pending",
+      "published": null,
+      "priority": 2,
+      "hook_line": "One chocolate bar can make a dog's heart race for hours.",
+      "note": "Christmas vet warnings. Theobromine: dogs clear it very slowly; dark chocolate worst. Tell people to call a vet; no dose numbers per weight.",
+      "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 41,
+      "hook": "Why snow makes the world go quiet",
+      "pillar": "world",
+      "status": "pending",
+      "published": null,
+      "priority": 8,
+      "hook_line": "Fresh snow actually eats sound.",
+      "note": "Hidden worlds + winter. Snowpack is mostly air pockets that absorb sound waves.",
+      "added": "2026-12-04 weekly review"
+    }
+  ]
 }
