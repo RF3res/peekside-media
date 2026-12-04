@@ -59,6 +59,17 @@ Not available / gaps:
 **TikTok distribution check**
 12. TikTok first two videos got 0–1 views. Make sure each day's TikTok actually goes live (muscle-soreness is saved as a TikTok *draft* in Metricool — if drafts aren't being finished in the TikTok app, the video never reaches anyone), and avoid >45s on TikTok.
 
+**Make it worth sending (shares & saves are 0 — fix that)**
+13. Every video ends with ONE practical takeaway the viewer can use (what to do / what to avoid), said and shown on screen in the last 5 seconds.
+14. Last spoken line names who to send it to, tied to the topic: "Send this to someone who drives in winter." / "Send this to every dog owner you know." Same line as the first line of the post caption, before the yes/no question.
+15. Prefer topics with a real "what to do" payoff (black ice, chocolate & dogs, garage car). Still no medical doses or treatment steps — "call a vet / get help" is the limit.
+
+**YouTube first (≈70% of all views)**
+16. YouTube title = the phrase people would type into search, topic keyword in the first 3 words, ≤60 characters, then #shorts (e.g. "Black Ice: Never Slam The Brakes #shorts", "Chocolate And Dogs: What It Does To Their Heart #shorts").
+17. Make the ending loop: the last line/shot should flow straight back into the first frame, so a replay feels seamless (Shorts counts replays).
+18. Keep captions and key visuals out of the bottom ~20% and the right edge, where YouTube's title and buttons cover the video.
+19. When a choice affects one network more than others (length, pacing, cover text), decide for YouTube Shorts first.
+
 ## 4. Relevance research (what US/UK people are curious about now)
 
 - **Flu:** England has record flu hospitalisations for the time of year (Guardian, 3 Dec 2026; UKHSA week-49 report); US early surge (~4.6M illnesses reported). → "what the flu does inside you".
@@ -86,4 +97,5 @@ Dropped: C-section (sensitive, low broad curiosity), laser hair removal (niche, 
 - Did 28–35s videos raise IG avg-watch % above 31% and lower 3s skip below 43%?
 - Did binary-choice CTAs produce any comments?
 - TikTok: is distribution recovering after brake-failure (482)?
+- Did the "send this to…" ending produce any shares/saves?
 - YouTube per-video views still need the owner's screenshot (Metricool empty; YouTube not connected in Windsor). Ask for YouTube Studio > Shorts: views + "stayed to watch" %.
