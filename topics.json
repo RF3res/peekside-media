@@ -14,10 +14,10 @@
       "id": 32,
       "hook": "How a spoon cancels the shaking in your hand",
       "pillar": "body",
-      "status": "pending",
+      "status": "dropped",
       "published": null,
-      "priority": 10,
-      "note": "TikTok trending: tremor spoon (+1000%). Mechanism only: sensors + motors move opposite to the tremor; no medical/treatment advice, no brand names."
+      "priority": null,
+      "note": "TikTok trending: tremor spoon (+1000%). Mechanism only: sensors + motors move opposite to the tremor; no medical/treatment advice, no brand names. | Dropped 2026-12-11: Niche, product-like and medical-device adjacent."
     },
     {
       "id": 1,
@@ -61,7 +61,7 @@
       "pillar": "body",
       "status": "pending",
       "published": null,
-      "priority": 20
+      "priority": 10
     },
     {
       "id": 7,
@@ -133,7 +133,8 @@
       "pillar": "danger",
       "status": "pending",
       "published": null,
-      "priority": 20
+      "priority": 90,
+      "note": " | 2026-12-11: summer topic, pushed back."
     },
     {
       "id": 16,
@@ -158,7 +159,8 @@
       "pillar": "body",
       "status": "pending",
       "published": null,
-      "priority": 20
+      "priority": 90,
+      "note": " | 2026-12-11: summer topic, pushed back."
     },
     {
       "id": 19,
@@ -214,9 +216,10 @@
       "id": 25,
       "hook": "How a microwave heats food from the inside",
       "pillar": "world",
-      "status": "pending",
+      "status": "dropped",
       "published": null,
-      "priority": 20
+      "priority": null,
+      "note": " | Dropped 2026-12-11: Premise is a myth: microwaves heat the outer layer first, not from the inside."
     },
     {
       "id": 26,
@@ -238,9 +241,10 @@
       "id": 28,
       "hook": "How a fish breathes underwater",
       "pillar": "pets",
-      "status": "pending",
+      "status": "dropped",
       "published": null,
-      "priority": 20
+      "priority": null,
+      "note": " | Dropped 2026-12-11: Low curiosity, no practical takeaway."
     },
     {
       "id": 29,
@@ -283,13 +287,13 @@
     },
     {
       "id": 35,
-      "hook": "Why grapes are dangerous for dogs",
+      "hook": "Why a mince pie can be worse for a dog than chocolate",
       "pillar": "pets",
       "status": "pending",
       "published": null,
-      "priority": 9,
+      "priority": 4,
       "hook_line": "One grape can hurt a dog's kidneys. Scientists finally found why.",
-      "note": "Christmas pet hazards (mince pies, raisins). Tartaric acid hypothesis; say 'leading theory'. Tell people to call a vet, no home remedies.",
+      "note": "Christmas pet hazards (mince pies, raisins). Tartaric acid hypothesis; say 'leading theory'. Tell people to call a vet, no home remedies. | 2026-12-11: reframed around raisins in mince pies/Christmas pudding (BVA hazard list). Hook: 'This Christmas treat can hurt a dog more than chocolate.' No doses; 'call a vet' only.",
       "added": "2026-12-04 weekly review"
     },
     {
@@ -298,9 +302,9 @@
       "pillar": "body",
       "status": "pending",
       "published": null,
-      "priority": 7,
+      "priority": 2,
       "hook_line": "In freezing cold, your body gives up your fingers on purpose.",
-      "note": "Winter. Mechanism: blood vessels narrow to protect core temperature; frostbite basics. No treatment steps beyond 'get warm, get help'.",
+      "note": "Winter. Mechanism: blood vessels narrow to protect core temperature; frostbite basics. No treatment steps beyond 'get warm, get help'. | 2026-12-11: time for the US cold snap (~Dec 17-20). Hook: 'In freezing cold, your body gives up your fingers on purpose.' Frame 1: red hands at a bus stop.",
       "added": "2026-12-04 weekly review"
     },
     {
@@ -309,9 +313,9 @@
       "pillar": "pets",
       "status": "pending",
       "published": null,
-      "priority": 6,
+      "priority": 1,
       "hook_line": "Your cat isn't always purring because it's happy.",
-      "note": "Evergreen top search: 'why do cats purr' ~650k US/month. Purring when content, stressed or hurt; low-frequency vibration theories (say theory).",
+      "note": "Evergreen top search: 'why do cats purr' ~650k US/month. Purring when content, stressed or hurt; low-frequency vibration theories (say theory). | 2026-12-11 review: do first; narration already in voice/2026-12-11-cat-purr (and 12-10). Hook: 'Your cat isn't always purring because it's happy.' Frame 1: cat on a lap.",
       "added": "2026-12-04 weekly review"
     },
     {
@@ -353,10 +357,55 @@
       "pillar": "world",
       "status": "pending",
       "published": null,
-      "priority": 8,
+      "priority": 9,
       "hook_line": "Fresh snow actually eats sound.",
       "note": "Hidden worlds + winter. Snowpack is mostly air pockets that absorb sound waves.",
       "added": "2026-12-04 weekly review"
+    },
+    {
+      "id": 42,
+      "hook": "Why you should never pour hot water on a frozen windshield",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 3,
+      "note": "Added 2026-12-11 review. Hook: 'Never pour hot water on a frozen windshield.' Frame 1: kettle over an iced car. Payoff: thermal shock can crack glass; what to do instead (engine + defrost, scraper). Cold snap ~Dec 17-20."
+    },
+    {
+      "id": 43,
+      "hook": "Why winter static shocks are so strong",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 5,
+      "note": "Added 2026-12-11 review. Hook: 'That door-handle zap is thousands of volts.' Frame 1: finger reaching for a handle. Dry winter air; tip: touch metal with a key first."
+    },
+    {
+      "id": 44,
+      "hook": "Why you should never plug a space heater into a power strip",
+      "pillar": "danger",
+      "status": "pending",
+      "published": null,
+      "priority": 6,
+      "note": "Added 2026-12-11 review. Hook: 'Never plug a space heater into a power strip.' Winter home-fire risk; payoff: plug straight into the wall, keep 3 ft clear."
+    },
+    {
+      "id": 45,
+      "hook": "Why one lily in a vase can kill a cat",
+      "pillar": "pets",
+      "status": "pending",
+      "published": null,
+      "priority": 7,
+      "note": "Added 2026-12-11 review. Hook: 'One lily in a vase can kill a cat.' Frame 1: cat sniffing a Christmas bouquet. Pollen/vase water are enough; payoff: keep lilies out of cat homes, call a vet at once. No doses."
+    },
+    {
+      "id": 46,
+      "hook": "Why you can't tickle yourself",
+      "pillar": "body",
+      "status": "pending",
+      "published": null,
+      "priority": 8,
+      "note": "Added 2026-12-11 review. Participation hook (like the yawn video): 'Try tickling yourself right now. Nothing, right?' Brain predicts your own touch."
     }
   ]
 }
