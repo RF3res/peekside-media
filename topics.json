@@ -366,8 +366,8 @@
       "id": 42,
       "hook": "Why you should never pour hot water on a frozen windshield",
       "pillar": "danger",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2026-12-13",
       "priority": 3,
       "note": "Added 2026-12-11 review. Hook: 'Never pour hot water on a frozen windshield.' Frame 1: kettle over an iced car. Payoff: thermal shock can crack glass; what to do instead (engine + defrost, scraper). Cold snap ~Dec 17-20."
     },
