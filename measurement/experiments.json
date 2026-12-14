@@ -1,0 +1,15 @@
+{
+  "name": "30-day format test",
+  "start": "2026-12-15",
+  "end": "2027-01-13",
+  "rule": "Alternate the arm each upload. Arm A = outside-scene opening. Arm B = 'Never ...' hook series. Arm C = specific either/or caption question. Mixed hooks are the control. Compare each arm only against the same network's median.",
+  "arms": {
+    "A": "Opening frame shows the object outside its usual scene.",
+    "B": "Hook is a 'Never do X' sentence about one concrete situation.",
+    "C": "Caption ends with a specific either/or question.",
+    "control": "Any hook that does not fit A or B. Caption keeps the old format."
+  },
+  "min_uploads_per_arm": 6,
+  "decision_rule": "An arm wins only if it reaches 3x the control median on views and does not lower completion. Report tentative results below 6 uploads per arm.",
+  "results": []
+}

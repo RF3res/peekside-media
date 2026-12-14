@@ -1,0 +1,17 @@
+{
+  "note": "Format registry. A format is a repeatable pattern (hook type + opening frame + length band). Winners are detected at 3x the median of the last 20 uploads on the same network. A format that fails 10, 20 and 30 uploads in a row is marked failed.",
+  "rules": {
+    "winner_multiplier": 3,
+    "winner_window_uploads": 20,
+    "failure_checkpoints": [10, 20, 30],
+    "expansion_videos_after_winner": 5
+  },
+  "formats": [
+    {"id": "outside-scene-opening", "description": "First frame shows the object or animal outside its usual scene.", "status": "testing", "evidence": "Sneeze, black-ice, yawn: lower skip rate on Instagram (sample of 3, tentative)."},
+    {"id": "inside-body-opening", "description": "First frame shows the body part or interior view.", "status": "watch", "evidence": "Lowest retention in the first audit sample."},
+    {"id": "never-x-series", "description": "Hook starts with 'Never ...' and a concrete situation.", "status": "testing", "evidence": "Not yet measured."},
+    {"id": "specific-choice-caption", "description": "Caption ends with one specific either/or question instead of YES/NO.", "status": "testing", "evidence": "YES/NO caption did not lift comments in the first sample."}
+  ],
+  "winners": [],
+  "failed": []
+}
