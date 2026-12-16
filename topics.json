@@ -384,8 +384,8 @@
       "id": 44,
       "hook": "Why you should never plug a space heater into a power strip",
       "pillar": "danger",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2026-12-16",
       "priority": 6,
       "note": "Added 2026-12-11 review. Hook: 'Never plug a space heater into a power strip.' Winter home-fire risk; payoff: plug straight into the wall, keep 3 ft clear."
     },
