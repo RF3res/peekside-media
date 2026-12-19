@@ -1,0 +1,72 @@
+[
+ {
+  "id": "v1",
+  "text": "The turkey isn't making you sleepy.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v2",
+  "text": "Turkey has about as much of that amino acid as chicken.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v3",
+  "text": "That after-dinner slump is called a food coma.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v4",
+  "text": "It usually peaks one to two hours after a meal.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v5",
+  "text": "Large, high-energy meals make it stronger.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v6",
+  "text": "Gut signals and blood sugar changes play a part.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v7",
+  "text": "Your body clock also has a dip in the early afternoon.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v8",
+  "text": "So the nap is about the meal and the clock, not the bird.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v9",
+  "text": "A smaller plate can help if you want to stay awake.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v10",
+  "text": "Often it is the feast itself, plus the afternoon dip.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ }
+]
