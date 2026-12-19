@@ -1,0 +1,65 @@
+[
+ {
+  "id": "v1",
+  "text": "Wet hair won't give you a cold.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v2",
+  "text": "Colds are caused by viruses, not by cold weather.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v3",
+  "text": "Rhinoviruses cause most of them.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v4",
+  "text": "Adults catch two or three colds a year on average.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v5",
+  "text": "Colds are more common in fall and winter, which is why the myth sticks.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v6",
+  "text": "The idea has been around for decades, and it still gets shared.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v7",
+  "text": "Viruses spread from person to person, so they are the thing to watch.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v8",
+  "text": "Drying your hair is about comfort, not colds.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v9",
+  "text": "Blame the virus, not the wet hair.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ }
+]
