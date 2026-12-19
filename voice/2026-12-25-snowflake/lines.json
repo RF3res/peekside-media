@@ -1,0 +1,58 @@
+[
+ {
+  "id": "v1",
+  "text": "Every snowflake starts as a tiny hexagon of ice.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v2",
+  "text": "Water molecules lock together at a fixed angle.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v3",
+  "text": "That angle pushes them into six-sided rings.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v4",
+  "text": "Temperature and humidity decide the shape that grows next.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v5",
+  "text": "Plates, columns and branched arms all grow from that hexagon.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v6",
+  "text": "So the six-fold pattern stays, even in the most branched flake.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v7",
+  "text": "Each flake takes its own trip through the air.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v8",
+  "text": "Next time one lands on your glove, look for the six-sided pattern.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ }
+]
