@@ -1,0 +1,58 @@
+[
+ {
+  "id": "v1",
+  "text": "Salty paws can poison your dog.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v2",
+  "text": "Road salt and ice melt cling to paws after a winter walk.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v3",
+  "text": "If your dog licks them, the chemicals go down with it.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v4",
+  "text": "Ice melt can cause dangerous electrolyte imbalances.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v5",
+  "text": "A small amount of antifreeze can be deadly, and it tastes sweet.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v6",
+  "text": "So wash and dry the paws when you come home.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v7",
+  "text": "Use pet-friendly ice melt, and keep chemicals out of reach.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v8",
+  "text": "If you think your dog swallowed something toxic, call a vet or a poison helpline now.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ }
+]
