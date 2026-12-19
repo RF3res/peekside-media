@@ -1,0 +1,72 @@
+[
+ {
+  "id": "v1",
+  "text": "Try tickling yourself right now. Nothing, right?",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v2",
+  "text": "Your brain predicts the touch before it happens.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v3",
+  "text": "When you move your own hand, the brain knows where it is going.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v4",
+  "text": "So it turns the feeling down. Brain scans show the cerebellum is less active.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v5",
+  "text": "But add even a small delay, and the tickle comes back.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v6",
+  "text": "Someone else's touch surprises the brain. Yours doesn't.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v7",
+  "text": "That surprise is what makes a touch ticklish.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v8",
+  "text": "Your brain is a prediction machine.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v9",
+  "text": "Ask a friend to touch you. Same finger, very different feeling.",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "id": "v10",
+  "text": "Now try tickling yourself again. Still nothing?",
+  "voice": "am_michael",
+  "speed": 1.03,
+  "lang": "en-us"
+ }
+]
