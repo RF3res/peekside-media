@@ -1,1 +1,8 @@
 date,slug,network,views,reach,avg_watch_s,completion_pct,skip_pct,likes,comments,shares,saves,new_followers,hook_type,opening_frame,length_s,caption_question,experiment_arm,source,recorded_on
+2026-12-11,cat-purr,facebook,252,,,,,4,0,,,,claim,animal-outside,31.5,yes-no,control,metricool,2026-12-19
+2026-12-12,cold-fingers,facebook,192,,,,,7,0,,,,claim,outside-scene,38.3,either-or,control,metricool,2026-12-19
+2026-12-13,windshield-hot-water,facebook,382,,,,,3,2,,,,never,outside-scene,30.0,either-or,control,metricool,2026-12-19
+2026-12-14,dog-mince-pie,facebook,144,,,,,3,0,,,,never,,29.7,multi-question,control,metricool,2026-12-19
+2026-12-15,static-shock,facebook,1,,,,,0,0,,,,claim,outside-scene,31.6,open-question,A,metricool,2026-12-19
+2026-12-16,heater-power-strip,facebook,221,,,,,4,0,,,,never,,35.0,open-question,B,metricool,2026-12-19
+2026-12-18,lily-cat,facebook,30,,,,,1,0,,,,claim,,40.5,either-or,C,metricool,2026-12-19
