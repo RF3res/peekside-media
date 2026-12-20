@@ -3,11 +3,11 @@
  "lines": [
   {
    "id": "v1",
-   "text": "Never drop a frozen turkey into hot oil."
+   "text": "Dropping a frozen turkey in hot oil starts fires."
   },
   {
    "id": "v2",
-   "text": "It feels like the fast way to cook it. It isn't."
+   "text": "It sounds like the fast way to cook it."
   },
   {
    "id": "v3",
@@ -35,7 +35,7 @@
   },
   {
    "id": "v9",
-   "text": "The fast way is the one that catches fire. So never drop a frozen turkey into hot oil."
+   "text": "Twist: the fast way is the one that catches fire."
   }
  ]
 }
