@@ -1,0 +1,41 @@
+{
+ "voice_id": "8GmsjNWRZ3Rk8VmRpvBZ",
+ "lines": [
+  {
+   "id": "v1",
+   "text": "A cat's eyes glow to catch more light."
+  },
+  {
+   "id": "v2",
+   "text": "Behind the retina is a mirror-like layer called the tapetum lucidum."
+  },
+  {
+   "id": "v3",
+   "text": "Light that passes the retina without being absorbed hits that layer."
+  },
+  {
+   "id": "v4",
+   "text": "It bounces the light back through the retina."
+  },
+  {
+   "id": "v5",
+   "text": "That gives the light-sensing cells a second chance to catch it."
+  },
+  {
+   "id": "v6",
+   "text": "The second chance matters most when the light is dim."
+  },
+  {
+   "id": "v7",
+   "text": "Your camera flash hits the same mirror, which is why cats glow in photos."
+  },
+  {
+   "id": "v8",
+   "text": "It's also why eyeshine shows up in photos taken in the dark."
+  },
+  {
+   "id": "v9",
+   "text": "A cat's glow isn't light coming out. It's light coming back."
+  }
+ ]
+}

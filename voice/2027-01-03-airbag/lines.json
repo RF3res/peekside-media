@@ -1,0 +1,41 @@
+{
+ "voice_id": "8GmsjNWRZ3Rk8VmRpvBZ",
+ "lines": [
+  {
+   "id": "v1",
+   "text": "Never think an airbag inflates slowly."
+  },
+  {
+   "id": "v2",
+   "text": "In a crash it fills in about twenty to thirty milliseconds, faster than a blink."
+  },
+  {
+   "id": "v3",
+   "text": "Crash sensors detect a sudden stop and fire an igniter."
+  },
+  {
+   "id": "v4",
+   "text": "An electric current heats a chemical propellant."
+  },
+  {
+   "id": "v5",
+   "text": "Modern bags use guanidine nitrate, which burns into nitrogen gas."
+  },
+  {
+   "id": "v6",
+   "text": "Older bags used sodium azide, which breaks down almost explosively."
+  },
+  {
+   "id": "v7",
+   "text": "By the time you hit the bag, you've been brought to a stop within roughly fifty milliseconds."
+  },
+  {
+   "id": "v8",
+   "text": "Your car's sensors decide in milliseconds, before you feel the impact."
+  },
+  {
+   "id": "v9",
+   "text": "The whole inflation happens before your next blink."
+  }
+ ]
+}
