@@ -1,0 +1,41 @@
+{
+ "voice_id": "8GmsjNWRZ3Rk8VmRpvBZ",
+ "lines": [
+  {
+   "id": "v1",
+   "text": "Every snowflake has six arms."
+  },
+  {
+   "id": "v2",
+   "text": "You've probably heard that no two snowflakes are alike."
+  },
+  {
+   "id": "v3",
+   "text": "Every snowflake starts as a tiny hexagon of ice."
+  },
+  {
+   "id": "v4",
+   "text": "Water molecules lock together at a fixed angle."
+  },
+  {
+   "id": "v5",
+   "text": "That angle pushes them into six-sided rings."
+  },
+  {
+   "id": "v6",
+   "text": "Temperature and humidity decide the shape that grows next."
+  },
+  {
+   "id": "v7",
+   "text": "Plates, columns and branched arms all grow from that hexagon."
+  },
+  {
+   "id": "v8",
+   "text": "Each flake takes its own trip through the air."
+  },
+  {
+   "id": "v9",
+   "text": "Twist: the six-sided start is the same in every flake. The difference is the trip."
+  }
+ ]
+}
