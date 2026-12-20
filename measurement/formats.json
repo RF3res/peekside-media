@@ -3,14 +3,52 @@
   "rules": {
     "winner_multiplier": 3,
     "winner_window_uploads": 20,
-    "failure_checkpoints": [10, 20, 30],
+    "failure_checkpoints": [
+      10,
+      20,
+      30
+    ],
     "expansion_videos_after_winner": 5
   },
   "formats": [
-    {"id": "outside-scene-opening", "description": "First frame shows the object or animal outside its usual scene.", "status": "testing", "evidence": "Sneeze, black-ice, yawn: lower skip rate on Instagram (sample of 3, tentative)."},
-    {"id": "inside-body-opening", "description": "First frame shows the body part or interior view.", "status": "watch", "evidence": "Lowest retention in the first audit sample."},
-    {"id": "never-x-series", "description": "Hook starts with 'Never ...' and a concrete situation.", "status": "testing", "evidence": "Not yet measured."},
-    {"id": "specific-choice-caption", "description": "Caption ends with one specific either/or question instead of YES/NO.", "status": "testing", "evidence": "YES/NO caption did not lift comments in the first sample."}
+    {
+      "id": "outside-scene-opening",
+      "description": "First frame shows the object or animal outside its usual scene.",
+      "status": "testing",
+      "evidence": "Sneeze, black-ice, yawn: lower skip rate on Instagram (sample of 3, tentative)."
+    },
+    {
+      "id": "inside-body-opening",
+      "description": "First frame shows the body part or interior view.",
+      "status": "watch",
+      "evidence": "Lowest retention in the first audit sample."
+    },
+    {
+      "id": "never-x-series",
+      "description": "Hook starts with 'Never ...' and a concrete situation.",
+      "status": "testing",
+      "evidence": "Not yet measured."
+    },
+    {
+      "id": "specific-choice-caption",
+      "description": "Caption ends with one specific either/or question instead of YES/NO.",
+      "status": "testing",
+      "evidence": "YES/NO caption did not lift comments in the first sample."
+    },
+    {
+      "id": "bold-claim-hook",
+      "description": "Hook is a confident, surprising statement of fact, stated as true (e.g. 'One lily in a vase can kill a cat.').",
+      "status": "adopted",
+      "adopted": "2026-12-20",
+      "evidence": "Owner's choice. Alternates with narrative-reversal-hook."
+    },
+    {
+      "id": "narrative-reversal-hook",
+      "description": "Narrative reversal / perception shift: the hook names what the viewer believes or sees, then flips it (e.g. 'You think the turkey makes you sleepy. It doesn't.'). Structure follows the flip: belief shown first, overturned by 5 s, deeper twist in the last third.",
+      "status": "adopted",
+      "adopted": "2026-12-20",
+      "evidence": "Owner's choice. Alternates with bold-claim-hook."
+    }
   ],
   "winners": [],
   "failed": []
