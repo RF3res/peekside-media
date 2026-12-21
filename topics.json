@@ -51,48 +51,48 @@
       "id": 5,
       "hook": "Why your cat's eyes glow in the dark",
       "pillar": "pets",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2026-12-31",
       "priority": 20
     },
     {
       "id": 6,
       "hook": "What really happens when you get a brain freeze",
       "pillar": "body",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2026-12-28",
       "priority": 10
     },
     {
       "id": 7,
       "hook": "Where does the fat go when you lose weight?",
       "pillar": "body",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2027-01-01",
       "priority": 20
     },
     {
       "id": 8,
       "hook": "What happens if you swallow chewing gum?",
       "pillar": "body",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2027-01-02",
       "priority": 20
     },
     {
       "id": 9,
       "hook": "How a car airbag inflates faster than you can blink",
       "pillar": "danger",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2027-01-03",
       "priority": 20
     },
     {
       "id": 10,
       "hook": "Your brain cleans itself while you sleep — here's how",
       "pillar": "body",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2027-01-04",
       "priority": 20
     },
     {
@@ -476,8 +476,8 @@
       "id": 54,
       "hook": "Why your teeth chatter in the cold",
       "pillar": "body",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2026-12-29",
       "priority": 11,
       "note": "Added 2026-12-19 review. Winter. Involuntary shivering of jaw muscles to make heat."
     },
@@ -485,8 +485,8 @@
       "id": 55,
       "hook": "Why you should never drop a frozen turkey into hot oil",
       "pillar": "danger",
-      "status": "pending",
-      "published": null,
+      "status": "done",
+      "published": "2026-12-30",
       "priority": 12,
       "note": "Added 2026-12-19 review. Holiday fryer fires; water flashes to steam and throws oil. Strong visual. Also usable at Thanksgiving."
     }
