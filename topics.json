@@ -99,9 +99,11 @@
       "id": 11,
       "hook": "What a dog's nose smells that you can't",
       "pillar": "pets",
-      "status": "pending",
-      "published": null,
-      "priority": 20
+      "status": "done",
+      "published": "2027-01-05",
+      "priority": 20,
+      "slug": "dog-nose",
+      "note": " | 2027-01-05: arm=control hook_type=claim, hook \"Your dog could smell sugar in two Olympic pools.\""
     },
     {
       "id": 12,
