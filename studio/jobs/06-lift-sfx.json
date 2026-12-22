@@ -1,0 +1,60 @@
+{
+ "kind": "sfx",
+ "out": "studio/sfx",
+ "items": [
+  {
+   "id": "lift_ding",
+   "text": "a single soft elevator arrival chime, old apartment building",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "lift_doors",
+   "text": "old elevator sliding metal doors opening with a tired sigh",
+   "seconds": 3,
+   "loop": false
+  },
+  {
+   "id": "lift_slam",
+   "text": "elevator sliding doors slamming shut hard",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "lift_hum",
+   "text": "quiet inside an old moving elevator, motor hum and cable creak",
+   "seconds": 8,
+   "loop": true
+  },
+  {
+   "id": "intercom",
+   "text": "old intercom speaker crackle and hiss",
+   "seconds": 3,
+   "loop": false
+  },
+  {
+   "id": "buzz",
+   "text": "phone vibrating once with a short notification",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "tear",
+   "text": "old thick wallpaper being torn off a wall",
+   "seconds": 3,
+   "loop": false
+  },
+  {
+   "id": "knock",
+   "text": "three gentle knocks on a wooden apartment door",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "button",
+   "text": "elevator plastic button pressed rapidly many times",
+   "seconds": 3,
+   "loop": false
+  }
+ ]
+}
