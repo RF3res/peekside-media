@@ -1,0 +1,21 @@
+{
+ "kind": "tts",
+ "out": "studio/samples",
+ "items": [
+  {
+   "id": "george",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "This lighthouse has never saved a single ship. Forty years of light. Forty years of nothing. And the man who keeps it could not be happier."
+  },
+  {
+   "id": "brian",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "This lighthouse has never saved a single ship. Forty years of light. Forty years of nothing. And the man who keeps it could not be happier."
+  },
+  {
+   "id": "daniel",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "This lighthouse has never saved a single ship. Forty years of light. Forty years of nothing. And the man who keeps it could not be happier."
+  }
+ ]
+}

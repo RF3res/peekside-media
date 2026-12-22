@@ -1,0 +1,78 @@
+{
+ "kind": "sfx",
+ "out": "studio/sfx",
+ "items": [
+  {
+   "id": "sea_calm",
+   "seconds": 8,
+   "loop": true,
+   "text": "gentle ocean waves lapping against rocks at dawn, calm sea ambience, no music"
+  },
+  {
+   "id": "storm_wind",
+   "seconds": 8,
+   "loop": true,
+   "text": "howling storm wind over the open sea with heavy crashing waves, no music"
+  },
+  {
+   "id": "rain",
+   "seconds": 8,
+   "loop": true,
+   "text": "heavy rain falling on stone and water, steady, no thunder"
+  },
+  {
+   "id": "thunder",
+   "seconds": 5,
+   "loop": false,
+   "text": "one loud close thunder crack followed by a long rolling rumble"
+  },
+  {
+   "id": "gulls",
+   "seconds": 5,
+   "loop": false,
+   "text": "a few seagulls calling in the distance by the sea"
+  },
+  {
+   "id": "pen_scratch",
+   "seconds": 3,
+   "loop": false,
+   "text": "quill pen scratching on thick paper in a quiet room, close up"
+  },
+  {
+   "id": "stairs",
+   "seconds": 4,
+   "loop": false,
+   "text": "slow heavy footsteps climbing an old stone spiral staircase, echo"
+  },
+  {
+   "id": "door_creak",
+   "seconds": 2.5,
+   "loop": false,
+   "text": "old heavy wooden door creaking open"
+  },
+  {
+   "id": "match_flame",
+   "seconds": 3,
+   "loop": false,
+   "text": "a match strikes and an oil lamp flame catches with a soft whoosh"
+  },
+  {
+   "id": "crowd_laugh",
+   "seconds": 3.5,
+   "loop": false,
+   "text": "small group of villagers laughing mockingly outdoors"
+  },
+  {
+   "id": "boat_creak",
+   "seconds": 5,
+   "loop": false,
+   "text": "wooden sailing boat creaking and ropes straining on the water"
+  },
+  {
+   "id": "harbor",
+   "seconds": 8,
+   "loop": true,
+   "text": "quiet fishing harbor morning ambience, water against hulls, ropes, distant gulls"
+  }
+ ]
+}
