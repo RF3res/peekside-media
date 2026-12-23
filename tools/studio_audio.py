@@ -34,7 +34,7 @@ for jf in sorted(glob.glob('studio/jobs/*.json')):
         mp3 = os.path.join(job['out'], it['id'] + '.mp3')
         if os.path.exists(mp3): continue
         estimate = len(it['text']) if job['kind'] == 'tts' else int(it.get('seconds', 5) * 40)
-        if start['limit'] - start['used'] - spent - estimate < RESERVE:
+        if start['limit'] - start['used'] - spent - estimate < job.get('reserve', RESERVE):
             failed.append({'id': it['id'], 'error': 'skipped: would cross the credit reserve'}); continue
         spent += estimate
         try:

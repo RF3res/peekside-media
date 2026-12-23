@@ -1,0 +1,377 @@
+{
+ "kind": "tts",
+ "out": "studio/moon",
+ "reserve": 2000,
+ "items": [
+  {
+   "id": "01-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The Moon is at your bathroom window."
+  },
+  {
+   "id": "02-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Not in the sky. At the window. It is watching you brush your teeth."
+  },
+  {
+   "id": "03-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Do you mind?"
+  },
+  {
+   "id": "04-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It does not leave. You told it to come close. It did."
+  },
+  {
+   "id": "05-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You are new here. A small town by the sea, a long way from Gran."
+  },
+  {
+   "id": "06-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "At school, nobody knows your name. A boy called Sam calls you... Ummm."
+  },
+  {
+   "id": "07-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Walking home, you notice the Moon, sliding along beside you, over every roof."
+  },
+  {
+   "id": "08-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "At least you're coming with me."
+  },
+  {
+   "id": "09-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You meant it as a small thing."
+  },
+  {
+   "id": "10-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The Moon did not take it as a small thing."
+  },
+  {
+   "id": "11-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It comes down to about the height of a church."
+  },
+  {
+   "id": "12-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It is the best night of your life. You never need a flashlight. You do shadow rabbits forty feet tall."
+  },
+  {
+   "id": "13-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "When you ride your bike, it rides with you. When you stop, it stops, and waits, hoping you'll start again."
+  },
+  {
+   "id": "14-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You're my best friend. Come as close as you like."
+  },
+  {
+   "id": "15-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Please remember that you said that."
+  },
+  {
+   "id": "16-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "By the next evening, there are nineteen children in your garden."
+  },
+  {
+   "id": "17-S",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Is that yours?"
+  },
+  {
+   "id": "18-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "He's just following me."
+  },
+  {
+   "id": "19-S",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Can he follow me?"
+  },
+  {
+   "id": "20-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Sam walks to the end of the road. The Moon watches him go, and does not move one inch."
+  },
+  {
+   "id": "21-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "For the first time in your life, you have something everybody wants. People learn your name. You enjoy this enormously."
+  },
+  {
+   "id": "22-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Here is the trouble with a Moon. It pulls on the sea."
+  },
+  {
+   "id": "23-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "From far away, it pulls a little, and you get tides."
+  },
+  {
+   "id": "24-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "From just above your chimney, it pulls a lot."
+  },
+  {
+   "id": "25-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You wake up to a fish looking in at the upstairs window."
+  },
+  {
+   "id": "26-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The bakery is underwater. The mayor is in a bathtub, wearing his best hat. Everyone else is upstairs, safe, and cross."
+  },
+  {
+   "id": "27-S",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "My dad says if it comes any lower, the whole town goes under."
+  },
+  {
+   "id": "28-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And it comes lower every time you're sad. Which, at the moment, is rather often."
+  },
+  {
+   "id": "29-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You try hiding under the blanket. The blanket glows."
+  },
+  {
+   "id": "30-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You try leaving town in Sam's rowing boat. The Moon follows, and brings the sea with it. Now the next town is wet too."
+  },
+  {
+   "id": "31-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You try being very boring. He loves it."
+  },
+  {
+   "id": "32-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Why won't you just go?"
+  },
+  {
+   "id": "33-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You know why. You said, come as close as you like."
+  },
+  {
+   "id": "34-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So you say the other thing. The one you can't take back."
+  },
+  {
+   "id": "35-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I don't even want you. I only talked to you because there was nobody else."
+  },
+  {
+   "id": "36-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The Moon looks at you for a long time."
+  },
+  {
+   "id": "37-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Then it turns out its light. And sinks another foot."
+  },
+  {
+   "id": "38-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It doesn't leave. It can't. It just hangs there, huge and black, over the roof."
+  },
+  {
+   "id": "39-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The sea is still high. And now nobody can see it."
+  },
+  {
+   "id": "40-S",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "There are boats out there. They can't find the harbour."
+  },
+  {
+   "id": "41-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You sit on the roof in the dark, with Sam."
+  },
+  {
+   "id": "42-S",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I brought my night light. It's shaped like him. Is that rude?"
+  },
+  {
+   "id": "43-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The huge black shape gives the night light a very long look."
+  },
+  {
+   "id": "44-S",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nora. Who do you talk to, when it's really bad?"
+  },
+  {
+   "id": "45-GR",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Hello, pumpkin. You sound small."
+  },
+  {
+   "id": "46-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I've broken the Moon."
+  },
+  {
+   "id": "47-GR",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Have you? Hang on. Let me get to my window."
+  },
+  {
+   "id": "48-GR",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "No, pumpkin. He hasn't been by all week. First time in sixty-eight years."
+  },
+  {
+   "id": "49-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "He was yours?"
+  },
+  {
+   "id": "50-GR",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "He was everybody's. He walked me home. He walked your mum home. All on the same nights."
+  },
+  {
+   "id": "51-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Usually, he stays about two hundred and forty thousand miles away."
+  },
+  {
+   "id": "52-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And from far away, he can walk everybody home at once."
+  },
+  {
+   "id": "53-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You stand up on the roof, and you tell the black shape the truth."
+  },
+  {
+   "id": "54-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I did want you. I still do."
+  },
+  {
+   "id": "55-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "But if you're down here, you're only mine. Gran's sky is empty. And the boats can't see."
+  },
+  {
+   "id": "56-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Go back up. Then you can follow me and Gran at the same time."
+  },
+  {
+   "id": "57-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "For a while, nothing happens."
+  },
+  {
+   "id": "58-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Then, very slowly, a thin silver edge. Like someone opening one eye."
+  },
+  {
+   "id": "59-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It rises past the chimney. Past the church. Past the clouds. The sea follows it back out, and leaves a crab in the mayor's best hat."
+  },
+  {
+   "id": "60-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "By its light, every boat finds the harbour."
+  },
+  {
+   "id": "61-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Down the phone, someone gasps."
+  },
+  {
+   "id": "62-GR",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "There he is. You took your time."
+  },
+  {
+   "id": "63-S",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Is he gone?"
+  },
+  {
+   "id": "64-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Walk to the end of the road."
+  },
+  {
+   "id": "65-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Sam walks. He looks up. And there it is, sliding along over the roofs, beside him."
+  },
+  {
+   "id": "66-S",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nora! He's following me!"
+  },
+  {
+   "id": "67-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "One day, he'll be a bit farther off. About an inch and a half a year. As fast as your fingernails grow."
+  },
+  {
+   "id": "68-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So every time you cut your nails, you'll know he's gone that much farther."
+  },
+  {
+   "id": "69-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He'll still follow you home."
+  },
+  {
+   "id": "70-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The next morning, walking to school with Sam, you happen to mention what a lovely sunny day it is."
+  },
+  {
+   "id": "71-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That night you go to brush your teeth, feeling very grown up."
+  },
+  {
+   "id": "72-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And there, at the bathroom window, very bright, and very, very close, is the Sun."
+  },
+  {
+   "id": "73-Y",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Absolutely not."
+  },
+  {
+   "id": "74-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So. Careful what you say to the sky on your way home."
+  }
+ ]
+}
