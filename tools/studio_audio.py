@@ -51,4 +51,6 @@ for jf in sorted(glob.glob('studio/jobs/*.json')):
             print('made', mp3)
         except urllib.error.HTTPError as e:
             failed.append({'id': it['id'], 'error': f'HTTP {e.code} {e.read().decode()[:300]}'})
-json.dump({'before': start, 'after': usage(), 'failed': failed}, open('studio/_report.json', 'w'), indent=1)
+try: voices = {v['voice_id']: v.get('name') for v in json.loads(call('voices'))['voices']}
+except urllib.error.HTTPError as e: voices = f'HTTP {e.code}'
+json.dump({'before': start, 'after': usage(), 'failed': failed, 'voices': voices}, open('studio/_report.json', 'w'), indent=1)
