@@ -1,0 +1,15 @@
+{
+ "voice_id": "8GmsjNWRZ3Rk8VmRpvBZ",
+ "lines": [
+  {"id": "v1", "text": "You think overnight charging kills your battery. It doesn't."},
+  {"id": "v2", "text": "Your phone stops charging the moment it hits one hundred percent."},
+  {"id": "v3", "text": "The real danger is where you leave it."},
+  {"id": "v4", "text": "Under a pillow, the phone and charger keep making heat."},
+  {"id": "v5", "text": "The pillow traps it. Nothing cools it down."},
+  {"id": "v6", "text": "And lithium batteries overheat when that heat can't escape."},
+  {"id": "v7", "text": "Now the part almost nobody reads."},
+  {"id": "v8", "text": "Apple's own safety guide says: never sleep on a charging phone, or put it under a pillow or blanket."},
+  {"id": "v9", "text": "Fire experts warn a lithium battery fire burns hotter than gasoline."},
+  {"id": "v10", "text": "So charge it on the nightstand, in the open. Overnight charging was never the problem."}
+ ]
+}
