@@ -1,0 +1,168 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim1/sfx",
+ "items": [
+  {
+   "id": "m_play",
+   "text": "playful quirky cartoon background music, pizzicato strings and marimba, light and curious, instrumental, seamless loop",
+   "seconds": 22,
+   "loop": true
+  },
+  {
+   "id": "m_busy",
+   "text": "upbeat bouncy cartoon background music, ukulele, hand claps and light drums, busy town, instrumental, seamless loop",
+   "seconds": 22,
+   "loop": true
+  },
+  {
+   "id": "m_sad",
+   "text": "soft sad solo piano with gentle warm strings, quiet emotional underscore, slow, instrumental, seamless loop",
+   "seconds": 22,
+   "loop": true
+  },
+  {
+   "id": "m_night",
+   "text": "suspenseful mysterious night underscore, low pizzicato bass and soft clarinet, instrumental, seamless loop",
+   "seconds": 22,
+   "loop": true
+  },
+  {
+   "id": "m_hope",
+   "text": "warm hopeful acoustic guitar and glockenspiel, tender uplifting underscore, instrumental, seamless loop",
+   "seconds": 22,
+   "loop": true
+  },
+  {
+   "id": "whoosh",
+   "text": "short soft cartoon transition swoosh",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "pop",
+   "text": "single cute cartoon pop",
+   "seconds": 0.5,
+   "loop": false
+  },
+  {
+   "id": "boing",
+   "text": "small cartoon spring boing",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "red_alert",
+   "text": "short cartoon warning sting, rising tense synth zap",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "blink",
+   "text": "tiny cute blink click",
+   "seconds": 0.5,
+   "loop": false
+  },
+  {
+   "id": "sparkle",
+   "text": "short bright magic sparkle",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "step",
+   "text": "two soft cartoon footsteps on wooden floor",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "chair",
+   "text": "small wooden chair scrape on floor",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "paper",
+   "text": "quick paper ticket tear",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "coins",
+   "text": "a few coins dropping into a box",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "camera",
+   "text": "smartphone camera shutter and record beep",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "crowd_ooh",
+   "text": "small crowd saying ooh in surprise, cartoon",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "record_scratch",
+   "text": "vinyl record scratch comedic stop",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "party_horn",
+   "text": "cartoon party blower horn",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "car_wipers",
+   "text": "rain on car roof and windscreen wipers swishing, inside car",
+   "seconds": 5.0,
+   "loop": false
+  },
+  {
+   "id": "sniff",
+   "text": "one quiet child sniffle",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "door_open",
+   "text": "wooden bedroom door creaking open softly",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "heartbeat",
+   "text": "slow soft heartbeat, two beats",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "dog_bark",
+   "text": "small happy dog bark twice",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "splash",
+   "text": "small puddle splash",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "aww",
+   "text": "gentle warm harp glissando",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "tada",
+   "text": "short cheerful cartoon ta-da sting",
+   "seconds": 1.4,
+   "loop": false
+  }
+ ]
+}
