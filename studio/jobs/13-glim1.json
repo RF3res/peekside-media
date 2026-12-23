@@ -1,0 +1,381 @@
+{
+ "kind": "tts",
+ "out": "studio/glim1/voice",
+ "items": [
+  {
+   "id": "01-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Do you like it?"
+  },
+  {
+   "id": "02-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "There is only one safe answer. You have given it a thousand times."
+  },
+  {
+   "id": "03-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I love it."
+  },
+  {
+   "id": "04-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Your dog, Biscuit, is taking it personally."
+  },
+  {
+   "id": "05-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You... love it?"
+  },
+  {
+   "id": "06-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "As of tonight, your head has an opinion."
+  },
+  {
+   "id": "07-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The rule is simple. Say something you don't believe, and you light up."
+  },
+  {
+   "id": "08-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "My name is Bob."
+  },
+  {
+   "id": "09-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I love homework."
+  },
+  {
+   "id": "10-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I brushed for two minutes."
+  },
+  {
+   "id": "11-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Hats don't work. Pillows don't work. A bucket works for four seconds, and then you have a glowing bucket."
+  },
+  {
+   "id": "12-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm kind of scared."
+  },
+  {
+   "id": "13-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Huh."
+  },
+  {
+   "id": "14-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Your little sister, Pip, thinks this is the best day of her life."
+  },
+  {
+   "id": "15-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You're a night light. You're MY night light."
+  },
+  {
+   "id": "16-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "By first period, you have a plan. Don't talk."
+  },
+  {
+   "id": "17-TEACHER",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Did you do the reading?"
+  },
+  {
+   "id": "18-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The plan lasts nine seconds."
+  },
+  {
+   "id": "19-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes."
+  },
+  {
+   "id": "20-KID",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "text": "Do it again."
+  },
+  {
+   "id": "21-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Then your best friend Theo sits down with a new haircut. It looks like a mushroom is wearing him."
+  },
+  {
+   "id": "22-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Be honest. Good, right?"
+  },
+  {
+   "id": "23-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You could say yes. Your head would say no. So you try something clever."
+  },
+  {
+   "id": "24-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It is... a haircut."
+  },
+  {
+   "id": "25-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "That is what you say about a haircut you hate."
+  },
+  {
+   "id": "26-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It turns out tiny lies were holding your whole life together."
+  },
+  {
+   "id": "27-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Somebody films you. By Friday there is a line outside your house."
+  },
+  {
+   "id": "28-MAN",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "My neighbor says he didn't eat my sandwich."
+  },
+  {
+   "id": "29-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Nobody can make your head glow but you. So people hand you their sentences, and make you say them."
+  },
+  {
+   "id": "30-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Your neighbor did not eat your sandwich."
+  },
+  {
+   "id": "31-NEI",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "It was a GOOD sandwich!"
+  },
+  {
+   "id": "32-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He has mustard on his shirt. You saw it. So your head saw it."
+  },
+  {
+   "id": "33-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "This is my grandmother's secret sauce."
+  },
+  {
+   "id": "34-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Then a TV crew arrives."
+  },
+  {
+   "id": "35-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "We at Channel Nine care about you."
+  },
+  {
+   "id": "36-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "School lunch is delicious."
+  },
+  {
+   "id": "37-PRIN",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "We're still putting it on the website."
+  },
+  {
+   "id": "38-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Don't. Say. Anything."
+  },
+  {
+   "id": "39-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "By Sunday there is a sign. Ask the glow kid. One ticket, one truth. You did not put it up. You do not get the tickets."
+  },
+  {
+   "id": "40-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And then it gets strange. Not for you. For everybody else."
+  },
+  {
+   "id": "41-FRI",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "text": "Happy birthday!"
+  },
+  {
+   "id": "42-OTH",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Prove it."
+  },
+  {
+   "id": "43-DEN",
+   "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+   "text": "This won't hurt a bit."
+  },
+  {
+   "id": "44-PAT",
+   "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+   "text": "Get the kid."
+  },
+  {
+   "id": "45-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Nobody wants to guess anymore. Why trust a face, when you can buy a ticket?"
+  },
+  {
+   "id": "46-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "On Tuesday you heard her crying in the parked car. You were not supposed to."
+  },
+  {
+   "id": "47-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I'm fine, sweetheart. Go to sleep."
+  },
+  {
+   "id": "48-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Or do you want to say it for me? Just to check?"
+  },
+  {
+   "id": "49-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You don't want to. She holds very still, and waits."
+  },
+  {
+   "id": "50-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom is fine."
+  },
+  {
+   "id": "51-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She was not ready for you to know. You were not ready for her to see that you knew."
+  },
+  {
+   "id": "52-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "On Saturday night, with a storm coming, somebody in line leaves the gate open. And Biscuit has been afraid of red since dinner."
+  },
+  {
+   "id": "53-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That is a raccoon. He is also not Biscuit."
+  },
+  {
+   "id": "54-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "An hour later, Pip stops walking. She is waiting for one thing."
+  },
+  {
+   "id": "55-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "He is going to come home. Right?"
+  },
+  {
+   "id": "56-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It is the easiest sentence in the world. Every big brother and big sister gets to say it."
+  },
+  {
+   "id": "57-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes. He's going to..."
+  },
+  {
+   "id": "58-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "For the first time, your night light scares her."
+  },
+  {
+   "id": "59-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Turn it off."
+  },
+  {
+   "id": "60-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You can't."
+  },
+  {
+   "id": "61-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You have spent a week learning everything you can't say. So you go looking for what's left."
+  },
+  {
+   "id": "62-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I don't know if he is coming home."
+  },
+  {
+   "id": "63-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm scared too."
+  },
+  {
+   "id": "64-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And I am not going inside until we have looked everywhere."
+  },
+  {
+   "id": "65-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He was never really lost. He was waiting for gold."
+  },
+  {
+   "id": "66-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "In experiments, people guessing who was lying were right about fifty-four times in a hundred. A coin gets fifty."
+  },
+  {
+   "id": "67-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You never could tell who was lying. And you still shared your sandwiches."
+  },
+  {
+   "id": "68-MAN",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "...Did you eat it?"
+  },
+  {
+   "id": "69-NEI",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "No."
+  },
+  {
+   "id": "70-MAN",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "Okay."
+  },
+  {
+   "id": "71-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Do you like it?"
+  },
+  {
+   "id": "72-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I can tell you tried really hard."
+  },
+  {
+   "id": "73-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "That's very sweet. I'm not offended."
+  },
+  {
+   "id": "74-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Oh no. It's catching."
+  },
+  {
+   "id": "75-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So, what is the one sentence you could never say again?"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim1/sfx",
+ "items": [
+  {
+   "id": "gasp",
+   "text": "family gasps at a dinner table, short, cartoon",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "fork",
+   "text": "metal fork drops and clatters on a plate",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "dog_bolt",
+   "text": "small cartoon dog yelps and scrambles away, claws skidding on wood floor",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "glow_up",
+   "text": "warm rising magical whoosh, soft synth swell, a light bulb powering up",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "glow_big",
+   "text": "huge bright power surge whoosh with a deep hum",
+   "seconds": 2.2,
+   "loop": false
+  },
+  {
+   "id": "glow_gold",
+   "text": "gentle warm shimmering chime, tender and hopeful",
+   "seconds": 2.5,
+   "loop": false
+  },
+  {
+   "id": "bulb_pop",
+   "text": "several street lamp bulbs popping one after another, glass tinkle",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "tv_beep",
+   "text": "television standby test tone with brief static",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "school_bell",
+   "text": "short school bell ring",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "classroom",
+   "text": "quiet classroom ambience, pencils and chairs",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "crowd",
+   "text": "small outdoor crowd murmuring while waiting in a queue",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "bath_room",
+   "text": "quiet bathroom ambience, dripping tap",
+   "seconds": 5,
+   "loop": true
+  },
+  {
+   "id": "crickets",
+   "text": "quiet house at night, distant crickets and a clock ticking",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "birds",
+   "text": "calm suburban morning, birds chirping",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "door_close",
+   "text": "soft bedroom door closing with a click",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "raccoon",
+   "text": "startled raccoon chitter and a trash can lid rattle",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "footsteps_wet",
+   "text": "two children walking on wet pavement, splashing footsteps",
+   "seconds": 5,
+   "loop": true
+  },
+  {
+   "id": "party",
+   "text": "small indoor birthday party chatter",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "dentist",
+   "text": "short dentist drill whir",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "thud",
+   "text": "small cartoon object falls off a shelf and thuds",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "tail_thump",
+   "text": "happy dog panting and tail thumping on wood",
+   "seconds": 1.8,
+   "loop": false
+  }
+ ]
+}
