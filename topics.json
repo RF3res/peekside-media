@@ -109,9 +109,11 @@
       "id": 12,
       "hook": "Why you should never use your phone while it charges in bed",
       "pillar": "danger",
-      "status": "pending",
-      "published": null,
-      "priority": 20
+      "status": "done",
+      "published": "2027-01-06",
+      "priority": 20,
+      "slug": "phone-pillow",
+      "note": " | 2027-01-06: arm=A hook_type=reversal, hook \"You think overnight charging kills your battery. It doesn't.\""
     },
     {
       "id": 13,
