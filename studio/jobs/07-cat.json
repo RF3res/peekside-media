@@ -1,0 +1,481 @@
+{
+ "kind": "tts",
+ "out": "studio/cat/voice",
+ "items": [
+  {
+   "id": "l001",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Say you love me, or Mum gets the sock. Three. Two."
+  },
+  {
+   "id": "l002",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "What if your cat could talk... and she had proof?"
+  },
+  {
+   "id": "l003",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I love you."
+  },
+  {
+   "id": "l004",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Louder."
+  },
+  {
+   "id": "l005",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I LOVE YOU!"
+  },
+  {
+   "id": "l006",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "Why are you shouting under the table?"
+  },
+  {
+   "id": "l007",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Lovely. Now with feeling."
+  },
+  {
+   "id": "l008",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You can hear her. Mum just hears \"meow\". And what's in that sock can finish you."
+  },
+  {
+   "id": "l009",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It started that morning."
+  },
+  {
+   "id": "l010",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "You snore."
+  },
+  {
+   "id": "l011",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Mum?"
+  },
+  {
+   "id": "l012",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Do I look like your mum? Your mum snores quieter. Well, she did, back when I was allowed in."
+  },
+  {
+   "id": "l013",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You... can talk."
+  },
+  {
+   "id": "l014",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "I've always talked. Today you understood. Be mean, and it's just meow."
+  },
+  {
+   "id": "l015",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "What are you doing?"
+  },
+  {
+   "id": "l016",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Watching it. Somebody has to."
+  },
+  {
+   "id": "l017",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Let's talk about Tuesday."
+  },
+  {
+   "id": "l018",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "What happened on Tuesday?"
+  },
+  {
+   "id": "l019",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "You fed your broccoli to the big plant."
+  },
+  {
+   "id": "l020",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Thursday, you sang your music class song into a banana and cried."
+  },
+  {
+   "id": "l021",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It's a sad song!"
+  },
+  {
+   "id": "l022",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "And Sunday."
+  },
+  {
+   "id": "l023",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Don't."
+  },
+  {
+   "id": "l024",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Grandma's mug. Mum's favourite thing."
+  },
+  {
+   "id": "l025",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "What happened?!"
+  },
+  {
+   "id": "l026",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It was Biscuit!"
+  },
+  {
+   "id": "l027",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "Oh, Biscuit. Not that one."
+  },
+  {
+   "id": "l028",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "Where's the handle?"
+  },
+  {
+   "id": "l029",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I never saw it."
+  },
+  {
+   "id": "l030",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And Biscuit was not allowed in Mum's room again."
+  },
+  {
+   "id": "l031",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "And at bedtime, that door is shut. Good bed, too."
+  },
+  {
+   "id": "l032",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I said sorry!"
+  },
+  {
+   "id": "l033",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "You said sorry to the mug."
+  },
+  {
+   "id": "l034",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "I'm a reasonable cat. I have a list."
+  },
+  {
+   "id": "l035",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Breakfast. Second breakfast. Your pillow. The last word. Stair service. A show. And at dinner, you say you love me. Or Mum gets the sock."
+  },
+  {
+   "id": "l036",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Dinner is in seven hours."
+  },
+  {
+   "id": "l037",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "And you call me Your Majesty."
+  },
+  {
+   "id": "l038",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I'm not calling you that."
+  },
+  {
+   "id": "l040",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "What does she want?"
+  },
+  {
+   "id": "l041",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Nothing, Your Majesty!"
+  },
+  {
+   "id": "l042",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "...Thank you?"
+  },
+  {
+   "id": "l043",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "By noon, you have carried her up the stairs eleven times."
+  },
+  {
+   "id": "l044",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Again. You bounced."
+  },
+  {
+   "id": "l045",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "By two, you are doing an interpretive dance called \"The Tuna\"."
+  },
+  {
+   "id": "l046",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Was that... enough?"
+  },
+  {
+   "id": "l047",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Beautiful. My eyes were shut. Again."
+  },
+  {
+   "id": "l048",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Is your cat meowing our music class song? Into a banana?"
+  },
+  {
+   "id": "l049",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "She isn't!"
+  },
+  {
+   "id": "l050",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Is that how YOU sing it? I'm telling everyone on Monday."
+  },
+  {
+   "id": "l051",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Biscuit never said a word. Technically."
+  },
+  {
+   "id": "l052",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Fine. No sock, no crime."
+  },
+  {
+   "id": "l053",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Deeper. I want to be comfortable."
+  },
+  {
+   "id": "l054",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You carry the box upstairs. She rides on top."
+  },
+  {
+   "id": "l055",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Mum. Mum! The cat talks!"
+  },
+  {
+   "id": "l056",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "Oh, really? What's she saying?"
+  },
+  {
+   "id": "l057",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Look in the shoebox under the bed."
+  },
+  {
+   "id": "l058",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "She says... you look lovely today."
+  },
+  {
+   "id": "l059",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "Oh, bless. Clever girl."
+  },
+  {
+   "id": "l060",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "I gave you directions!"
+  },
+  {
+   "id": "l061",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Relax. I'm very punctual."
+  },
+  {
+   "id": "l062",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "One hour until dinner. You do the unthinkable. You shut her in the bathroom."
+  },
+  {
+   "id": "l063",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And then you remember. The sock is in there with her."
+  },
+  {
+   "id": "l064",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Touch it and I scream."
+  },
+  {
+   "id": "l065",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Why are you doing this to me?"
+  },
+  {
+   "id": "l066",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "You shut a door."
+  },
+  {
+   "id": "l067",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You shredded a whole toilet roll!"
+  },
+  {
+   "id": "l068",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "You go to school. Door. You go to bed. Door."
+  },
+  {
+   "id": "l069",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Can you be a normal cat for one night?"
+  },
+  {
+   "id": "l070",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "...You really don't listen, do you?"
+  },
+  {
+   "id": "l071",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Say you love me. Three. Two."
+  },
+  {
+   "id": "l077",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "No! I wish you weren't my cat!"
+  },
+  {
+   "id": "l078",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Oh."
+  },
+  {
+   "id": "l079",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She could tell Mum. She doesn't."
+  },
+  {
+   "id": "l080",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Biscuit? ...Your Majesty?"
+  },
+  {
+   "id": "l081",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You find her behind the washing machine."
+  },
+  {
+   "id": "l082",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Say something. Say I snore."
+  },
+  {
+   "id": "l084",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It wasn't Biscuit. It was me."
+  },
+  {
+   "id": "l085",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "Grandma broke this twice, you know."
+  },
+  {
+   "id": "l086",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I let Biscuit take the blame."
+  },
+  {
+   "id": "l087",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "She cried outside my door every night. I thought she wanted the bed."
+  },
+  {
+   "id": "l088",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Wasn't it the bed?"
+  },
+  {
+   "id": "l089",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "At bedtime, you were in there with me."
+  },
+  {
+   "id": "l090",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "How do I say sorry to a cat who only says \"meow\"?"
+  },
+  {
+   "id": "l091",
+   "voice_id": "pFZP5JQG7iQjIKuyffuP",
+   "text": "You don't say it. You blink it."
+  },
+  {
+   "id": "l092",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I'm glad you're my cat."
+  },
+  {
+   "id": "l093",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "You still snore."
+  },
+  {
+   "id": "l094",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You're back!"
+  },
+  {
+   "id": "l095",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "I was ignoring you. Exhausting."
+  },
+  {
+   "id": "l096",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Why do you keep watching the front door?"
+  },
+  {
+   "id": "l097",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "It's where you come back from."
+  },
+  {
+   "id": "l098",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "That's my secret. Now we're even."
+  },
+  {
+   "id": "l099",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Everything is fine. Until you pass the fish tank."
+  },
+  {
+   "id": "l100",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "So. About the broccoli. I have a list."
+  },
+  {
+   "id": "l101",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Try it. In a small British study, cats narrowed their eyes more when owners slow blinked than when they left them alone. And they approached a stranger's hand more after a slow blink than after a blank face."
+  },
+  {
+   "id": "l102",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Now you. What would your pet tell your mum first?"
+  }
+ ]
+}

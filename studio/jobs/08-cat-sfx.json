@@ -1,0 +1,54 @@
+{
+ "kind": "sfx",
+ "out": "studio/sfx",
+ "items": [
+  {
+   "id": "meow_loud",
+   "text": "one very loud demanding house cat meow, close microphone",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "meow_small",
+   "text": "one small quiet sad cat meow, close microphone",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "meow_song",
+   "text": "a cat meowing several times in a long drawn-out yowling way, funny",
+   "seconds": 4,
+   "loop": false
+  },
+  {
+   "id": "purr",
+   "text": "a contented cat purring softly, close microphone",
+   "seconds": 5,
+   "loop": false
+  },
+  {
+   "id": "mug_crash",
+   "text": "a ceramic mug smashing on a wooden floor",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "ball_kick",
+   "text": "a football kicked hard indoors, one thud and whoosh",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "dig",
+   "text": "a small trowel digging soft garden soil, several scoops",
+   "seconds": 3,
+   "loop": false
+  },
+  {
+   "id": "paper_shred",
+   "text": "a cat shredding a roll of toilet paper, long ripping and rustling",
+   "seconds": 4,
+   "loop": false
+  }
+ ]
+}
