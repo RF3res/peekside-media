@@ -157,6 +157,42 @@
    "text": "three slow heavy knocks on a wooden front door, long pause between each knock",
    "seconds": 3.0,
    "loop": false
+  },
+  {
+   "id": "glow_down_b",
+   "text": "very soft gentle descending magical chime, a small warm lamp fading out, quiet",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "class_cheer_b",
+   "text": "group of happy school kids shouting yay and clapping in a classroom",
+   "seconds": 2.5,
+   "loop": false
+  },
+  {
+   "id": "knock_one",
+   "text": "one single firm knock on a wooden front door",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "bills_b",
+   "text": "soft rustle of a few paper banknotes being put down",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "bag_drop_b",
+   "text": "soft heavy cloth backpack flops onto the floor, dull muffled thump",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "kitchen_b",
+   "text": "calm indoor morning ambience, soft birdsong through an open window, very quiet room",
+   "seconds": 6,
+   "loop": true
   }
  ]
 }
