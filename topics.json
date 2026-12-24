@@ -1,498 +1,499 @@
 {
-  "note": "Topic queue for the Peekside daily video. The daily task takes the first 'pending' item (lowest 'priority' first, then list order) and marks it 'done' with the date. The weekly review may add, reorder (priority) or drop items.",
-  "topics": [
-    {
-      "id": 31,
-      "hook": "What actually happens to your muscles the day after the gym",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-04",
-      "priority": 1,
-      "note": "TikTok trending: gym training (35.7M). Owner picked it. Mechanism: delayed onset muscle soreness (DOMS), micro-tears, repair; avoid the lactic-acid myth, no treatment advice."
-    },
-    {
-      "id": 32,
-      "hook": "How a spoon cancels the shaking in your hand",
-      "pillar": "body",
-      "status": "dropped",
-      "published": null,
-      "priority": null,
-      "note": "TikTok trending: tremor spoon (+1000%). Mechanism only: sensors + motors move opposite to the tremor; no medical/treatment advice, no brand names. | Dropped 2026-12-11: Niche, product-like and medical-device adjacent."
-    },
-    {
-      "id": 1,
-      "hook": "This is how your dog really sees you",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2026-11-30"
-    },
-    {
-      "id": 2,
-      "hook": "What happens to your body when you crack your knuckles?",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-01"
-    },
-    {
-      "id": 3,
-      "hook": "Never do this if your brakes fail on the highway",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2026-12-02"
-    },
-    {
-      "id": 4,
-      "hook": "Why you should never hold in a sneeze",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-03"
-    },
-    {
-      "id": 5,
-      "hook": "Why your cat's eyes glow in the dark",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2026-12-31",
-      "priority": 20
-    },
-    {
-      "id": 6,
-      "hook": "What really happens when you get a brain freeze",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-28",
-      "priority": 10
-    },
-    {
-      "id": 7,
-      "hook": "Where does the fat go when you lose weight?",
-      "pillar": "body",
-      "status": "done",
-      "published": "2027-01-01",
-      "priority": 20
-    },
-    {
-      "id": 8,
-      "hook": "What happens if you swallow chewing gum?",
-      "pillar": "body",
-      "status": "done",
-      "published": "2027-01-02",
-      "priority": 20
-    },
-    {
-      "id": 9,
-      "hook": "How a car airbag inflates faster than you can blink",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2027-01-03",
-      "priority": 20
-    },
-    {
-      "id": 10,
-      "hook": "Your brain cleans itself while you sleep — here's how",
-      "pillar": "body",
-      "status": "done",
-      "published": "2027-01-04",
-      "priority": 20
-    },
-    {
-      "id": 11,
-      "hook": "What a dog's nose smells that you can't",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2027-01-05",
-      "priority": 20,
-      "slug": "dog-nose",
-      "note": " | 2027-01-05: arm=control hook_type=claim, hook \"Your dog could smell sugar in two Olympic pools.\""
-    },
-    {
-      "id": 12,
-      "hook": "Why you should never use your phone while it charges in bed",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2027-01-06",
-      "priority": 20,
-      "slug": "phone-pillow",
-      "note": " | 2027-01-06: arm=A hook_type=reversal, hook \"You think overnight charging kills your battery. It doesn't.\""
-    },
-    {
-      "id": 13,
-      "hook": "What happens inside your mouth when you get a cavity",
-      "pillar": "body",
-      "status": "dropped",
-      "published": null,
-      "priority": null,
-      "note": " | Dropped 2026-12-19: can only open inside the body (weakest opening so far) and leans towards medical advice."
-    },
-    {
-      "id": 14,
-      "hook": "Why you get goosebumps",
-      "pillar": "body",
-      "status": "pending",
-      "published": null,
-      "priority": 20
-    },
-    {
-      "id": 15,
-      "hook": "What happens if you get locked in a hot car",
-      "pillar": "danger",
-      "status": "pending",
-      "published": null,
-      "priority": 90,
-      "note": " | 2026-12-11: summer topic, pushed back."
-    },
-    {
-      "id": 16,
-      "hook": "Why cats always land on their feet",
-      "pillar": "pets",
-      "status": "pending",
-      "published": null,
-      "priority": 20
-    },
-    {
-      "id": 17,
-      "hook": "How laser hair removal actually works",
-      "pillar": "body",
-      "status": "dropped",
-      "published": null,
-      "dropped_reason": "Dropped 2026-12-04: niche and reads like a clinic ad; low relevance to the broad US/UK audience.",
-      "priority": null
-    },
-    {
-      "id": 18,
-      "hook": "How a mosquito finds you in a dark room",
-      "pillar": "body",
-      "status": "pending",
-      "published": null,
-      "priority": 90,
-      "note": " | 2026-12-11: summer topic, pushed back."
-    },
-    {
-      "id": 19,
-      "hook": "What a blood donation does inside your body",
-      "pillar": "body",
-      "status": "dropped",
-      "published": null,
-      "priority": null,
-      "note": " | Dropped 2026-12-19: can only open inside the body (weakest opening so far) and leans towards medical advice."
-    },
-    {
-      "id": 20,
-      "hook": "What happens to your body when you drink an energy drink",
-      "pillar": "body",
-      "status": "pending",
-      "published": null,
-      "priority": 20
-    },
-    {
-      "id": 21,
-      "hook": "Why you should never jump into a lake on a hot day",
-      "pillar": "danger",
-      "status": "pending",
-      "published": null,
-      "priority": 90,
-      "note": "Deprioritised 2026-12-04: summer topic, revisit in June."
-    },
-    {
-      "id": 22,
-      "hook": "How a cloud weighs as much as elephants and still floats",
-      "pillar": "world",
-      "status": "pending",
-      "published": null,
-      "priority": 20
-    },
-    {
-      "id": 23,
-      "hook": "Why your stomach growls",
-      "pillar": "body",
-      "status": "pending",
-      "published": null,
-      "priority": 20
-    },
-    {
-      "id": 24,
-      "hook": "What your parrot's brain does when it talks",
-      "pillar": "pets",
-      "status": "dropped",
-      "published": null,
-      "dropped_reason": "Dropped 2026-12-04: parrots are a small-owner niche in US/UK; dogs/cats far stronger.",
-      "priority": null
-    },
-    {
-      "id": 25,
-      "hook": "How a microwave heats food from the inside",
-      "pillar": "world",
-      "status": "dropped",
-      "published": null,
-      "priority": null,
-      "note": " | Dropped 2026-12-11: Premise is a myth: microwaves heat the outer layer first, not from the inside."
-    },
-    {
-      "id": 26,
-      "hook": "What happens when lightning hits a plane",
-      "pillar": "danger",
-      "status": "pending",
-      "published": null,
-      "priority": 20
-    },
-    {
-      "id": 27,
-      "hook": "Why you remember your dreams only sometimes",
-      "pillar": "body",
-      "status": "pending",
-      "published": null,
-      "priority": 20
-    },
-    {
-      "id": 28,
-      "hook": "How a fish breathes underwater",
-      "pillar": "pets",
-      "status": "dropped",
-      "published": null,
-      "priority": null,
-      "note": " | Dropped 2026-12-11: Low curiosity, no practical takeaway."
-    },
-    {
-      "id": 29,
-      "hook": "What happens inside an elevator when the cable snaps",
-      "pillar": "danger",
-      "status": "pending",
-      "published": null,
-      "priority": 20
-    },
-    {
-      "id": 30,
-      "hook": "What actually happens inside you during a C-section?",
-      "pillar": "body",
-      "status": "dropped",
-      "published": null,
-      "dropped_reason": "Dropped 2026-12-04: sensitive medical topic, low broad curiosity, off-brand for a light explainer page.",
-      "priority": null
-    },
-    {
-      "id": 33,
-      "hook": "Why you should never warm your car in a closed garage",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2026-12-09",
-      "priority": 5,
-      "hook_line": "Never warm up your car with the garage door shut.",
-      "note": "Winter: US extreme-cold/winter storm warnings (NWS, Dec 2026). Mechanism: carbon monoxide is invisible/odourless, builds fast in enclosed space, binds to blood instead of oxygen. Safety framing only.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 34,
-      "hook": "What the flu actually does inside your body",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-07",
-      "priority": 3,
-      "hook_line": "The flu isn't what makes you ache. Your body is.",
-      "note": "Timely: record flu hospitalisations in England for time of year (UKHSA wk49, Guardian 3 Dec 2026); early US surge. Mechanism: virus hijacks airway cells, immune signals cause fever/aches. No treatment advice.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 35,
-      "hook": "Why a mince pie can be worse for a dog than chocolate",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2026-12-14",
-      "priority": 4,
-      "hook_line": "One grape can hurt a dog's kidneys. Scientists finally found why.",
-      "note": "Christmas pet hazards (mince pies, raisins). Tartaric acid hypothesis; say 'leading theory'. Tell people to call a vet, no home remedies. | 2026-12-11: reframed around raisins in mince pies/Christmas pudding (BVA hazard list). Hook: 'This Christmas treat can hurt a dog more than chocolate.' No doses; 'call a vet' only.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 36,
-      "hook": "Why the cold attacks your fingers first",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-12",
-      "priority": 2,
-      "hook_line": "In freezing cold, your body gives up your fingers on purpose.",
-      "note": "Winter. Mechanism: blood vessels narrow to protect core temperature; frostbite basics. No treatment steps beyond 'get warm, get help'. | 2026-12-11: time for the US cold snap (~Dec 17-20). Hook: 'In freezing cold, your body gives up your fingers on purpose.' Frame 1: red hands at a bus stop.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 37,
-      "hook": "Why cats purr (it's not just happiness)",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2026-12-11",
-      "priority": 1,
-      "hook_line": "Your cat isn't always purring because it's happy.",
-      "note": "Evergreen top search: 'why do cats purr' ~650k US/month. Purring when content, stressed or hurt; low-frequency vibration theories (say theory). | 2026-12-11 review: do first; narration already in voice/2026-12-11-cat-purr (and 12-10). Hook: 'Your cat isn't always purring because it's happy.' Frame 1: cat on a lap.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 38,
-      "hook": "Why yawns are contagious",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-08",
-      "priority": 4,
-      "hook_line": "You'll probably yawn before this video ends.",
-      "note": "Evergreen 'why do we yawn'. Built-in retention hook. Contagious yawning theories (empathy/social mirroring) — call them theories.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 39,
-      "hook": "What to do when your car hits black ice",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2026-12-05",
-      "priority": 1,
-      "hook_line": "Hit black ice? Never slam the brakes.",
-      "note": "Follows best performer (brake-failure). Winter driving advice (RAC/NWS). Ease off gas, steer gently where you want to go, don't slam brakes; ABS note. Keep 'never' hook.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 40,
-      "hook": "What chocolate does to a dog's heart",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2026-12-06",
-      "priority": 2,
-      "hook_line": "One chocolate bar can make a dog's heart race for hours.",
-      "note": "Christmas vet warnings. Theobromine: dogs clear it very slowly; dark chocolate worst. Tell people to call a vet; no dose numbers per weight.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 41,
-      "hook": "Why snow makes the world go quiet",
-      "pillar": "world",
-      "status": "done",
-      "published": "2026-12-27",
-      "priority": 9,
-      "hook_line": "Fresh snow actually eats sound.",
-      "note": "Hidden worlds + winter. Snowpack is mostly air pockets that absorb sound waves.",
-      "added": "2026-12-04 weekly review"
-    },
-    {
-      "id": 42,
-      "hook": "Why you should never pour hot water on a frozen windshield",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2026-12-13",
-      "priority": 3,
-      "note": "Added 2026-12-11 review. Hook: 'Never pour hot water on a frozen windshield.' Frame 1: kettle over an iced car. Payoff: thermal shock can crack glass; what to do instead (engine + defrost, scraper). Cold snap ~Dec 17-20."
-    },
-    {
-      "id": 43,
-      "hook": "Why winter static shocks are so strong",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-15",
-      "priority": 5,
-      "note": "Added 2026-12-11 review. Hook: 'That door-handle zap is thousands of volts.' Frame 1: finger reaching for a handle. Dry winter air; tip: touch metal with a key first."
-    },
-    {
-      "id": 44,
-      "hook": "Why you should never plug a space heater into a power strip",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2026-12-16",
-      "priority": 6,
-      "note": "Added 2026-12-11 review. Hook: 'Never plug a space heater into a power strip.' Winter home-fire risk; payoff: plug straight into the wall, keep 3 ft clear."
-    },
-    {
-      "id": 45,
-      "hook": "Why one lily in a vase can kill a cat",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2026-12-18",
-      "priority": 7,
-      "note": "Added 2026-12-11 review. Hook: 'One lily in a vase can kill a cat.' Frame 1: cat sniffing a Christmas bouquet. Pollen/vase water are enough; payoff: keep lilies out of cat homes, call a vet at once. No doses."
-    },
-    {
-      "id": 46,
-      "hook": "Why you can't tickle yourself",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-19",
-      "priority": 8,
-      "note": "Added 2026-12-11 review. Participation hook (like the yawn video): 'Try tickling yourself right now. Nothing, right?' Brain predicts your own touch."
-    },
-    {
-      "id": 47,
-      "hook": "Why you should never sit in a running car with snow over the tailpipe",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2026-12-21",
-      "priority": 1,
-      "note": "Added 2026-12-19 review. Storm week. Hook: 'Never sit in a running car buried in snow.' Frame 1: car half-buried in a snowdrift, engine running. Mechanism: blocked exhaust pushes carbon monoxide into the cabin. Payoff: clear the tailpipe first, crack a window. Same recipe as black-ice/windshield. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-20 20:00 Cairo by an earlier batch run (videos/2026-12-20-tailpipe.mp4). If the owner cancels that post, set back to pending. | 2026-12-21: re-made in the Lemo pop-art style (vertical), voice Kokoro am_michael (ElevenLabs voice step failed), hook_type=reversal, arm=B. Replaces the earlier 2026-12-20 batch item."
-    },
-    {
-      "id": 48,
-      "hook": "Does going out with wet hair give you a cold?",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-21",
-      "priority": 2,
-      "note": "Added 2026-12-19 review. Top-searched winter myth. Hook: 'Wet hair in the cold won't give you a cold.' Frame 1: someone stepping into snow with dripping hair. Colds are viruses; cold air may only lower nose defences slightly. No medical advice. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-21 20:00 Cairo by an earlier batch run (videos/2026-12-21-wet-hair.mp4). If the owner cancels that post, set back to pending."
-    },
-    {
-      "id": 49,
-      "hook": "How fast a dry Christmas tree catches fire",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2026-12-22",
-      "priority": 3,
-      "note": "Added 2026-12-19 review. Hook: 'A dry Christmas tree can burn in under a minute.' Frame 1: living room, tree, lights. Payoff: water it daily, lights off at night. Check exact figures against a fire-safety source before scripting. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-22 20:00 Cairo by an earlier batch run (videos/2026-12-22-tree-fire.mp4). If the owner cancels that post, set back to pending."
-    },
-    {
-      "id": 50,
-      "hook": "Never let your cat play with tinsel",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2026-12-23",
-      "priority": 4,
-      "note": "Added 2026-12-19 review. Vet holiday-hazard lists (ASPCA, Parade). Frame 1: cat batting tinsel on the tree (animal acting, not the object). Mechanism: linear foreign body, intestines bunch up. Payoff: skip tinsel with cats; any string hanging from mouth/bottom = vet, don't pull. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-23 20:00 Cairo by an earlier batch run (videos/2026-12-23-tinsel.mp4). If the owner cancels that post, set back to pending."
-    },
-    {
-      "id": 51,
-      "hook": "Why you feel so sleepy after Christmas dinner (it's not the turkey)",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-24",
-      "priority": 5,
-      "note": "Added 2026-12-19 review. Myth-bust: tryptophan in turkey is no higher than in chicken; the big meal, carbs, alcohol and the afternoon dip do it. Frame 1: family dozing on the sofa. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-24 20:00 Cairo by an earlier batch run (videos/2026-12-24-after-dinner.mp4). If the owner cancels that post, set back to pending."
-    },
-    {
-      "id": 52,
-      "hook": "Why every snowflake has six arms",
-      "pillar": "world",
-      "status": "done",
-      "published": "2026-12-25",
-      "priority": 6,
-      "note": "Added 2026-12-19 review. Hidden worlds + snow forecasts. Hook: 'Every snowflake you've ever seen has six arms.' Frame 1: snow landing on a dark glove. Water molecules lock into a hexagon as they freeze. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-25 20:00 Cairo by an earlier batch run (videos/2026-12-25-snowflake.mp4). If the owner cancels that post, set back to pending."
-    },
-    {
-      "id": 53,
-      "hook": "Why you should wipe your dog's paws after a winter walk",
-      "pillar": "pets",
-      "status": "done",
-      "published": "2026-12-26",
-      "priority": 7,
-      "note": "Added 2026-12-19 review. Hook: 'Never let your dog lick its paws after a winter walk.' Frame 1: dog licking a paw by the door. Road salt / ice melt and antifreeze; payoff: wipe paws with a damp cloth. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-26 20:00 Cairo by an earlier batch run (videos/2026-12-26-dog-paws.mp4). If the owner cancels that post, set back to pending."
-    },
-    {
-      "id": 54,
-      "hook": "Why your teeth chatter in the cold",
-      "pillar": "body",
-      "status": "done",
-      "published": "2026-12-29",
-      "priority": 11,
-      "note": "Added 2026-12-19 review. Winter. Involuntary shivering of jaw muscles to make heat."
-    },
-    {
-      "id": 55,
-      "hook": "Why you should never drop a frozen turkey into hot oil",
-      "pillar": "danger",
-      "status": "done",
-      "published": "2026-12-30",
-      "priority": 12,
-      "note": "Added 2026-12-19 review. Holiday fryer fires; water flashes to steam and throws oil. Strong visual. Also usable at Thanksgiving."
-    }
-  ]
+ "note": "Topic queue for the Peekside daily video. The daily task takes the first 'pending' item (lowest 'priority' first, then list order) and marks it 'done' with the date. The weekly review may add, reorder (priority) or drop items.",
+ "topics": [
+  {
+   "id": 31,
+   "hook": "What actually happens to your muscles the day after the gym",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-04",
+   "priority": 1,
+   "note": "TikTok trending: gym training (35.7M). Owner picked it. Mechanism: delayed onset muscle soreness (DOMS), micro-tears, repair; avoid the lactic-acid myth, no treatment advice."
+  },
+  {
+   "id": 32,
+   "hook": "How a spoon cancels the shaking in your hand",
+   "pillar": "body",
+   "status": "dropped",
+   "published": null,
+   "priority": null,
+   "note": "TikTok trending: tremor spoon (+1000%). Mechanism only: sensors + motors move opposite to the tremor; no medical/treatment advice, no brand names. | Dropped 2026-12-11: Niche, product-like and medical-device adjacent."
+  },
+  {
+   "id": 1,
+   "hook": "This is how your dog really sees you",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-11-30"
+  },
+  {
+   "id": 2,
+   "hook": "What happens to your body when you crack your knuckles?",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-01"
+  },
+  {
+   "id": 3,
+   "hook": "Never do this if your brakes fail on the highway",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2026-12-02"
+  },
+  {
+   "id": 4,
+   "hook": "Why you should never hold in a sneeze",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-03"
+  },
+  {
+   "id": 5,
+   "hook": "Why your cat's eyes glow in the dark",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-12-31",
+   "priority": 20
+  },
+  {
+   "id": 6,
+   "hook": "What really happens when you get a brain freeze",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-28",
+   "priority": 10
+  },
+  {
+   "id": 7,
+   "hook": "Where does the fat go when you lose weight?",
+   "pillar": "body",
+   "status": "done",
+   "published": "2027-01-01",
+   "priority": 20
+  },
+  {
+   "id": 8,
+   "hook": "What happens if you swallow chewing gum?",
+   "pillar": "body",
+   "status": "done",
+   "published": "2027-01-02",
+   "priority": 20
+  },
+  {
+   "id": 9,
+   "hook": "How a car airbag inflates faster than you can blink",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2027-01-03",
+   "priority": 20
+  },
+  {
+   "id": 10,
+   "hook": "Your brain cleans itself while you sleep — here's how",
+   "pillar": "body",
+   "status": "done",
+   "published": "2027-01-04",
+   "priority": 20
+  },
+  {
+   "id": 11,
+   "hook": "What a dog's nose smells that you can't",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2027-01-05",
+   "priority": 20,
+   "slug": "dog-nose",
+   "note": " | 2027-01-05: arm=control hook_type=claim, hook \"Your dog could smell sugar in two Olympic pools.\""
+  },
+  {
+   "id": 12,
+   "hook": "Why you should never use your phone while it charges in bed",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2027-01-06",
+   "priority": 20,
+   "slug": "phone-pillow",
+   "note": " | 2027-01-06: arm=A hook_type=reversal, hook \"You think overnight charging kills your battery. It doesn't.\""
+  },
+  {
+   "id": 13,
+   "hook": "What happens inside your mouth when you get a cavity",
+   "pillar": "body",
+   "status": "dropped",
+   "published": null,
+   "priority": null,
+   "note": " | Dropped 2026-12-19: can only open inside the body (weakest opening so far) and leans towards medical advice."
+  },
+  {
+   "id": 14,
+   "hook": "Why you get goosebumps",
+   "pillar": "body",
+   "status": "done",
+   "published": "2027-01-07",
+   "priority": 20,
+   "note": "2026-12-24 run: \"Never count on goosebumps to keep you warm.\" arm=B hook_type=claim. Sources: NIH Research Matters (Jul 2020), Harvard Stem Cell Institute (Jul 2020), Live Science."
+  },
+  {
+   "id": 15,
+   "hook": "What happens if you get locked in a hot car",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null,
+   "priority": 90,
+   "note": " | 2026-12-11: summer topic, pushed back."
+  },
+  {
+   "id": 16,
+   "hook": "Why cats always land on their feet",
+   "pillar": "pets",
+   "status": "pending",
+   "published": null,
+   "priority": 20
+  },
+  {
+   "id": 17,
+   "hook": "How laser hair removal actually works",
+   "pillar": "body",
+   "status": "dropped",
+   "published": null,
+   "dropped_reason": "Dropped 2026-12-04: niche and reads like a clinic ad; low relevance to the broad US/UK audience.",
+   "priority": null
+  },
+  {
+   "id": 18,
+   "hook": "How a mosquito finds you in a dark room",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 90,
+   "note": " | 2026-12-11: summer topic, pushed back."
+  },
+  {
+   "id": 19,
+   "hook": "What a blood donation does inside your body",
+   "pillar": "body",
+   "status": "dropped",
+   "published": null,
+   "priority": null,
+   "note": " | Dropped 2026-12-19: can only open inside the body (weakest opening so far) and leans towards medical advice."
+  },
+  {
+   "id": 20,
+   "hook": "What happens to your body when you drink an energy drink",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 20
+  },
+  {
+   "id": 21,
+   "hook": "Why you should never jump into a lake on a hot day",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null,
+   "priority": 90,
+   "note": "Deprioritised 2026-12-04: summer topic, revisit in June."
+  },
+  {
+   "id": 22,
+   "hook": "How a cloud weighs as much as elephants and still floats",
+   "pillar": "world",
+   "status": "pending",
+   "published": null,
+   "priority": 20
+  },
+  {
+   "id": 23,
+   "hook": "Why your stomach growls",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 20
+  },
+  {
+   "id": 24,
+   "hook": "What your parrot's brain does when it talks",
+   "pillar": "pets",
+   "status": "dropped",
+   "published": null,
+   "dropped_reason": "Dropped 2026-12-04: parrots are a small-owner niche in US/UK; dogs/cats far stronger.",
+   "priority": null
+  },
+  {
+   "id": 25,
+   "hook": "How a microwave heats food from the inside",
+   "pillar": "world",
+   "status": "dropped",
+   "published": null,
+   "priority": null,
+   "note": " | Dropped 2026-12-11: Premise is a myth: microwaves heat the outer layer first, not from the inside."
+  },
+  {
+   "id": 26,
+   "hook": "What happens when lightning hits a plane",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null,
+   "priority": 20
+  },
+  {
+   "id": 27,
+   "hook": "Why you remember your dreams only sometimes",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 20
+  },
+  {
+   "id": 28,
+   "hook": "How a fish breathes underwater",
+   "pillar": "pets",
+   "status": "dropped",
+   "published": null,
+   "priority": null,
+   "note": " | Dropped 2026-12-11: Low curiosity, no practical takeaway."
+  },
+  {
+   "id": 29,
+   "hook": "What happens inside an elevator when the cable snaps",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null,
+   "priority": 20
+  },
+  {
+   "id": 30,
+   "hook": "What actually happens inside you during a C-section?",
+   "pillar": "body",
+   "status": "dropped",
+   "published": null,
+   "dropped_reason": "Dropped 2026-12-04: sensitive medical topic, low broad curiosity, off-brand for a light explainer page.",
+   "priority": null
+  },
+  {
+   "id": 33,
+   "hook": "Why you should never warm your car in a closed garage",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2026-12-09",
+   "priority": 5,
+   "hook_line": "Never warm up your car with the garage door shut.",
+   "note": "Winter: US extreme-cold/winter storm warnings (NWS, Dec 2026). Mechanism: carbon monoxide is invisible/odourless, builds fast in enclosed space, binds to blood instead of oxygen. Safety framing only.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 34,
+   "hook": "What the flu actually does inside your body",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-07",
+   "priority": 3,
+   "hook_line": "The flu isn't what makes you ache. Your body is.",
+   "note": "Timely: record flu hospitalisations in England for time of year (UKHSA wk49, Guardian 3 Dec 2026); early US surge. Mechanism: virus hijacks airway cells, immune signals cause fever/aches. No treatment advice.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 35,
+   "hook": "Why a mince pie can be worse for a dog than chocolate",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-12-14",
+   "priority": 4,
+   "hook_line": "One grape can hurt a dog's kidneys. Scientists finally found why.",
+   "note": "Christmas pet hazards (mince pies, raisins). Tartaric acid hypothesis; say 'leading theory'. Tell people to call a vet, no home remedies. | 2026-12-11: reframed around raisins in mince pies/Christmas pudding (BVA hazard list). Hook: 'This Christmas treat can hurt a dog more than chocolate.' No doses; 'call a vet' only.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 36,
+   "hook": "Why the cold attacks your fingers first",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-12",
+   "priority": 2,
+   "hook_line": "In freezing cold, your body gives up your fingers on purpose.",
+   "note": "Winter. Mechanism: blood vessels narrow to protect core temperature; frostbite basics. No treatment steps beyond 'get warm, get help'. | 2026-12-11: time for the US cold snap (~Dec 17-20). Hook: 'In freezing cold, your body gives up your fingers on purpose.' Frame 1: red hands at a bus stop.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 37,
+   "hook": "Why cats purr (it's not just happiness)",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-12-11",
+   "priority": 1,
+   "hook_line": "Your cat isn't always purring because it's happy.",
+   "note": "Evergreen top search: 'why do cats purr' ~650k US/month. Purring when content, stressed or hurt; low-frequency vibration theories (say theory). | 2026-12-11 review: do first; narration already in voice/2026-12-11-cat-purr (and 12-10). Hook: 'Your cat isn't always purring because it's happy.' Frame 1: cat on a lap.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 38,
+   "hook": "Why yawns are contagious",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-08",
+   "priority": 4,
+   "hook_line": "You'll probably yawn before this video ends.",
+   "note": "Evergreen 'why do we yawn'. Built-in retention hook. Contagious yawning theories (empathy/social mirroring) — call them theories.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 39,
+   "hook": "What to do when your car hits black ice",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2026-12-05",
+   "priority": 1,
+   "hook_line": "Hit black ice? Never slam the brakes.",
+   "note": "Follows best performer (brake-failure). Winter driving advice (RAC/NWS). Ease off gas, steer gently where you want to go, don't slam brakes; ABS note. Keep 'never' hook.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 40,
+   "hook": "What chocolate does to a dog's heart",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-12-06",
+   "priority": 2,
+   "hook_line": "One chocolate bar can make a dog's heart race for hours.",
+   "note": "Christmas vet warnings. Theobromine: dogs clear it very slowly; dark chocolate worst. Tell people to call a vet; no dose numbers per weight.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 41,
+   "hook": "Why snow makes the world go quiet",
+   "pillar": "world",
+   "status": "done",
+   "published": "2026-12-27",
+   "priority": 9,
+   "hook_line": "Fresh snow actually eats sound.",
+   "note": "Hidden worlds + winter. Snowpack is mostly air pockets that absorb sound waves.",
+   "added": "2026-12-04 weekly review"
+  },
+  {
+   "id": 42,
+   "hook": "Why you should never pour hot water on a frozen windshield",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2026-12-13",
+   "priority": 3,
+   "note": "Added 2026-12-11 review. Hook: 'Never pour hot water on a frozen windshield.' Frame 1: kettle over an iced car. Payoff: thermal shock can crack glass; what to do instead (engine + defrost, scraper). Cold snap ~Dec 17-20."
+  },
+  {
+   "id": 43,
+   "hook": "Why winter static shocks are so strong",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-15",
+   "priority": 5,
+   "note": "Added 2026-12-11 review. Hook: 'That door-handle zap is thousands of volts.' Frame 1: finger reaching for a handle. Dry winter air; tip: touch metal with a key first."
+  },
+  {
+   "id": 44,
+   "hook": "Why you should never plug a space heater into a power strip",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2026-12-16",
+   "priority": 6,
+   "note": "Added 2026-12-11 review. Hook: 'Never plug a space heater into a power strip.' Winter home-fire risk; payoff: plug straight into the wall, keep 3 ft clear."
+  },
+  {
+   "id": 45,
+   "hook": "Why one lily in a vase can kill a cat",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-12-18",
+   "priority": 7,
+   "note": "Added 2026-12-11 review. Hook: 'One lily in a vase can kill a cat.' Frame 1: cat sniffing a Christmas bouquet. Pollen/vase water are enough; payoff: keep lilies out of cat homes, call a vet at once. No doses."
+  },
+  {
+   "id": 46,
+   "hook": "Why you can't tickle yourself",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-19",
+   "priority": 8,
+   "note": "Added 2026-12-11 review. Participation hook (like the yawn video): 'Try tickling yourself right now. Nothing, right?' Brain predicts your own touch."
+  },
+  {
+   "id": 47,
+   "hook": "Why you should never sit in a running car with snow over the tailpipe",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2026-12-21",
+   "priority": 1,
+   "note": "Added 2026-12-19 review. Storm week. Hook: 'Never sit in a running car buried in snow.' Frame 1: car half-buried in a snowdrift, engine running. Mechanism: blocked exhaust pushes carbon monoxide into the cabin. Payoff: clear the tailpipe first, crack a window. Same recipe as black-ice/windshield. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-20 20:00 Cairo by an earlier batch run (videos/2026-12-20-tailpipe.mp4). If the owner cancels that post, set back to pending. | 2026-12-21: re-made in the Lemo pop-art style (vertical), voice Kokoro am_michael (ElevenLabs voice step failed), hook_type=reversal, arm=B. Replaces the earlier 2026-12-20 batch item."
+  },
+  {
+   "id": 48,
+   "hook": "Does going out with wet hair give you a cold?",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-21",
+   "priority": 2,
+   "note": "Added 2026-12-19 review. Top-searched winter myth. Hook: 'Wet hair in the cold won't give you a cold.' Frame 1: someone stepping into snow with dripping hair. Colds are viruses; cold air may only lower nose defences slightly. No medical advice. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-21 20:00 Cairo by an earlier batch run (videos/2026-12-21-wet-hair.mp4). If the owner cancels that post, set back to pending."
+  },
+  {
+   "id": 49,
+   "hook": "How fast a dry Christmas tree catches fire",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2026-12-22",
+   "priority": 3,
+   "note": "Added 2026-12-19 review. Hook: 'A dry Christmas tree can burn in under a minute.' Frame 1: living room, tree, lights. Payoff: water it daily, lights off at night. Check exact figures against a fire-safety source before scripting. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-22 20:00 Cairo by an earlier batch run (videos/2026-12-22-tree-fire.mp4). If the owner cancels that post, set back to pending."
+  },
+  {
+   "id": 50,
+   "hook": "Never let your cat play with tinsel",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-12-23",
+   "priority": 4,
+   "note": "Added 2026-12-19 review. Vet holiday-hazard lists (ASPCA, Parade). Frame 1: cat batting tinsel on the tree (animal acting, not the object). Mechanism: linear foreign body, intestines bunch up. Payoff: skip tinsel with cats; any string hanging from mouth/bottom = vet, don't pull. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-23 20:00 Cairo by an earlier batch run (videos/2026-12-23-tinsel.mp4). If the owner cancels that post, set back to pending."
+  },
+  {
+   "id": 51,
+   "hook": "Why you feel so sleepy after Christmas dinner (it's not the turkey)",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-24",
+   "priority": 5,
+   "note": "Added 2026-12-19 review. Myth-bust: tryptophan in turkey is no higher than in chicken; the big meal, carbs, alcohol and the afternoon dip do it. Frame 1: family dozing on the sofa. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-24 20:00 Cairo by an earlier batch run (videos/2026-12-24-after-dinner.mp4). If the owner cancels that post, set back to pending."
+  },
+  {
+   "id": 52,
+   "hook": "Why every snowflake has six arms",
+   "pillar": "world",
+   "status": "done",
+   "published": "2026-12-25",
+   "priority": 6,
+   "note": "Added 2026-12-19 review. Hidden worlds + snow forecasts. Hook: 'Every snowflake you've ever seen has six arms.' Frame 1: snow landing on a dark glove. Water molecules lock into a hexagon as they freeze. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-25 20:00 Cairo by an earlier batch run (videos/2026-12-25-snowflake.mp4). If the owner cancels that post, set back to pending."
+  },
+  {
+   "id": 53,
+   "hook": "Why you should wipe your dog's paws after a winter walk",
+   "pillar": "pets",
+   "status": "done",
+   "published": "2026-12-26",
+   "priority": 7,
+   "note": "Added 2026-12-19 review. Hook: 'Never let your dog lick its paws after a winter walk.' Frame 1: dog licking a paw by the door. Road salt / ice melt and antifreeze; payoff: wipe paws with a damp cloth. | 2026-12-19 bookkeeping: already made and scheduled on SocialBee for 2026-12-26 20:00 Cairo by an earlier batch run (videos/2026-12-26-dog-paws.mp4). If the owner cancels that post, set back to pending."
+  },
+  {
+   "id": 54,
+   "hook": "Why your teeth chatter in the cold",
+   "pillar": "body",
+   "status": "done",
+   "published": "2026-12-29",
+   "priority": 11,
+   "note": "Added 2026-12-19 review. Winter. Involuntary shivering of jaw muscles to make heat."
+  },
+  {
+   "id": 55,
+   "hook": "Why you should never drop a frozen turkey into hot oil",
+   "pillar": "danger",
+   "status": "done",
+   "published": "2026-12-30",
+   "priority": 12,
+   "note": "Added 2026-12-19 review. Holiday fryer fires; water flashes to steam and throws oil. Strong visual. Also usable at Thanksgiving."
+  }
+ ]
 }
