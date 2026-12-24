@@ -1,0 +1,396 @@
+{
+ "kind": "tts",
+ "out": "studio/glim3/voice",
+ "items": [
+  {
+   "id": "01-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Who are you?"
+  },
+  {
+   "id": "02-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom?"
+  },
+  {
+   "id": "03-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Honey! There's a child eating our cereal!"
+  },
+  {
+   "id": "04-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Put the spoon down. Slowly."
+  },
+  {
+   "id": "05-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That's your mom. She has never met you."
+  },
+  {
+   "id": "06-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Here's the rule. Every midnight, everyone on Earth forgets you."
+  },
+  {
+   "id": "07-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It only ends if one person can hold on to you until morning."
+  },
+  {
+   "id": "08-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Photos lose you. Notes go blank."
+  },
+  {
+   "id": "09-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Biscuit remembers you perfectly. Biscuit is not a person. You checked."
+  },
+  {
+   "id": "10-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Can the stranger have the yellow chair? Nobody ever uses it."
+  },
+  {
+   "id": "11-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It has been your chair your whole life."
+  },
+  {
+   "id": "12-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Day two. You bring proof."
+  },
+  {
+   "id": "13-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom hums when she's nervous. Dad cries at dog food commercials. And there's secret chocolate behind the rice."
+  },
+  {
+   "id": "14-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "We have chocolate?"
+  },
+  {
+   "id": "15-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "How long have you been watching our house?"
+  },
+  {
+   "id": "16-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So facts don't make you family. Facts make you a spy."
+  },
+  {
+   "id": "17-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You put up a tent in the garden. Biscuit moves in too. He doesn't need proof."
+  },
+  {
+   "id": "18-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Every morning, everyone wonders whose it is."
+  },
+  {
+   "id": "19-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Day four. You find the good part. By midnight, nobody will remember it was you."
+  },
+  {
+   "id": "20-TEACHER",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "And who are you?"
+  },
+  {
+   "id": "21-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm the new principal. Everybody go home."
+  },
+  {
+   "id": "22-MAN",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "That cake was for a wedding!"
+  },
+  {
+   "id": "23-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Congratulations!"
+  },
+  {
+   "id": "24-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Day four is the best day of your life."
+  },
+  {
+   "id": "25-MAN",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "Have you seen this person?"
+  },
+  {
+   "id": "26-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He looks lovely."
+  },
+  {
+   "id": "27-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "They remember the cake. They just can't remember you."
+  },
+  {
+   "id": "28-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Day six. Your family is having a yard sale."
+  },
+  {
+   "id": "29-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Five dollars for the chair. Nobody's ever sat in it."
+  },
+  {
+   "id": "30-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Why is it yellow?"
+  },
+  {
+   "id": "31-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "We must have painted it for somebody."
+  },
+  {
+   "id": "32-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "For who?"
+  },
+  {
+   "id": "33-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I can't remember who."
+  },
+  {
+   "id": "34-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Sold."
+  },
+  {
+   "id": "35-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You just bought your own chair. Now you need somewhere to put it."
+  },
+  {
+   "id": "36-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Day seven. The chair is gone. It's back at the kitchen table, right where it always was."
+  },
+  {
+   "id": "37-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Biscuit. Was that you?"
+  },
+  {
+   "id": "38-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I sold this. To somebody."
+  },
+  {
+   "id": "39-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Every day, your dad puts it back on the grass. Every morning, it's in the kitchen again. You never see who moves it."
+  },
+  {
+   "id": "40-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Then there's Theo. The first time, becoming best friends took a year. Now you do it every day."
+  },
+  {
+   "id": "41-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Sharks or robots?"
+  },
+  {
+   "id": "42-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Sharks driving robots."
+  },
+  {
+   "id": "43-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Where have you been all my life?"
+  },
+  {
+   "id": "44-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Eleven seconds. A new record."
+  },
+  {
+   "id": "45-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And at midnight, back to zero."
+  },
+  {
+   "id": "46-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You're my new best friend."
+  },
+  {
+   "id": "47-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She tells you that every afternoon. Every afternoon, she says, \"new.\""
+  },
+  {
+   "id": "48-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "But there are always two cups. She sets yours out before you even get there."
+  },
+  {
+   "id": "49-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So on day ten, you tell Pip everything. She doesn't ask for proof. She asks for snacks."
+  },
+  {
+   "id": "50-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "If I don't fall asleep, I can't forget you."
+  },
+  {
+   "id": "51-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You try it all. A drawing on the glass. A note on her pajamas. Enough gummy bears to keep a horse awake."
+  },
+  {
+   "id": "52-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I'm holding on. See?"
+  },
+  {
+   "id": "53-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I won't forget you. I won't forget you. I won't..."
+  },
+  {
+   "id": "54-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Hi. Who are you?"
+  },
+  {
+   "id": "55-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She doesn't know you. But she's still holding your sleeve."
+  },
+  {
+   "id": "56-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nobody. Go to sleep."
+  },
+  {
+   "id": "57-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Day eleven. If you leave, nobody has to forget you again."
+  },
+  {
+   "id": "58-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Biscuit. Move."
+  },
+  {
+   "id": "59-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It was never Biscuit."
+  },
+  {
+   "id": "60-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Again? Pip, why do you bring that in every morning?"
+  },
+  {
+   "id": "61-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It goes here."
+  },
+  {
+   "id": "62-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "That chair's taken."
+  },
+  {
+   "id": "63-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "By who?"
+  },
+  {
+   "id": "64-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I don't know. But they're late."
+  },
+  {
+   "id": "65-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "This part is real. Scientists showed sad films to five people with severe memory loss. Minutes later, most could barely remember the films. All five were still sad."
+  },
+  {
+   "id": "66-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Three people live in this house. Your mom just put out four bowls."
+  },
+  {
+   "id": "67-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Pip lost your face, your voice, and every day you ever spent together. Until today, she was only saving a chair. This morning, she's saving it for somebody."
+  },
+  {
+   "id": "68-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Last night, you let go. She didn't."
+  },
+  {
+   "id": "69-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "One person. Until morning."
+  },
+  {
+   "id": "70-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Hi. You don't know me, but..."
+  },
+  {
+   "id": "71-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Your cereal's getting soggy."
+  },
+  {
+   "id": "72-PIP",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You're late!"
+  },
+  {
+   "id": "73-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "And you owe me two dollars."
+  },
+  {
+   "id": "74-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "For the record, Biscuit knew the whole time."
+  },
+  {
+   "id": "75-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Of course, now everyone remembers you. And everything you did. Especially day four."
+  },
+  {
+   "id": "76-PRIN",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "I hear you have my job."
+  },
+  {
+   "id": "77-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Sharks driving robots!"
+  },
+  {
+   "id": "78-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "If everyone forgot you tonight, who would save your chair? Tell us in the comments."
+  }
+ ]
+}

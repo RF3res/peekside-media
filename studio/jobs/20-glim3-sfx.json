@@ -1,0 +1,162 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim3/sfx",
+ "items": [
+  {
+   "id": "mom_hum",
+   "text": "a woman quietly humming a simple nervous little tune to herself, close, no words, no music",
+   "seconds": 4.0,
+   "loop": false
+  },
+  {
+   "id": "mom_hum_b",
+   "text": "soft nervous humming by an adult woman, mouth closed, short wandering melody, quiet kitchen",
+   "seconds": 4.0,
+   "loop": false
+  },
+  {
+   "id": "milk",
+   "text": "milk pouring over the rim of a full glass and splattering on a wooden table",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "spoon_clink",
+   "text": "one tiny clink of a metal spoon against a ceramic bowl",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "kitchen",
+   "text": "quiet morning kitchen room tone, faint fridge hum, distant birds outside",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "clock_spin",
+   "text": "clock hands spinning fast, rapid mechanical ticking speeding up",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "clock_tick",
+   "text": "loud wall clock ticking steadily once per second, close, tense",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "midnight_bell",
+   "text": "one single soft deep bell toll with a long gentle decay",
+   "seconds": 3.0,
+   "loop": false
+  },
+  {
+   "id": "tent",
+   "text": "small camping tent fabric rustling as a dog flops down with a sigh",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "class_cheer",
+   "text": "classroom of children cheering wildly, papers thrown in the air",
+   "seconds": 2.5,
+   "loop": false
+  },
+  {
+   "id": "cake_bite",
+   "text": "one enormous squishy cartoon bite into a soft cream cake",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "street",
+   "text": "quiet small town street daytime ambience, a distant car, a few voices",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "poster",
+   "text": "paper poster slapped on a wall and tacked with two taps of a hammer",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "bills",
+   "text": "a few paper dollar bills placed down on a folding table",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "dog_crunch",
+   "text": "small dog crunching and swallowing one biscuit treat",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "stopwatch",
+   "text": "fast stopwatch ticking",
+   "seconds": 4.0,
+   "loop": true
+  },
+  {
+   "id": "stopwatch_stop",
+   "text": "stopwatch button click with a short bright beep",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "tea",
+   "text": "tiny toy tea cup set down on a saucer, light plastic clink",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "fade_away",
+   "text": "soft magical shimmer dissolving into nothing, descending, sad",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "glow_down",
+   "text": "gentle warm synth hum powering down softly, a small light dimming",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "dog_shuffle",
+   "text": "small dog paws shuffling sideways on gravel",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "chair_scrape",
+   "text": "slow heavy wooden chair being pushed across a wooden kitchen floor, long scrape",
+   "seconds": 3.0,
+   "loop": false
+  },
+  {
+   "id": "projector",
+   "text": "old film projector running quietly",
+   "seconds": 5.0,
+   "loop": true
+  },
+  {
+   "id": "bowl",
+   "text": "one ceramic bowl set down gently on a wooden table",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "bag_drop",
+   "text": "full school backpack dropped on a kitchen floor, soft thump",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "knock_slow",
+   "text": "three slow heavy knocks on a wooden front door, long pause between each knock",
+   "seconds": 3.0,
+   "loop": false
+  }
+ ]
+}

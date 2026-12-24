@@ -1,0 +1,66 @@
+{
+ "kind": "tts",
+ "out": "studio/glim3/voice-takes",
+ "items": [
+  {
+   "id": "02-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom?"
+  },
+  {
+   "id": "02-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom?"
+  },
+  {
+   "id": "34-DAD-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Sold."
+  },
+  {
+   "id": "34-DAD-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Sold."
+  },
+  {
+   "id": "47-N-b",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She tells you that every afternoon. Every afternoon, she says, \"new.\""
+  },
+  {
+   "id": "47-N-c",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She tells you that every afternoon. Every afternoon, she says, \"new.\""
+  },
+  {
+   "id": "53-PIP-b",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I won't forget you. I won't forget you. I won't..."
+  },
+  {
+   "id": "53-PIP-c",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I won't forget you. I won't forget you. I won't..."
+  },
+  {
+   "id": "56-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nobody. Go to sleep."
+  },
+  {
+   "id": "56-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nobody. Go to sleep."
+  },
+  {
+   "id": "77-THEO-b",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Sharks driving robots!"
+  },
+  {
+   "id": "77-THEO-c",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Sharks driving robots!"
+  }
+ ]
+}
