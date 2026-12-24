@@ -1,44 +1,15 @@
 {
  "before": {
-  "used": 6762,
+  "used": 8158,
   "limit": 40000,
   "reset_unix": 1800735657
  },
  "after": {
-  "used": 7960,
+  "used": 8158,
   "limit": 40000,
   "reset_unix": 1800735657
  },
- "failed": [
-  {
-   "id": "05-PLUM",
-   "error": "HTTP 404 {\"detail\":{\"type\":\"not_found\",\"code\":\"voice_not_found\",\"message\":\"A voice with voice_id 'pFZP5JQG7iQjIKuL6kE3' was not found.\",\"status\":\"voice_not_found\",\"request_id\":\"298f0c332c72734bc7ad6ac594c4c35a\"}}"
-  },
-  {
-   "id": "19-PLUM",
-   "error": "HTTP 404 {\"detail\":{\"type\":\"not_found\",\"code\":\"voice_not_found\",\"message\":\"A voice with voice_id 'pFZP5JQG7iQjIKuL6kE3' was not found.\",\"status\":\"voice_not_found\",\"request_id\":\"16445a72084f105022891e7d66fad215\"}}"
-  },
-  {
-   "id": "24-PLUM",
-   "error": "HTTP 404 {\"detail\":{\"type\":\"not_found\",\"code\":\"voice_not_found\",\"message\":\"A voice with voice_id 'pFZP5JQG7iQjIKuL6kE3' was not found.\",\"status\":\"voice_not_found\",\"request_id\":\"a34a00fcc83942c91d62163eecb88c34\"}}"
-  },
-  {
-   "id": "25-PLUM",
-   "error": "HTTP 404 {\"detail\":{\"type\":\"not_found\",\"code\":\"voice_not_found\",\"message\":\"A voice with voice_id 'pFZP5JQG7iQjIKuL6kE3' was not found.\",\"status\":\"voice_not_found\",\"request_id\":\"9209730a58ac19fd4076acd50177d379\"}}"
-  },
-  {
-   "id": "36-PLUM",
-   "error": "HTTP 404 {\"detail\":{\"type\":\"not_found\",\"code\":\"voice_not_found\",\"message\":\"A voice with voice_id 'pFZP5JQG7iQjIKuL6kE3' was not found.\",\"status\":\"voice_not_found\",\"request_id\":\"c0a8d1626a30366ee68d4b5a703223e5\"}}"
-  },
-  {
-   "id": "79-PLUM",
-   "error": "HTTP 404 {\"detail\":{\"type\":\"not_found\",\"code\":\"voice_not_found\",\"message\":\"A voice with voice_id 'pFZP5JQG7iQjIKuL6kE3' was not found.\",\"status\":\"voice_not_found\",\"request_id\":\"20a81e3f7c5f20d3a3b2f82a74f94601\"}}"
-  },
-  {
-   "id": "99-PLUM",
-   "error": "HTTP 404 {\"detail\":{\"type\":\"not_found\",\"code\":\"voice_not_found\",\"message\":\"A voice with voice_id 'pFZP5JQG7iQjIKuL6kE3' was not found.\",\"status\":\"voice_not_found\",\"request_id\":\"9e3e30cf5b5e788416dc51f3be4defed\"}}"
-  }
- ],
+ "failed": [],
  "voices": {
   "CwhRBWXzGAHq8TQ4Fs17": "Roger - Laid-Back, Casual, Resonant",
   "EXAVITQu4vr4xnSDxMaL": "Sarah - Mature, Reassuring, Confident",
