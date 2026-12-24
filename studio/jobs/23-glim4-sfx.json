@@ -1,0 +1,72 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim4/sfx",
+ "items": [
+  {
+   "id": "shrink_pop",
+   "text": "one short cartoon shrink sound, a quick descending slide whistle blip with a soft pop",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "grow_chime",
+   "text": "one bright happy ascending magical chime, short and warm",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "rage_bubble",
+   "text": "cartoon angry thought cloud appearing, low rumble with a puff of steam",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "bubble_crack",
+   "text": "thin glass bubble cracking then softly shattering, gentle",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "deflate",
+   "text": "cartoon balloon slowly deflating, soft and funny",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "phone_ring",
+   "text": "mobile phone ringing twice indoors",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "pencil_mark",
+   "text": "one short pencil line scratched on painted wood, close",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "vacuum",
+   "text": "loud household vacuum cleaner switching on, roaring close, then clicking off",
+   "seconds": 4.0,
+   "loop": false
+  },
+  {
+   "id": "squeak",
+   "text": "tiny high cartoon mouse-like squeak, one short peep",
+   "seconds": 0.5,
+   "loop": false
+  },
+  {
+   "id": "tail_swish",
+   "text": "big soft creature tail swishing once through the air",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "bed_bounce",
+   "text": "child bouncing on a creaky bed, three bounces",
+   "seconds": 1.8,
+   "loop": false
+  }
+ ]
+}

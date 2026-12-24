@@ -1,0 +1,526 @@
+{
+ "kind": "tts",
+ "out": "studio/glim4/voice",
+ "items": [
+  {
+   "id": "01-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You're okay, though. Right?"
+  },
+  {
+   "id": "02-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Say yes, and there will be nothing left of you."
+  },
+  {
+   "id": "03-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Were you slouching last year?"
+  },
+  {
+   "id": "04-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Here's the rule. Say yes when you mean no, and you shrink. The bigger the yes, the bigger the drop."
+  },
+  {
+   "id": "05-PLUM",
+   "voice_id": "pFZP5JQG7iQjIKuL6kE3",
+   "text": "Could you water my forty-two plants?"
+  },
+  {
+   "id": "06-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Sure!"
+  },
+  {
+   "id": "07-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Can I borrow your bike until summer?"
+  },
+  {
+   "id": "08-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Sure!"
+  },
+  {
+   "id": "09-TEACHER",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Would you play the tree again?"
+  },
+  {
+   "id": "10-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Love to!"
+  },
+  {
+   "id": "11-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "The doctor says it's a phase."
+  },
+  {
+   "id": "12-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You are famous for being easy. Your mom tells strangers."
+  },
+  {
+   "id": "13-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "My kid? Never one bit of trouble."
+  },
+  {
+   "id": "14-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "...Yep."
+  },
+  {
+   "id": "15-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "New Year's? All twenty of you? ...Sure!"
+  },
+  {
+   "id": "16-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You do some science."
+  },
+  {
+   "id": "17-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Pancakes?"
+  },
+  {
+   "id": "18-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes."
+  },
+  {
+   "id": "19-PLUM",
+   "voice_id": "pFZP5JQG7iQjIKuL6kE3",
+   "text": "Did you like the last one?"
+  },
+  {
+   "id": "20-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Loved it!"
+  },
+  {
+   "id": "21-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "A yes you mean is free. So the fix is easy. You just say no."
+  },
+  {
+   "id": "22-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Absolutely not."
+  },
+  {
+   "id": "23-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It only counts if a person hears it. The toaster is not a person."
+  },
+  {
+   "id": "24-PLUM",
+   "voice_id": "pFZP5JQG7iQjIKuL6kE3",
+   "text": "I'll bake you a bigger one!"
+  },
+  {
+   "id": "25-PLUM",
+   "voice_id": "pFZP5JQG7iQjIKuL6kE3",
+   "text": "You want it, right?"
+  },
+  {
+   "id": "26-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Maybe."
+  },
+  {
+   "id": "27-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Maybe is a yes wearing a hat."
+  },
+  {
+   "id": "28-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Traitor."
+  },
+  {
+   "id": "29-TEACHER",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Who wants to stay late and stack two hundred chairs?"
+  },
+  {
+   "id": "30-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Um... no?"
+  },
+  {
+   "id": "31-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It works. But only a scary no counts."
+  },
+  {
+   "id": "32-TEACHER",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Oh. All right."
+  },
+  {
+   "id": "33-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Kidding! I'll stack them! I'll bring more chairs!"
+  },
+  {
+   "id": "34-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It worked for four seconds."
+  },
+  {
+   "id": "35-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Here is the worst part. Everyone loves the new size."
+  },
+  {
+   "id": "36-PLUM",
+   "voice_id": "pFZP5JQG7iQjIKuL6kE3",
+   "text": "Sweetie, could you crawl under the sofa for my earring?"
+  },
+  {
+   "id": "37-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Totally!"
+  },
+  {
+   "id": "38-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Can you be my phone stand?"
+  },
+  {
+   "id": "39-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Little to the left."
+  },
+  {
+   "id": "40-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "My pleasure."
+  },
+  {
+   "id": "41-BAKER",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "My gingerbread man broke. Could you stand in the window? Just until closing time."
+  },
+  {
+   "id": "42-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'd be honored."
+  },
+  {
+   "id": "43-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You have never been so popular. You have never been so small."
+  },
+  {
+   "id": "44-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Your boy? All month? ...Sure!"
+  },
+  {
+   "id": "45-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Cousin Max can have your room. You don't mind, do you?"
+  },
+  {
+   "id": "46-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Where would I sleep?"
+  },
+  {
+   "id": "47-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You fit anywhere now! So that's a yes?"
+  },
+  {
+   "id": "48-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "...Yes."
+  },
+  {
+   "id": "49-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Max loves it."
+  },
+  {
+   "id": "50-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Theo carries you. Theo is your best friend. Theo picks the movie."
+  },
+  {
+   "id": "51-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Scary shark movie again, right?"
+  },
+  {
+   "id": "52-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "...My favorite."
+  },
+  {
+   "id": "53-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Wait. You only shrink when you don't mean it."
+  },
+  {
+   "id": "54-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Five years of shark movies."
+  },
+  {
+   "id": "55-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Do you actually like anything we do?"
+  },
+  {
+   "id": "56-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes! I like you."
+  },
+  {
+   "id": "57-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Don't. Not another one."
+  },
+  {
+   "id": "58-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "I don't need somebody who just agrees with me. I've got a mirror."
+  },
+  {
+   "id": "59-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You said yes so nobody would leave."
+  },
+  {
+   "id": "60-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom! Stop!"
+  },
+  {
+   "id": "61-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "My easy kid. Never minds the noise."
+  },
+  {
+   "id": "62-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "A thimble sized voice does not carry."
+  },
+  {
+   "id": "63-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Sweetie? Where are you?"
+  },
+  {
+   "id": "64-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Monday, the plants. Tuesday, the cake. Thursday..."
+  },
+  {
+   "id": "65-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Thursday was me."
+  },
+  {
+   "id": "66-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I kept saying how easy you were. I never asked what it was like."
+  },
+  {
+   "id": "67-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Oh. There you are."
+  },
+  {
+   "id": "68-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You're okay, though. Right?"
+  },
+  {
+   "id": "69-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "One more, and there is nothing left to measure."
+  },
+  {
+   "id": "70-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No."
+  },
+  {
+   "id": "71-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Did you say something?"
+  },
+  {
+   "id": "72-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Now you have to say it again."
+  },
+  {
+   "id": "73-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No! I'm not okay. I don't want to be easy."
+  },
+  {
+   "id": "74-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Okay. Tell me what you do want."
+  },
+  {
+   "id": "75-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The scarier the no, the bigger you get."
+  },
+  {
+   "id": "76-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "So... should Max keep your room?"
+  },
+  {
+   "id": "77-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No."
+  },
+  {
+   "id": "78-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No beet cake, thank you."
+  },
+  {
+   "id": "79-PLUM",
+   "voice_id": "pFZP5JQG7iQjIKuL6kE3",
+   "text": "Oh, thank goodness. I hate making it."
+  },
+  {
+   "id": "80-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I don't want to be the tree."
+  },
+  {
+   "id": "81-TEACHER",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Would you like to be the dragon?"
+  },
+  {
+   "id": "82-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "...Yes. Actually, yes."
+  },
+  {
+   "id": "83-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Your bike's in the garage."
+  },
+  {
+   "id": "84-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I hate shark movies."
+  },
+  {
+   "id": "85-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Even Shark Two?"
+  },
+  {
+   "id": "86-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No. Not even Shark Two."
+  },
+  {
+   "id": "87-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I want to play mini golf. With you."
+  },
+  {
+   "id": "88-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "I'm terrible at mini golf."
+  },
+  {
+   "id": "89-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I know."
+  },
+  {
+   "id": "90-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "So you'll let me win?"
+  },
+  {
+   "id": "91-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No."
+  },
+  {
+   "id": "92-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "...Let me get my shoes."
+  },
+  {
+   "id": "93-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "This part is real. In studies about turning down invitations, people usually expected it to go worse than the other side said it did."
+  },
+  {
+   "id": "94-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The face in your head is often worse than the real one."
+  },
+  {
+   "id": "95-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Look at you."
+  },
+  {
+   "id": "96-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Trash?"
+  },
+  {
+   "id": "97-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "...Ugh. Yes."
+  },
+  {
+   "id": "98-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "A grumpy yes is free, if you mean it."
+  },
+  {
+   "id": "99-PLUM",
+   "voice_id": "pFZP5JQG7iQjIKuL6kE3",
+   "text": "Could your mom water my plants?"
+  },
+  {
+   "id": "100-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Sure!"
+  },
+  {
+   "id": "101-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You were never the only one."
+  },
+  {
+   "id": "102-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. Do you even like plants?"
+  },
+  {
+   "id": "103-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "...I hate them."
+  },
+  {
+   "id": "104-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "What did you say yes to this week that you really didn't want to do? Tell us in the comments."
+  }
+ ]
+}
