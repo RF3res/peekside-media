@@ -1,0 +1,78 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim2/sfx",
+ "items": [
+  {
+   "id": "coin",
+   "text": "single small gold coin drops into a glass jar, bright clink, cartoon",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "coin_fast",
+   "text": "many small coins rapidly clinking down one after another, draining",
+   "seconds": 3.0,
+   "loop": false
+  },
+  {
+   "id": "lock",
+   "text": "a small zipper zips shut then a padlock clicks, cartoon",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "bus_idle",
+   "text": "parked city bus engine idling on an evening street",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "bus_leave",
+   "text": "city bus doors hiss shut and the bus pulls away",
+   "seconds": 3.0,
+   "loop": false
+  },
+  {
+   "id": "bark",
+   "text": "happy small dog barking twice excitedly",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "rustle",
+   "text": "something bursting out of a leafy bush",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "suitcase",
+   "text": "heavy suitcase drops flat onto pavement, soft thud",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "buzz",
+   "text": "phone vibrates twice on a bed",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "cloth",
+   "text": "gentle squeeze of fabric, soft cotton hand grip",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "evening",
+   "text": "quiet evening park, distant birds and a fountain",
+   "seconds": 6,
+   "loop": true
+  },
+  {
+   "id": "run",
+   "text": "child running fast on a gravel path, footsteps",
+   "seconds": 4.0,
+   "loop": true
+  }
+ ]
+}

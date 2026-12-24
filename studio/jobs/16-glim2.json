@@ -1,0 +1,221 @@
+{
+ "kind": "tts",
+ "out": "studio/glim2/voice",
+ "items": [
+  {
+   "id": "01-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What?"
+  },
+  {
+   "id": "02-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That was one coin. Tonight, you'll need every one."
+  },
+  {
+   "id": "03-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Starting today, every word costs a coin. Everyone gets fifty each morning. At midnight, leftovers vanish. At zero, your mouth locks. Not even a grunt."
+  },
+  {
+   "id": "04-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Writing costs the same. So does texting. Pointing is free."
+  },
+  {
+   "id": "05-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Eat."
+  },
+  {
+   "id": "06-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Your family has never been this quiet."
+  },
+  {
+   "id": "07-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Tonight Dad leaves for a job far away. Six months."
+  },
+  {
+   "id": "08-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Three squeezes. He's done it since you were little. You know what they mean. You shrug him off."
+  },
+  {
+   "id": "09-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "You'll miss me?"
+  },
+  {
+   "id": "10-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I will not even notice that you're gone."
+  },
+  {
+   "id": "11-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That was eight coins. It was also not true."
+  },
+  {
+   "id": "12-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So you make a plan. Save your coins. Fix it tonight."
+  },
+  {
+   "id": "13-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Dude! Did you see the game? The end? Where he, like, totally, actually..."
+  },
+  {
+   "id": "14-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Theo just spent his last coin on \"actually.\""
+  },
+  {
+   "id": "15-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What is it?"
+  },
+  {
+   "id": "16-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He wanted your fries."
+  },
+  {
+   "id": "17-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The teacher asks a question. Thirty kids study the ceiling. School has never been so peaceful."
+  },
+  {
+   "id": "18-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "A boy couldn't afford the word \"wait.\" So the bus didn't."
+  },
+  {
+   "id": "19-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You have thirty-eight. Your apology costs seventeen."
+  },
+  {
+   "id": "20-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Dad. I didn't mean it. I will miss you every single day. Please call me on Sundays."
+  },
+  {
+   "id": "21-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Easy."
+  },
+  {
+   "id": "22-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Biscuit is gone. Pip can't call him. She spent every coin asking Dad not to go."
+  },
+  {
+   "id": "23-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'll find him."
+  },
+  {
+   "id": "24-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Biscuit!"
+  },
+  {
+   "id": "25-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Biscuit!"
+  },
+  {
+   "id": "26-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Turns out dogs don't come for the first coin."
+  },
+  {
+   "id": "27-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Seventeen. Exactly one apology."
+  },
+  {
+   "id": "28-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Biscuit!"
+  },
+  {
+   "id": "29-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Four. Still enough for \"I'll miss you.\""
+  },
+  {
+   "id": "30-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Biscuit! Sausages! Please!"
+  },
+  {
+   "id": "31-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You do not have sausages."
+  },
+  {
+   "id": "32-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You!"
+  },
+  {
+   "id": "33-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That one just fell out."
+  },
+  {
+   "id": "34-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Zero. Your mouth will not work until midnight. Dad leaves in two minutes."
+  },
+  {
+   "id": "35-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "It's okay, kid."
+  },
+  {
+   "id": "36-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It's not okay. He's going to sit on that bus for nine hours, believing you."
+  },
+  {
+   "id": "37-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You have no words. You do have hands."
+  },
+  {
+   "id": "38-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Me too."
+  },
+  {
+   "id": "39-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "This part is real. Scientists had a stranger reach through a curtain and touch someone's arm. Love, gratitude, sympathy: people picked them out far more often than chance."
+  },
+  {
+   "id": "40-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And he's not a stranger."
+  },
+  {
+   "id": "41-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "At midnight you get fifty new coins."
+  },
+  {
+   "id": "42-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Dad. I noticed."
+  },
+  {
+   "id": "43-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "If you only had three words tonight, who would get them? Tell us in the comments."
+  }
+ ]
+}
