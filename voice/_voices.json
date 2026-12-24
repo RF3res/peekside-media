@@ -109,11 +109,16 @@
    "name": "Haytham - Energetic, Warm and Cheerful",
    "id": "IES4nrmZdUBHByLBde0P",
    "category": "professional"
+  },
+  {
+   "name": "Daniel - Warm, Confident & Compelling",
+   "id": "8GmsjNWRZ3Rk8VmRpvBZ",
+   "category": "professional"
   }
  ],
  "plan": {
   "tier": "starter",
-  "character_count": 6537,
+  "character_count": 6762,
   "character_limit": 40000,
   "status": "active"
  }
