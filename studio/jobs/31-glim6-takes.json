@@ -1,0 +1,106 @@
+{
+ "kind": "tts",
+ "out": "studio/glim6/voice-takes",
+ "items": [
+  {
+   "id": "001-BABY-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "001-BABY-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "025-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because I said so."
+  },
+  {
+   "id": "025-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because I said so."
+  },
+  {
+   "id": "061-BABY-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "061-BABY-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "097-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I told you once. Why do you never listen? Because I said so."
+  },
+  {
+   "id": "097-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I told you once. Why do you never listen? Because I said so."
+  },
+  {
+   "id": "101-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I did the voice."
+  },
+  {
+   "id": "101-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I did the voice."
+  },
+  {
+   "id": "121-BABY-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "121-BABY-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "123-BABY-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "123-BABY-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "129-BABY-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "129-BABY-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "139-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No. Now."
+  },
+  {
+   "id": "139-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No. Now."
+  },
+  {
+   "id": "155-BGRAN-b",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "155-BGRAN-c",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Unacceptable."
+  }
+ ]
+}

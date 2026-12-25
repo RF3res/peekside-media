@@ -1,0 +1,108 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim6/sfx",
+ "items": [
+  {
+   "id": "spoon_bang",
+   "text": "baby banging a plastic spoon on a high chair tray twice, comic",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "baby_cry",
+   "text": "a baby crying mildly, short fussy cry, not distressed",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "baby_howl",
+   "text": "a baby wailing loudly, comic sitcom cry, short",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "baby_gasp",
+   "text": "a small baby surprised gasp",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "baby_coo",
+   "text": "a happy baby coo and tiny giggle",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "timer_ding",
+   "text": "mechanical kitchen egg timer bell ringing once",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "timer_wind",
+   "text": "winding a mechanical kitchen egg timer, ratchet clicks",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "timer_tick",
+   "text": "small mechanical kitchen timer ticking steadily",
+   "seconds": 5.0,
+   "loop": true
+  },
+  {
+   "id": "tablet_ring",
+   "text": "friendly video call ringtone on a tablet",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "splat",
+   "text": "soft porridge splat on glass, cartoon",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "spoon_fly",
+   "text": "spoon whooshing through the air and clattering",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "model_spin",
+   "text": "light wooden solar system model spinning and rattling, one ball drops with a plop",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "phone_buzz",
+   "text": "phone vibrating twice on a wooden table",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "sing_bad",
+   "text": "a young person humming a simple lullaby badly and off key, gentle, no words",
+   "seconds": 4.0,
+   "loop": false
+  },
+  {
+   "id": "drawer_shut",
+   "text": "wooden kitchen drawer sliding shut with a soft thud",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "cupboard",
+   "text": "wooden cupboard door opening with a small creak",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "m_lullaby",
+   "text": "gentle warm lullaby on music box and soft strings, hopeful, slow, no vocals",
+   "seconds": 22.0,
+   "loop": true
+  }
+ ]
+}

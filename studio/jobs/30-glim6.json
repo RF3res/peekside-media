@@ -1,0 +1,816 @@
+{
+ "kind": "tts",
+ "out": "studio/glim6/voice",
+ "items": [
+  {
+   "id": "001-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "002-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. The baby's disappointed in me."
+  },
+  {
+   "id": "003-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "That's not a baby. That's your father."
+  },
+  {
+   "id": "004-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Your dad is ten months old. He still has notes."
+  },
+  {
+   "id": "005-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Oh, he's gone small. Whoever he's strictest with has to raise him."
+  },
+  {
+   "id": "006-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "For how long?"
+  },
+  {
+   "id": "007-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Till Monday at eight. Whatever you put in him, that's the dad you get back."
+  },
+  {
+   "id": "008-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You have two and a half days to raise your own father."
+  },
+  {
+   "id": "009-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Can't Mom do it?"
+  },
+  {
+   "id": "010-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I'll do the hot things and the heavy things. The raising is yours."
+  },
+  {
+   "id": "011-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "See that little line between his eyebrows?"
+  },
+  {
+   "id": "012-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I see one eyebrow having a meeting."
+  },
+  {
+   "id": "013-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "That's his strict. If it's there on Monday at eight, it stays."
+  },
+  {
+   "id": "014-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Forever?"
+  },
+  {
+   "id": "015-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "I've seen forever. It wears a tie."
+  },
+  {
+   "id": "016-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And if I do nothing?"
+  },
+  {
+   "id": "017-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "He'll raise himself. He'll use a spreadsheet."
+  },
+  {
+   "id": "018-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "He has a meeting Monday."
+  },
+  {
+   "id": "019-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He always has a meeting."
+  },
+  {
+   "id": "020-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He said he'd help with my planets. Three weeks ago."
+  },
+  {
+   "id": "021-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Later."
+  },
+  {
+   "id": "022-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Oh, you kept that one."
+  },
+  {
+   "id": "023-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "New house rules. No phones. Ever."
+  },
+  {
+   "id": "024-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Bed at eight. Vegetables first. And why?"
+  },
+  {
+   "id": "025-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because I said so."
+  },
+  {
+   "id": "026-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You've waited your whole life for that."
+  },
+  {
+   "id": "027-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Objection."
+  },
+  {
+   "id": "028-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Overruled."
+  },
+  {
+   "id": "029-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It's even better than I dreamed. Also, you'll make your bed."
+  },
+  {
+   "id": "030-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "He lives in a playpen."
+  },
+  {
+   "id": "031-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Then it'll be quick."
+  },
+  {
+   "id": "032-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Hmm. Is that your best?"
+  },
+  {
+   "id": "033-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Oh, that's him. That's exactly him."
+  },
+  {
+   "id": "034-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "When I cry, I get five minutes. Then we stop. Your rule."
+  },
+  {
+   "id": "035-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "There it is."
+  },
+  {
+   "id": "036-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's not strict. That's a tiny starter line."
+  },
+  {
+   "id": "037-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Okay. It got promoted."
+  },
+  {
+   "id": "038-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Rules made a line. So, no more rules. Ever."
+  },
+  {
+   "id": "039-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Banana."
+  },
+  {
+   "id": "040-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes."
+  },
+  {
+   "id": "041-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Other banana."
+  },
+  {
+   "id": "042-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Fine. Yes."
+  },
+  {
+   "id": "043-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Mom's banana."
+  },
+  {
+   "id": "044-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I don't have a banana."
+  },
+  {
+   "id": "045-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Well done. You've raised a regional manager."
+  },
+  {
+   "id": "046-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Phone."
+  },
+  {
+   "id": "047-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes. Is it about me?"
+  },
+  {
+   "id": "048-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Performance review."
+  },
+  {
+   "id": "049-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes, I suppose."
+  },
+  {
+   "id": "050-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "No line at all. No brakes either."
+  },
+  {
+   "id": "051-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "So I win."
+  },
+  {
+   "id": "052-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "On Monday he'll want your room. Who's going to say no?"
+  },
+  {
+   "id": "053-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Dad. Dad says no."
+  },
+  {
+   "id": "054-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "You're building that part, sweetheart."
+  },
+  {
+   "id": "055-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Mine."
+  },
+  {
+   "id": "056-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No."
+  },
+  {
+   "id": "057-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Oh, look. It's back."
+  },
+  {
+   "id": "058-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Some no. A small one."
+  },
+  {
+   "id": "059-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Rude."
+  },
+  {
+   "id": "060-BOSS",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "I need your father. Big meeting. Monday."
+  },
+  {
+   "id": "061-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "062-BOSS",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "Yes, that's him. He looks rested."
+  },
+  {
+   "id": "063-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He might be a bit different."
+  },
+  {
+   "id": "064-BOSS",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "Different gets fired. Eight sharp."
+  },
+  {
+   "id": "065-BOSS",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "Now that's leadership."
+  },
+  {
+   "id": "066-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Hey. You okay?"
+  },
+  {
+   "id": "067-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Later, Mom."
+  },
+  {
+   "id": "068-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Later. Now where have I heard that?"
+  },
+  {
+   "id": "069-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's different. I'm busy."
+  },
+  {
+   "id": "070-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Your dad says that. It catches, doesn't it?"
+  },
+  {
+   "id": "071-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He cries if I leave. He cries if I stay. He cried at a spoon. His own spoon."
+  },
+  {
+   "id": "072-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Did you try singing?"
+  },
+  {
+   "id": "073-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He said unacceptable. To the second verse."
+  },
+  {
+   "id": "074-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "What was wrong with the first?"
+  },
+  {
+   "id": "075-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's sending notes."
+  },
+  {
+   "id": "076-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Why does he even have that thing?"
+  },
+  {
+   "id": "077-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "It was his father's. When your dad cried, he got three minutes."
+  },
+  {
+   "id": "078-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Three?"
+  },
+  {
+   "id": "079-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Then the door shut. And I let it."
+  },
+  {
+   "id": "080-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Did he cry for you?"
+  },
+  {
+   "id": "081-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Through the door. Then one night he stopped."
+  },
+  {
+   "id": "082-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Isn't that good?"
+  },
+  {
+   "id": "083-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "I thought so."
+  },
+  {
+   "id": "084-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He gives me five."
+  },
+  {
+   "id": "085-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "He thought he was being generous."
+  },
+  {
+   "id": "086-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Last planet. Jupiter. Nobody breathe."
+  },
+  {
+   "id": "087-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Jupiter."
+  },
+  {
+   "id": "088-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes. Good word. Stay over there."
+  },
+  {
+   "id": "089-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Help."
+  },
+  {
+   "id": "090-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Now you want to help?"
+  },
+  {
+   "id": "091-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Help."
+  },
+  {
+   "id": "092-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Later."
+  },
+  {
+   "id": "093-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Have you eaten anything?"
+  },
+  {
+   "id": "094-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Later."
+  },
+  {
+   "id": "095-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Have you slept?"
+  },
+  {
+   "id": "096-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. I'm busy."
+  },
+  {
+   "id": "097-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I told you once. Why do you never listen? Because I said so."
+  },
+  {
+   "id": "098-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "That's what you do."
+  },
+  {
+   "id": "099-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What?"
+  },
+  {
+   "id": "100-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "When he uses that voice. You sit exactly like that."
+  },
+  {
+   "id": "101-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I did the voice."
+  },
+  {
+   "id": "102-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Look at him. He woke up sitting like that. I've ruined him, and I've got till eight."
+  },
+  {
+   "id": "103-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You were eight months old. I snapped at you. Then I cried in the pantry."
+  },
+  {
+   "id": "104-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You? You have a calm voice."
+  },
+  {
+   "id": "105-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I got it after. I went looking."
+  },
+  {
+   "id": "106-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "A scientist named Ed Tronick studied moms playing with babies under one. Face to face."
+  },
+  {
+   "id": "107-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Good moms or bad moms?"
+  },
+  {
+   "id": "108-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Just moms. How often do you think they were in step?"
+  },
+  {
+   "id": "109-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "All the time. Ninety percent."
+  },
+  {
+   "id": "110-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "About thirty. Or less."
+  },
+  {
+   "id": "111-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Thirty? If I got thirty on a test, he'd have notes."
+  },
+  {
+   "id": "112-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "The rest was missing and finding each other again."
+  },
+  {
+   "id": "113-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Those are moms. Mine's a dad. In a tie."
+  },
+  {
+   "id": "114-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "True. He didn't study you two. But his idea is that coming back helps."
+  },
+  {
+   "id": "115-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Did you come back?"
+  },
+  {
+   "id": "116-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Every time. You bit me twice."
+  },
+  {
+   "id": "117-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "His dad shut the door. Nobody ever came back."
+  },
+  {
+   "id": "118-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I did the voice. That was my fault, not yours."
+  },
+  {
+   "id": "119-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's okay. You can be mad."
+  },
+  {
+   "id": "120-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You can also be sticky. You're very good at it."
+  },
+  {
+   "id": "121-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "122-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yeah. It was. Want the second verse?"
+  },
+  {
+   "id": "123-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "124-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Great. There's a third."
+  },
+  {
+   "id": "125-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm new at this. I think you were new too."
+  },
+  {
+   "id": "126-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "I should have opened that door."
+  },
+  {
+   "id": "127-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's right here. Tell him."
+  },
+  {
+   "id": "128-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "My boy. It's Mom. I'm opening it."
+  },
+  {
+   "id": "129-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "130-GRANDMA",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Yes. It was."
+  },
+  {
+   "id": "131-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No. You don't have to do that."
+  },
+  {
+   "id": "132-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He got three minutes. You gave me five. I didn't know that was a present."
+  },
+  {
+   "id": "133-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I heard it. I'm still here."
+  },
+  {
+   "id": "134-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You've got school."
+  },
+  {
+   "id": "135-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Then I'll be late. Write me a note."
+  },
+  {
+   "id": "136-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Saying what?"
+  },
+  {
+   "id": "137-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Raising my father."
+  },
+  {
+   "id": "138-BABY",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Later?"
+  },
+  {
+   "id": "139-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No. Now."
+  },
+  {
+   "id": "140-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Why am I holding a spoon?"
+  },
+  {
+   "id": "141-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Long weekend."
+  },
+  {
+   "id": "142-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Remember anything?"
+  },
+  {
+   "id": "143-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Somebody singing. Badly."
+  },
+  {
+   "id": "144-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Rude."
+  },
+  {
+   "id": "145-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "What happened to Jupiter?"
+  },
+  {
+   "id": "146-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It moved into my shoe."
+  },
+  {
+   "id": "147-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Sit. We're fixing it."
+  },
+  {
+   "id": "148-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Who put that there?"
+  },
+  {
+   "id": "149-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I did the voice. That was my fault, not yours."
+  },
+  {
+   "id": "150-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I don't know where I got that."
+  },
+  {
+   "id": "151-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Me neither."
+  },
+  {
+   "id": "152-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Oh no. It runs in the family."
+  },
+  {
+   "id": "153-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Her neighbor has her."
+  },
+  {
+   "id": "154-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Who was she strictest with?"
+  },
+  {
+   "id": "155-BGRAN",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Unacceptable."
+  },
+  {
+   "id": "156-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Cancel my Monday. Get my keys."
+  },
+  {
+   "id": "157-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What about your meeting?"
+  },
+  {
+   "id": "158-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "She's crying. No timer this time."
+  },
+  {
+   "id": "159-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "How do I do this?"
+  },
+  {
+   "id": "160-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Badly. Then you come back."
+  },
+  {
+   "id": "161-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "One weekend raising your mom or dad. What's the first rule you'd change?"
+  },
+  {
+   "id": "162-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Think raising a dad is hard? Try being the only nice kid in a family of villains, with five days to make your grandpa scream."
+  }
+ ]
+}
