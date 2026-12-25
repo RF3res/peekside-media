@@ -146,9 +146,10 @@
    "id": 16,
    "hook": "Why cats always land on their feet",
    "pillar": "pets",
-   "status": "pending",
-   "published": null,
-   "priority": 20
+   "status": "done",
+   "published": "2027-01-08",
+   "priority": 20,
+   "note": " | Made 2026-12-25 for 2027-01-08: reversal hook \"Cats always land on their feet? They don't.\" (arm C)."
   },
   {
    "id": 17,
