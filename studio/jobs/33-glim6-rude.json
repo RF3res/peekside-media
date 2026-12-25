@@ -1,0 +1,16 @@
+{
+ "kind": "tts",
+ "out": "studio/glim6/voice-takes",
+ "items": [
+  {
+   "id": "059-BABY-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Rude."
+  },
+  {
+   "id": "059-BABY-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Rude!"
+  }
+ ]
+}
