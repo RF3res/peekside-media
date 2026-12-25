@@ -1,0 +1,711 @@
+{
+ "kind": "tts",
+ "out": "studio/glim5/voice",
+ "items": [
+  {
+   "id": "001-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Come quick! It's doing the dishes!"
+  },
+  {
+   "id": "002-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You looked tired."
+  },
+  {
+   "id": "003-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "It has concerns!"
+  },
+  {
+   "id": "004-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Did it notice you?"
+  },
+  {
+   "id": "005-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Enough. Friday. Midnight. Make me scream, or go and live with the pleasant people."
+  },
+  {
+   "id": "006-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You are the only nice kid in a family of villains. You have five days."
+  },
+  {
+   "id": "007-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Every child of this house fills the Scream Jar."
+  },
+  {
+   "id": "008-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I did mine at five. Wasps."
+  },
+  {
+   "id": "009-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I did mine at seven. Kazoo."
+  },
+  {
+   "id": "010-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I did mine at nine. I cancelled Christmas."
+  },
+  {
+   "id": "011-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You brought it back."
+  },
+  {
+   "id": "012-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "In January. That was the cruel part."
+  },
+  {
+   "id": "013-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And if I can't?"
+  },
+  {
+   "id": "014-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Then you're not one of us."
+  },
+  {
+   "id": "015-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Pleasant people sound lovely. Pleasant people don't have Vex."
+  },
+  {
+   "id": "016-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Are you warm enough?"
+  },
+  {
+   "id": "017-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "018-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Nothing you do reaches him. And in eighty years, he has never helped anyone."
+  },
+  {
+   "id": "019-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Not once. Not even by accident."
+  },
+  {
+   "id": "020-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Stop being nice at him. It's like tickling a fridge."
+  },
+  {
+   "id": "021-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Don't panic. It's in your blood. Show me your evil laugh."
+  },
+  {
+   "id": "022-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Ha. ... Ha, ha."
+  },
+  {
+   "id": "023-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Meaner. Like you just ruined a wedding."
+  },
+  {
+   "id": "024-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Ha ha ha! ...I hope they're okay."
+  },
+  {
+   "id": "025-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Who?"
+  },
+  {
+   "id": "026-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "The wedding people."
+  },
+  {
+   "id": "027-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Step one. Pick a victim. Step two. Never learn their name. Once you know their name, it's over."
+  },
+  {
+   "id": "028-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What if they're wearing a name tag?"
+  },
+  {
+   "id": "029-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Then you look away, child."
+  },
+  {
+   "id": "030-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "And no saying sorry."
+  },
+  {
+   "id": "031-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Sorry."
+  },
+  {
+   "id": "032-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "That! Right there!"
+  },
+  {
+   "id": "033-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Step three. If you feel bad, that's a warning sign. Walk it off."
+  },
+  {
+   "id": "034-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Easy one. Take a rattle from a baby."
+  },
+  {
+   "id": "035-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Rules. No helping, no smiling, no waving."
+  },
+  {
+   "id": "036-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What about a small wave?"
+  },
+  {
+   "id": "037-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "That is how it starts."
+  },
+  {
+   "id": "038-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's been through a lot. I'll give it back."
+  },
+  {
+   "id": "039-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It's been one second."
+  },
+  {
+   "id": "040-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It was a long second for him."
+  },
+  {
+   "id": "041-BMOM",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "He's never gone quiet like that. Are you free Saturdays?"
+  },
+  {
+   "id": "042-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Do not be free Saturdays."
+  },
+  {
+   "id": "043-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I took a rattle."
+  },
+  {
+   "id": "044-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "And?"
+  },
+  {
+   "id": "045-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And I fixed his squeaky wheel."
+  },
+  {
+   "id": "046-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Did you at least steal the oil?"
+  },
+  {
+   "id": "047-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I brought my own."
+  },
+  {
+   "id": "048-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "049-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Trip him."
+  },
+  {
+   "id": "050-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "What is that?"
+  },
+  {
+   "id": "051-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Just a small label."
+  },
+  {
+   "id": "052-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Thirty steps. Twenty. Stop smiling, he can see your teeth."
+  },
+  {
+   "id": "053-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's just where I keep them."
+  },
+  {
+   "id": "054-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "He's close. Closer. Do not look at his face."
+  },
+  {
+   "id": "055-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's got a bad knee."
+  },
+  {
+   "id": "056-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Perfect!"
+  },
+  {
+   "id": "057-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "String! There's a string! I put it there! I'm so sorry!"
+  },
+  {
+   "id": "058-GARY",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "Aw. Nobody ever warns me. Forty years. Dogs, sprinklers, one goose. You're the first."
+  },
+  {
+   "id": "059-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Do you want some water? What's your name?"
+  },
+  {
+   "id": "060-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Not the name!"
+  },
+  {
+   "id": "061-GARY",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "It's Gary. Barbecue's Saturday. You're invited."
+  },
+  {
+   "id": "062-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Hi, Gary."
+  },
+  {
+   "id": "063-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Am I invited?"
+  },
+  {
+   "id": "064-GARY",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "Are you going to trip anyone?"
+  },
+  {
+   "id": "065-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "...I'll think about it."
+  },
+  {
+   "id": "066-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You can't do evil. Fine. You just have to look like you did."
+  },
+  {
+   "id": "067-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Tell him you sold the moon. The buyer picks it up at nine."
+  },
+  {
+   "id": "068-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Grandpa. I sold... the moon."
+  },
+  {
+   "id": "069-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Oh, my beautiful criminal."
+  },
+  {
+   "id": "070-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I didn't sell anything. Vex drew it. She drew it really well, though. Look at the shading."
+  },
+  {
+   "id": "071-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "But I already bought a moon-stealing hat."
+  },
+  {
+   "id": "072-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I told the neighbours! I told the bad neighbours!"
+  },
+  {
+   "id": "073-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "074-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You complimented me during the crime."
+  },
+  {
+   "id": "075-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "If you leave, who checks under here?"
+  },
+  {
+   "id": "076-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You're not scared of anything."
+  },
+  {
+   "id": "077-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I'm not scared. I just like it checked."
+  },
+  {
+   "id": "078-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Anything?"
+  },
+  {
+   "id": "079-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "One sock. Very guilty looking."
+  },
+  {
+   "id": "080-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Good. Keep an eye on it."
+  },
+  {
+   "id": "081-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "At midnight, this town loses every weekend. Forever. And you pull the lever."
+  },
+  {
+   "id": "082-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "No Saturdays. No Sundays. No sleeping in. Just Monday, Monday, Monday."
+  },
+  {
+   "id": "083-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's very thorough."
+  },
+  {
+   "id": "084-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Thank you. I added a second Monday, for flavour."
+  },
+  {
+   "id": "085-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "My kid."
+  },
+  {
+   "id": "086-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Dad... people have plans."
+  },
+  {
+   "id": "087-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Had plans."
+  },
+  {
+   "id": "088-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Gary has a barbecue."
+  },
+  {
+   "id": "089-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Who is Gary? Why do you know a Gary?"
+  },
+  {
+   "id": "090-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Also your screw's coming out. Let me tighten it, so you don't get hurt."
+  },
+  {
+   "id": "091-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "That screw was loose on purpose! Nine years. I built that for nine years."
+  },
+  {
+   "id": "092-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You don't even try to be ours."
+  },
+  {
+   "id": "093-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I did try. I tried all week."
+  },
+  {
+   "id": "094-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I watched you label the string."
+  },
+  {
+   "id": "095-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "...It was hard to see."
+  },
+  {
+   "id": "096-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Pack a coat. Out there they make you wave at neighbours."
+  },
+  {
+   "id": "097-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Well. The baby's mum wants me Saturdays."
+  },
+  {
+   "id": "098-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "She can't have you."
+  },
+  {
+   "id": "099-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It's not a present. It's broken."
+  },
+  {
+   "id": "100-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "...It's mostly broken."
+  },
+  {
+   "id": "101-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Do you have anything on where pleasant people live?"
+  },
+  {
+   "id": "102-LIBRARIAN",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Everywhere, hon. Try next door."
+  },
+  {
+   "id": "103-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm getting sent there. Unless I make my grandpa scream by midnight."
+  },
+  {
+   "id": "104-LIBRARIAN",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Oh. An enemy."
+  },
+  {
+   "id": "105-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I don't have enemies. I have a grandpa."
+  },
+  {
+   "id": "106-LIBRARIAN",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Try Benjamin Franklin. Careful, it's very old. So is the late fee."
+  },
+  {
+   "id": "107-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Franklin had a man who did not like him."
+  },
+  {
+   "id": "108-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Did he bring him tea?"
+  },
+  {
+   "id": "109-LIBRARIAN",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Worse. He asked him for something."
+  },
+  {
+   "id": "110-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He asked to borrow one of the man's rare books."
+  },
+  {
+   "id": "111-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And he said yes?"
+  },
+  {
+   "id": "112-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The man sent it. A week later Franklin gave it back with a big thank-you. They were friends until the man died."
+  },
+  {
+   "id": "113-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You don't be nice to him. You let him be nice to you."
+  },
+  {
+   "id": "114-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Well? Poison? Thievery? Another blanket?"
+  },
+  {
+   "id": "115-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Grandpa... could you help me?"
+  },
+  {
+   "id": "116-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Is that allowed?"
+  },
+  {
+   "id": "117-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I need a book. You're the only one who'd know a really good one."
+  },
+  {
+   "id": "118-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "The only one?"
+  },
+  {
+   "id": "119-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Don't listen. It's doing something."
+  },
+  {
+   "id": "120-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "The only one."
+  },
+  {
+   "id": "121-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Take it. Page thirty is the best."
+  },
+  {
+   "id": "122-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Start there. It's not too hard for you."
+  },
+  {
+   "id": "123-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You found me an easy one."
+  },
+  {
+   "id": "124-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "No, I didn't."
+  },
+  {
+   "id": "125-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Then why is your bookmark in it?"
+  },
+  {
+   "id": "126-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "That was just there."
+  },
+  {
+   "id": "127-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It was not. I saw him move it."
+  },
+  {
+   "id": "128-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Silence, traitor."
+  },
+  {
+   "id": "129-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You saved my place. With your own bookmark. Thank you, Grandpa."
+  },
+  {
+   "id": "130-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "I... helped... a child."
+  },
+  {
+   "id": "131-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You tricked an old man into goodness. Using his own heart."
+  },
+  {
+   "id": "132-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "...You're so ours."
+  },
+  {
+   "id": "133-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "That is the cruellest thing I have ever seen."
+  },
+  {
+   "id": "134-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I only did wasps."
+  },
+  {
+   "id": "135-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "My kid!"
+  },
+  {
+   "id": "136-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "So you're staying?"
+  },
+  {
+   "id": "137-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm staying."
+  },
+  {
+   "id": "138-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Your nightlight's still in there."
+  },
+  {
+   "id": "139-VEX",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It's broken. Keep it on."
+  },
+  {
+   "id": "140-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "...Did you want the second volume?"
+  },
+  {
+   "id": "141-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "What's the nicest thing you ever did that got you in trouble?"
+  }
+ ]
+}

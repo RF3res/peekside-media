@@ -1,0 +1,96 @@
+{
+ "kind": "tts",
+ "out": "studio/glim5/voice-takes",
+ "items": [
+  {
+   "id": "017-GRANDPA-b",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "017-GRANDPA-c",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "022-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Ha. ... Ha, ha."
+  },
+  {
+   "id": "022-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Ha. ... Ha, ha."
+  },
+  {
+   "id": "048-GRANDPA-b",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "048-GRANDPA-c",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "073-GRANDPA-b",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "073-GRANDPA-c",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Cute."
+  },
+  {
+   "id": "085-DAD-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "My kid."
+  },
+  {
+   "id": "085-DAD-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "My kid."
+  },
+  {
+   "id": "092-MOM-b",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You don't even try to be ours."
+  },
+  {
+   "id": "092-MOM-c",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You don't even try to be ours."
+  },
+  {
+   "id": "130-GRANDPA-b",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "I... helped... a child."
+  },
+  {
+   "id": "130-GRANDPA-c",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "I... helped... a child."
+  },
+  {
+   "id": "132-MOM-b",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "...You're so ours."
+  },
+  {
+   "id": "132-MOM-c",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "...You're so ours."
+  },
+  {
+   "id": "135-DAD-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "My kid!"
+  },
+  {
+   "id": "135-DAD-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "My kid!"
+  }
+ ]
+}

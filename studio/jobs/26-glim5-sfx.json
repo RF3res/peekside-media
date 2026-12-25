@@ -1,0 +1,108 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim5/sfx",
+ "items": [
+  {
+   "id": "grandpa_scream",
+   "text": "a very old man screaming in theatrical cartoon horror, one long rising scream",
+   "seconds": 3.5,
+   "loop": false
+  },
+  {
+   "id": "mom_scream",
+   "text": "a woman shrieking in theatrical cartoon horror, short and comic",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "jar_swirl",
+   "text": "magical whoosh swirling into a glass jar, rising suction",
+   "seconds": 2.2,
+   "loop": false
+  },
+  {
+   "id": "jar_clink",
+   "text": "glass jar lid closing with a bright clink",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "jar_tap",
+   "text": "fingernail tapping twice on an empty glass jar",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "squeak_wheel",
+   "text": "small rusty stroller wheel squeaking a few times",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "paper_flip",
+   "text": "large paper flip chart page turning over",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "string_twang",
+   "text": "taut string plucked, short cartoon twang",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "lever",
+   "text": "heavy metal lever grabbed with a mechanical creak",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "machine_fold",
+   "text": "big machine collapsing and folding up with clunks and a final sad hiss",
+   "seconds": 2.6,
+   "loop": false
+  },
+  {
+   "id": "machine_hum",
+   "text": "large cartoon mad science machine humming and bubbling",
+   "seconds": 6.0,
+   "loop": true
+  },
+  {
+   "id": "screw",
+   "text": "small metal screw being tightened with squeaks",
+   "seconds": 1.0,
+   "loop": false
+  },
+  {
+   "id": "click_light",
+   "text": "small plastic switch click and a tiny flicker buzz",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "knock",
+   "text": "three gentle knocks on a wooden bedroom door",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "clock_tick",
+   "text": "loud old clock ticking steadily, tense",
+   "seconds": 5.0,
+   "loop": true
+  },
+  {
+   "id": "thunder_small",
+   "text": "tiny private storm cloud rumbling softly with a small zap",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "m_villain",
+   "text": "sneaky comic villain theme, plucked strings and bassoon, mischievous, no vocals",
+   "seconds": 20.0,
+   "loop": true
+  }
+ ]
+}
