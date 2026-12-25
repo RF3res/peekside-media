@@ -1,11 +1,11 @@
 {
  "before": {
-  "used": 8250,
+  "used": 10770,
   "limit": 40000,
   "reset_unix": 1800735657
  },
  "after": {
-  "used": 10550,
+  "used": 10770,
   "limit": 40000,
   "reset_unix": 1800735657
  },
