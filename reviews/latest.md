@@ -1,93 +1,91 @@
-# Peekside weekly review — 2026-12-19 (week 3)
+# Peekside weekly review — 2026-12-25 (week 4)
 
-Window: videos published 2026-12-11 → 2026-12-18 (Metricool brand 8475762), with 2026-11-21 → 2026-12-19 (28 days) for context.
-**Small sample (7 videos, and only Facebook has per-video numbers this week). Every pattern below is tentative.**
+Window: videos published 2026-12-18 → 2026-12-25, with 2026-11-27 → 2026-12-25 (28 days) for context.
+**Only YouTube can be measured this week, and YouTube Analytics lags about 3 days (Dec 23–25 have public view counts only). Every pattern below is tentative.**
 
 ## 0. Problems found (fix first)
 
-1. **Instagram and TikTok are no longer connected to Metricool.** The brand now lists only Facebook and YouTube. Instagram reels, Instagram account evolution and TikTok videos all return zero rows for the last 28 days (last week they returned data). We cannot see views, skip rate, watch time or shares on our two best-measured networks. **Owner action: reconnect Instagram and TikTok to the Peekside brand in Metricool.** (Nothing the review or daily task can do from here.)
-2. **YouTube per-video numbers are still empty** in Metricool (only 3 old Shorts listed, with no views). The public channel page and RSS feed could not be read by our web tools this week. Only channel-level daily views and subscribers are available.
-3. **No video on Dec 17.** Dec 15 (static-shock) and Dec 18 (lily-cat) both failed the SocialBee step first (TikTok "schedule is in the past"); static-shock went out manually, lily-cat went out at 01:00 Cairo on Dec 19 instead of 20:00. The lead-time rule in posts/RULES.md (≥3 h between commit and postTime; after 17:00 Cairo → next evening 20:00) must be followed every day.
-4. log.csv no longer gets a platform post id (Zapier/SocialBee ids only), so per-video matching depends on caption text. Keep the hook as the first caption line so videos can be matched.
-5. Facebook delivered **static-shock to 1 viewer** (same thing happened to dog-chocolate on Dec 6). That is a distribution failure, not a verdict on the topic: don't judge static-shock on it.
+1. **Metricool now has YouTube only.** Facebook dropped out this week too (Instagram and TikTok were already gone). Facebook reels, Instagram reels and TikTok videos all return zero rows for 28 days, and Metricool's YouTube per-video tables are empty. YouTube per-video numbers below come from the Windsor.ai YouTube connection (read-only). **Owner action: reconnect Facebook, Instagram and TikTok to the Peekside brand in Metricool.**
+2. **YouTube stopped distributing the channel on Dec 19–20, then started to recover.** Daily channel views: Dec 11–14 ≈ 900–1,330/day → Dec 17: 320 → Dec 18: 229 → **Dec 19: 6 → Dec 20: 1** → Dec 21: 26 → Dec 22: 85. Old Shorts stopped getting views too, so this was channel-level, not one weak video. Tickle (Dec 19) and snow-tailpipe (Dec 21) have **1 view each**. Both are public with no age restriction. The cause is not visible in the data. It coincides with: the bulk scheduling of Dec 19–20 (a 7-post batch on Dec 19, then 13 posts scheduled within 5 minutes on Dec 20, with old-system posts deleted and re-made), a second 7-minute compilation of already-posted Shorts (Dec 20, 0 views; the Dec 13 compilations got 1 view each), and the heater title starting with a stray Arabic letter ("و Never Plug…"). **Owner action: open YouTube Studio and check for any notice (policy, reused content, copyright) on the channel or on the tickle / snow-tailpipe Shorts.**
+3. **The posting queue runs 14 days ahead.** Videos are already scheduled through **Jan 8** (snow-quiet Dec 27, brain-freeze … airbag Dec 28–Jan 3, brain-wash … cat-feet Jan 4–8). Anything this review changes only reaches viewers from Jan 9, and winter/Christmas topics are landing in January. Rule 1 below shrinks the lead to 7 days without leaving any day empty.
+4. phone-pillow (Jan 6): the Zapier run timed out; the post most likely exists but is unverified in SocialBee (owner to check).
 
-## 1. The week in numbers
+## 1. The week in numbers (YouTube Shorts)
 
-Facebook reels (views as of Dec 19; Facebook reports reach = 0 and average watch time = 0 for every reel, i.e. not provided):
+| Date | Video (hook) | Pillar · hook · length | Views | Avg viewed | Likes | Shares |
+|---|---|---|---|---|---|---|
+| Dec 18 | lily-cat — "One lily in a vase can kill a cat." | pets · claim · 41s | 204 | 52% (31.7s) | 2 | 0 |
+| Dec 19 | tickle — "Try tickling yourself right now." | body · participation · 34s | **1** | – | 0 | 0 |
+| Dec 20 | weekly compilation (7 min) | mixed | 0 | – | – | – |
+| Dec 21 | snow-tailpipe — "Never sit in a running car buried in snow." | danger · never · 39s | **1** | – | 0 | 0 |
+| Dec 22 | tree-fire — "A dry Christmas tree fills a room with fire" | danger · claim · 29s | 24 | 55% | 0 | 0 |
+| Dec 23 | tinsel — "Tinsel can send your cat to surgery" | pets · claim · 26s | 109 (77 in analytics) | 33% (9.4s) | 0 | 0 |
+| Dec 24 | after-dinner — "Big holiday meals put you to sleep" | body · reversal · 25s | 112 (public count) | not synced | 1 | – |
+| **Dec 25** | **snowflake — "Every snowflake has six arms"** | world · claim · 28s | **416 in ~13 h** (public count) | not synced | 5 | – |
 
-| Date | Video (hook) | Pillar · hook type · length | FB views | FB likes | FB comments |
-|---|---|---|---|---|---|
-| Dec 11 | cat-purr — "Your cat isn't always purring because it's happy." | pets · claim · 31.5s | 252 | 4 | 0 |
-| Dec 12 | cold-fingers — "In the cold, your body sacrifices your fingers." | body · claim · 38.3s | 192 | 7 | 0 |
-| **Dec 13** | **windshield-hot-water — "Never pour hot water on a frozen windshield."** | danger · "never" · 30.0s | **382** | 3 | **2** |
-| Dec 13 | weekly compilation (13 videos, 8 min) | mixed | 225 | **11** | 1 |
-| Dec 14 | dog-mince-pie — "Never let your dog near a mince pie." | pets · "never" · 29.7s | 144 | 3 | 0 |
-| Dec 15 | static-shock — "That door-handle zap is thousands of volts." | body · claim · 31.6s | **1** (not distributed) | 0 | 0 |
-| Dec 16 | heater-power-strip — "Never plug a space heater into a power strip." | danger · "never" · 35.0s | 221 (3 days) | 4 | 0 |
-| Dec 18 | lily-cat — "One lily in a vase can kill a cat." | pets · claim · 40.5s | 30 (<1 day) | 1 | 0 |
+Week total ≈ 870 views vs ≈ 6,000 the week before. Subscribers flat at 12. Comments on YouTube in 28 days: 3 ("28 degrees is pretty warm" on cold-fingers; two one-word). Facebook, Instagram, TikTok: not available. Watch time on those networks, skip rate, saves: not available.
 
-Context: Facebook median for the 16 earlier reels ≈ 210 views. Only windshield (1.8×) clearly beat it; nothing reached the 3× "winner" bar.
-
-YouTube channel (Metricool, all videos): daily views Dec 11: 1,337 · Dec 12: 1,157 · Dec 13: 1,051 · Dec 14: 907 · Dec 15: 642 · Dec 16: 883 (Dec 17–18 not synced). ≈ 6,000 views in 6 days, still drifting down from 1,500/day in early December. Subscribers 8 → 12 (+4 this week).
-Instagram, TikTok: not available (disconnected from Metricool). Watch time / retention / skip rate: not available on any network this week. Shares and saves: not available.
+**28-day context (16 Shorts published Nov 30–Dec 16, now mature):** every Short landed between 767 and 1,300 views (median 1,038). None was pushed past YouTube's first test audience. Best by views: cat-purr 1,300 (also most likes 23, most shares 3), knuckle-crack 1,269, black-ice 1,259. Best by share of the video watched: flu-aches 148% (people re-watched), dog-mince-pie 103%, windshield 99%, hold-sneeze 78%. Worst: muscle-soreness 44% (44s), cold-fingers and dog-vision 50% (39s / 61s).
 
 ## 2. What held attention, what flopped (tentative)
 
-- **Best: windshield-hot-water** — most Facebook views of the week and the only comments (2). Same recipe as last week's winner black-ice: a "Never do X" command about a car in winter, frame 1 is an everyday outside scene (kettle over an iced windshield), a practical "do this instead", 30 seconds, posted during a real cold snap. Two weeks running, the winter-car "never" video is the best one.
-- **Heater-power-strip** (danger · never) is on track for an average-to-good result (221 in 3 days).
-- **Weakest: dog-mince-pie** (144, lowest normal delivery). Christmas pet-food hazards have now underperformed twice (chocolate, mince pie). Likely reason: the danger is invisible (nothing happens on screen in the first seconds; the harm comes hours later inside the dog), and the caption asked three questions at once. Pets content itself is not the problem — cat-purr (252) and dog-vision (205) did fine when frame 1 showed the animal doing something familiar.
-- **Static-shock** can't be judged (Facebook showed it to 1 person).
-- **The compilation** got the most likes of any post (11) — long-form catch-up works as a like-magnet on Facebook, not as a reach driver.
-- **Length:** the two best (windshield 30s, black-ice 31s) are the shortest. lily-cat ran 40.5s and cold-fingers 38.3s — both above the 28–33s band. Keep 28–33s.
-- **Experiment (30-day test):** 1 upload each in arm A (static-shock), B (heater-power-strip), C (lily-cat). Far below the 6-per-arm minimum; no result yet.
+- **"Never do X" hooks hold attention best.** 7 "never" Shorts averaged **75% of the video watched** vs **52%** for 5 plain-claim Shorts. Views were similar, so the hook wins on holding, not on reach yet.
+- **Re-watch is what breaks the 1,000-view ceiling.** Only flu-aches passed 100% (it was watched more than once on average) and windshield / mince-pie came close. Both short (30–36s) and ended on a line that sends you back to the start. All other Shorts stopped at the first test batch.
+- **Length:** Shorts ≤33s averaged 77% watched vs 68% for ≥36s. The very short new scripts (tinsel 26s, after-dinner 25s) did not help: tinsel lost viewers by second 9 (33%). Keep 28–33s.
+- **Best of the week: snowflake** (416 views in its first ~13 hours, the best start since Dec 16, on a channel still recovering). A visual "hidden world" fact you can check by looking at a glove in the snow.
+- **Flops:** tickle and snow-tailpipe (1 view) were not distributed at all (see problem 2), so they say nothing about the topics. Tinsel (cat) had the weakest hold: frame 1 and the hook named a vet outcome ("surgery") the viewer can't see.
+- **Pets:** cat-purr is still the best Short overall (views, likes, shares). Pet behaviour questions ("why does my cat …") beat pet poisons (chocolate 1,025 / mince-pie 987 / lily 204 / tinsel 109).
+- **Long compilations get nothing on YouTube** (3 compilations: 1, 1, 0 views).
+- Experiment (30-day test): arms are still far below 6 uploads each with measurable data; no result.
 
-## 3. Rules for next week (daily task: apply these; they replace last week's where they conflict)
+## 3. Rules for the daily task (apply from the next run; they replace earlier rules where they conflict)
 
-**Publishing hygiene**
-1. One video every day, posted at 20:00 Cairo, following posts/RULES.md lead-time rule. If a day is missed, post the next topic the next day — no doubles.
-2. Caption line 1 = the spoken hook, word for word (needed to match videos in analytics now that post ids are missing).
+**Queue and publishing hygiene**
+1. **Lead time ≤ 7 days.** Before making a video, look at the latest date already scheduled (videos/ and posts: commits). If it is more than 7 days after today, make nothing that day and log "skipped: queue lead > 7 days". Resume when the lead is 7 days or less (around Jan 1). No day goes empty: the queue already covers every date to Jan 8.
+2. One Short per day, at the owner's time (01:00 Cairo). Never schedule more than one new post in a single run. No long compilations on YouTube until views recover.
+3. Title and caption in clean English only: no stray Arabic letters or symbols (the heater title began with "و"). Caption line 1 = the spoken hook, word for word.
 
 **First 3 seconds**
-3. Frame 1 = an everyday scene seen from the outside, with motion, that the viewer recognises (hands on a steering wheel in a snowstorm, a cat batting tinsel, a family dozing on a sofa). For pet hazards, show the animal *about to* do the risky thing — never open on the food or an organ.
-4. Spoken hook at 0.0s, ≤8 words, same words on screen. Danger: "Never X when Y". Body: a myth the viewer believes ("Wet hair won't give you a cold"). Pets: "Never let your cat/dog …" + the animal on screen.
+4. Prefer a "Never …" hook (danger, everyday objects) or a myth reversal ("X? It doesn't."). ≤8 words, spoken at 0.0s, same words on screen.
+5. Frame 1 shows the everyday thing happening, seen from outside (a phone dropping into a sink, a cat pushing a glass to the edge). Never open on an outcome the viewer can't see (surgery, an organ, a vet bill).
 
-**Length & pacing**
-5. 28–33 seconds, ~85–100 words, hard cap 34s. First payoff by second 8. A visual change every 1.5–2s.
+**Length, pacing, loop**
+6. 28–33 seconds (~85–100 words). Not under 28s, hard cap 34s. First payoff by second 8, a visual change every 1.5–2s.
+7. **Build a loop:** the last line must lead back into the first frame (e.g. ends "…so next time it happens, don't —" and frame 1 is the moment it happens). Re-watch is the only thing that has pushed a Short past 1,000 views.
 
 **Ending & caption**
-6. End on one practical "do this instead" line on screen.
-7. Caption: hook, one sentence of payoff, then ONE either/or question from the viewer's life ("Scraper or defrost? 👇"). Never two questions or a YES/NO.
+8. Last line on screen = one practical "do this instead". Caption: hook, one payoff sentence, ONE either/or question.
 
-**Pillars this week (Christmas week + pre-Christmas storms in the US and UK)**
-8. 3 danger (winter/holiday home), 2 body (winter/Christmas myths), 1 pets, 1 hidden world. Winter-car and home-safety "never" videos are our only repeat performer — keep at least 3 a week.
+**Pillar mix for Jan 9–15:** 3 danger (everyday "never"), 2 pets (behaviour questions, not poisons), 1 body myth, 1 hidden world. Drop Christmas themes from Jan 9; January themes: New Year habits, cold snaps (a polar-vortex weakening is possible mid-January, cold would land late Jan–Feb), flu season.
 
 ## 4. Relevance research (US/UK, now)
 
-- **Storms before Christmas:** forecasts point to a low crossing the US just before the holidays (a "potential winter storm event"), with a strong cold anomaly in the central US, and another low dropping into Europe in the same days, with snow potential over the UK for Dec 18–24 (Severe Weather Europe, updated 17 Dec 2026). → snow/car safety, cold body questions.
-- **Christmas pet hazards (vets' lists):** tinsel and ribbons (intestinal blockage, worst for cats), lilies, mistletoe, holly, electrical cords, candles, snow globes (antifreeze chemical), ice melt / road salt, fatty leftovers and bones (ASPCA 2025 list; Parade/AOL 2025). Lily is done; tinsel and road salt are next.
-- **Most-searched health myths (UK, Google+TikTok, LloydsPharmacy):** washing hair daily causes baldness, "starve a fever, feed a cold", the flu shot gives you flu, eating at night makes you gain more weight, sweating = burning fat, 8 glasses of water, muscle turns into fat. → winter myth video: wet hair / cold.
-- **Peekside comments:** none readable (Instagram/TikTok disconnected; Facebook shows only counts: windshield 2, compilation 1).
+- **Weather:** NOAA's January outlook (Dec 17) leans mild for the northern US, but models show a possible sudden stratospheric warming by mid-January; any Arctic cold would most likely arrive late January–February, in the US and Europe. → keep 1–2 cold-weather "never" topics ready for late January (snow shoveling, heating the home).
+- **Illness:** US flu is high (4.5% of doctor visits vs 2.9% baseline, 6th week above, CDC week ending Dec 12); RSV rising in under-5s; COVID wastewater the highest in a year; norovirus season. → one body myth about why winter spreads viruses.
+- **January resets (UK):** myths people fall for — 21 days to build a habit (research average ≈ 66 days), "detox" products (liver and kidneys already do it), going 0 to 100 at the gym. → habit and detox myths.
+- **Pets:** vets' #1 holiday hazard is decor and toxic items left within reach; after the holidays the evergreen behaviour questions (why cats knock things off, why dogs circle before lying down) match our best pet Short (cat-purr).
+- **Peekside comments:** only 3 YouTube comments in 28 days; nothing to mine. Other networks not readable.
 
-## 5. Topic plan (next 7, in order)
+## 5. Topic plan (next 7, for Jan 9–15, in order)
 
 | # | Topic | Pillar | Hook (spoken, frame 1) |
 |---|---|---|---|
-| 1 | Why you should never sit in a running car with snow over the tailpipe | danger | "Never sit in a running car buried in snow." (frame 1: car half-buried in a snowdrift, engine running) |
-| 2 | Does going out with wet hair give you a cold? | body | "Wet hair in the cold won't give you a cold." (frame 1: someone stepping into snow with dripping hair) |
-| 3 | How fast a dry Christmas tree catches fire | danger | "A dry Christmas tree can burn in under a minute." (frame 1: living room, tree, lights) — payoff: water it daily |
-| 4 | Never let your cat play with tinsel | pets | "Never let your cat play with tinsel." (frame 1: cat batting tinsel on the tree) |
-| 5 | Why you feel so sleepy after Christmas dinner (it's not the turkey) | body | "That after-dinner nap isn't the turkey's fault." (frame 1: family dozing on the sofa) |
-| 6 | Why every snowflake has six arms | world | "Every snowflake you've ever seen has six arms." (frame 1: snow landing on a dark glove) |
-| 7 | Why you should wipe your dog's paws after a winter walk | pets/danger | "Never let your dog lick its paws after a winter walk." (frame 1: dog licking a paw by the door) |
+| 1 | Why you should never put a wet phone in rice | danger | "Dropped your phone in water? Never put it in rice." (frame 1: phone sliding into a sink) |
+| 2 | Why cats knock things off tables | pets | "Your cat isn't knocking that glass off by accident." (frame 1: paw nudging a glass to the edge) |
+| 3 | Why you should never heat your home with an open oven | danger | "Never heat your kitchen with an open oven." (frame 1: oven door open, family in coats) |
+| 4 | Why a habit takes 66 days, not 21 | body | "21 days to build a habit? Try 66." (frame 1: January gym crowd thinning by week 3) |
+| 5 | Why you can see your breath in the cold | world | "That cloud from your mouth is a tiny weather system." (frame 1: breath puff at a bus stop) |
+| 6 | Why dogs spin in circles before lying down | pets | "Your dog circles before lying down for a reason older than dogs." (frame 1: dog turning on its bed) |
+| 7 | Why you should never shovel heavy snow straight after a big meal | danger | "Never shovel heavy snow right after a big meal." (frame 1: man with shovel by a snowy drive) |
 
-Next in line: why you can't tickle yourself (body, participation), why snow makes the world go quiet (world), brain freeze (body), why your teeth chatter in the cold (body), never drop a frozen turkey into hot oil (danger).
-Dropped: "what happens inside your mouth when you get a cavity" and "what a blood donation does inside your body" — both can only open inside the body (our weakest opening) and lean towards medical advice.
+Next in line: detox drinks don't detox you (body), why ice is slippery (world), why viruses spread more in winter — it's the dry air (body), then the older queue (lightning hits a plane, elevator cable, energy drink, cloud weight, stomach growls).
+Dropped: "Why you remember your dreams only sometimes" — abstract, nothing to show in frame 1 and no practical payoff.
 
 ## 6. Next review should check
-- Are Instagram and TikTok reconnected in Metricool? (Without them the review can only judge Facebook.)
-- Did the daily task post every day at 20:00 Cairo, no misses?
-- Does the snow-tailpipe / tree-fire "never" pair repeat windshield's Facebook result (≥ 1.5× median ≈ 315 views)?
-- Does a pet video that opens on the animal acting (tinsel) beat mince-pie's 144?
-- YouTube daily views: does the downward drift stop?
+- Are Facebook, Instagram and TikTok reconnected in Metricool?
+- Did YouTube daily views recover to ≥ 800/day? Did any notice appear in YouTube Studio?
+- Did the daily task skip production until the lead was ≤ 7 days, with no empty day?
+- Does snowflake keep its strong start (≥ 1,000 views)? Does snow-quiet (Dec 27, hidden world) repeat it?
+- Do the Jan 4–8 Shorts (reversal and "never" hooks) hold ≥ 70% watched?
 
-Sources: Metricool (brand 8475762); [Severe Weather Europe — Christmas 2026 forecast](https://www.severe-weather.eu/global-weather/white-christmas-2026-forecast-snow-odds-winter-storm-before-holidays-united-states-canada-europe-fa/); [ASPCA holiday pet hazards](https://www.aspca.org/news/dont-let-these-10-holiday-pet-hazards-ruin-your-holiday-spirit); [Parade/AOL — #1 holiday pet hazard](https://www.aol.com/articles/1-holiday-hazard-pet-parents-021000915.html); [LloydsPharmacy — most-searched UK health myths](https://onlinedoctor.lloydspharmacy.com/uk/lifestyle-advice/top-10-most-searched-health-myths-in-the-uk).
+Sources: Metricool (brand 8475762, YouTube channel totals); YouTube Analytics via Windsor.ai (per-video, read-only); [Nacionale — NOAA January 2027 outlook and polar vortex](https://www.nacionale.com/en/articles/will-polar-vortex-bring-cold-us-january-2027-stratospheric-warming-noaa-outlook); [Nacionale — CDC flu/RSV/COVID before Christmas 2026](https://www.nacionale.com/en/articles/covid-flu-rsv-rising-before-christmas-2026-tripledemic-cdc-data); [Which? — January reset myths](https://www.which.co.uk/news/article/the-january-reset-myths-not-to-fall-for-a6LGx9o8JkmO); [Parade/AOL — #1 holiday pet hazard](https://www.aol.com/articles/1-holiday-hazard-pet-parents-021000915.html).

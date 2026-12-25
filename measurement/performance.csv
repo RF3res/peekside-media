@@ -6,3 +6,26 @@ date,slug,network,views,reach,avg_watch_s,completion_pct,skip_pct,likes,comments
 2026-12-15,static-shock,facebook,1,,,,,0,0,,,,claim,outside-scene,31.6,open-question,A,metricool,2026-12-19
 2026-12-16,heater-power-strip,facebook,221,,,,,4,0,,,,never,,35.0,open-question,B,metricool,2026-12-19
 2026-12-18,lily-cat,facebook,30,,,,,1,0,,,,claim,,40.5,either-or,C,metricool,2026-12-19
+2026-11-30,dog-vision,youtube,1051,,32.7,49.6,,26,1,1,,1,claim,,61,,,youtube analytics via windsor; engaged_views=504,2026-12-25
+2026-12-01,knuckle-crack,youtube,1269,,29.0,55.6,,10,0,2,,1,claim,,47,,,youtube analytics via windsor; engaged_views=748,2026-12-25
+2026-12-02,brake-failure,youtube,1107,,28.5,59.3,,12,0,1,,3,never,,39,,,youtube analytics via windsor; engaged_views=430,2026-12-25
+2026-12-03,hold-sneeze,youtube,971,,31.8,77.6,,4,0,2,,1,never,,39,,,youtube analytics via windsor; engaged_views=544,2026-12-25
+2026-12-04,muscle-soreness,youtube,1200,,21.8,44.0,,11,0,0,,0,reversal,,44,,,youtube analytics via windsor; engaged_views=426,2026-12-25
+2026-12-05,black-ice,youtube,1259,,24.2,67.7,,16,1,1,,0,never,,32,,,youtube analytics via windsor; engaged_views=591,2026-12-25
+2026-12-06,dog-chocolate,youtube,1025,,20.1,51.5,,6,0,2,,2,claim,,34,,,youtube analytics via windsor; engaged_views=474,2026-12-25
+2026-12-07,flu-aches,youtube,1012,,58.3,148.2,,13,0,0,,0,reversal,,36,,,youtube analytics via windsor; engaged_views=416,2026-12-25
+2026-12-08,contagious-yawn,youtube,1025,,25.6,64.6,,14,0,0,,0,participation,,36,,,youtube analytics via windsor; engaged_views=529,2026-12-25
+2026-12-09,garage-car,youtube,1004,,19.4,51.9,,14,0,0,,2,never,,34,,,youtube analytics via windsor; engaged_views=508,2026-12-25
+2026-12-11,cat-purr,youtube,1300,,21.1,59.3,,23,0,3,,2,reversal,,32,,,youtube analytics via windsor; engaged_views=686,2026-12-25
+2026-12-12,cold-fingers,youtube,1215,,21.2,50.0,,7,1,0,,0,claim,,39,,,youtube analytics via windsor; engaged_views=672,2026-12-25
+2026-12-13,windshield-hot-water,youtube,1173,,32.9,99.3,,10,0,1,,1,never,,31,,,youtube analytics via windsor; engaged_views=480,2026-12-25
+2026-12-14,dog-mince-pie,youtube,987,,33.6,103.3,,3,0,0,,0,never,,30,,,youtube analytics via windsor; engaged_views=409,2026-12-25
+2026-12-15,static-shock,youtube,809,,20.1,55.3,,3,0,0,,0,claim,,32,,,youtube analytics via windsor; engaged_views=344,2026-12-25
+2026-12-16,heater-power-strip,youtube,767,,28.4,66.8,,1,0,0,,0,never,,36,,,youtube analytics via windsor; engaged_views=251,2026-12-25
+2026-12-18,lily-cat,youtube,204,,31.7,52.4,,2,0,0,,0,claim,,41,,,youtube analytics via windsor; engaged_views=70,2026-12-25
+2026-12-19,tickle,youtube,1,,0,22.9,,0,0,0,,0,participation,,34,,,youtube analytics via windsor; engaged_views=1,2026-12-25
+2026-12-21,tailpipe,youtube,1,,,,,0,0,0,,0,never,,39,,,youtube analytics via windsor; engaged_views=0,2026-12-25
+2026-12-22,tree-fire,youtube,24,,12,54.9,,0,0,0,,0,claim,,29,,,youtube analytics via windsor; engaged_views=10,2026-12-25
+2026-12-23,tinsel,youtube,77,,9.4,32.6,,0,0,0,,0,claim,,26,,,youtube analytics via windsor; engaged_views=32,2026-12-25
+2026-12-24,after-dinner,youtube,112,,,,,1,0,,,,reversal,,25,,,youtube public view count via windsor (analytics not synced yet),2026-12-25
+2026-12-25,snowflake,youtube,416,,,,,5,0,,,,claim,,28,,,youtube public view count via windsor (analytics not synced yet),2026-12-25

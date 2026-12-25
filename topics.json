@@ -184,7 +184,7 @@
    "pillar": "body",
    "status": "pending",
    "published": null,
-   "priority": 20
+   "priority": 30
   },
   {
    "id": 21,
@@ -201,7 +201,7 @@
    "pillar": "world",
    "status": "pending",
    "published": null,
-   "priority": 20
+   "priority": 30
   },
   {
    "id": 23,
@@ -209,7 +209,7 @@
    "pillar": "body",
    "status": "pending",
    "published": null,
-   "priority": 20
+   "priority": 30
   },
   {
    "id": 24,
@@ -235,15 +235,16 @@
    "pillar": "danger",
    "status": "pending",
    "published": null,
-   "priority": 20
+   "priority": 30
   },
   {
    "id": 27,
    "hook": "Why you remember your dreams only sometimes",
    "pillar": "body",
-   "status": "pending",
+   "status": "dropped",
    "published": null,
-   "priority": 20
+   "priority": null,
+   "dropped_reason": "Dropped 2026-12-25: abstract, nothing to show in frame 1 and no practical payoff."
   },
   {
    "id": 28,
@@ -260,7 +261,7 @@
    "pillar": "danger",
    "status": "pending",
    "published": null,
-   "priority": 20
+   "priority": 30
   },
   {
    "id": 30,
@@ -495,6 +496,116 @@
    "published": "2026-12-30",
    "priority": 12,
    "note": "Added 2026-12-19 review. Holiday fryer fires; water flashes to steam and throws oil. Strong visual. Also usable at Thanksgiving."
+  },
+  {
+   "id": 56,
+   "hook": "Why you should never put a wet phone in rice",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null,
+   "priority": 1,
+   "hook_line": "Dropped your phone in water? Never put it in rice.",
+   "note": "Viral myth; phone makers advise against rice (starch dust, slow, no better than air). Frame 1: phone sliding into a sink. Payoff: power off, wipe, stand it up to air-dry. Loop: end on the sink moment.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 57,
+   "hook": "Why cats knock things off tables",
+   "pillar": "pets",
+   "status": "pending",
+   "published": null,
+   "priority": 2,
+   "hook_line": "Your cat isn't knocking that glass off by accident.",
+   "note": "Evergreen behaviour question (like cat-purr, our best Short). Hunting/testing instinct, attention-seeking - say 'likely'. Frame 1: paw nudging a glass to the edge.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 58,
+   "hook": "Why you should never heat your home with an open oven",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null,
+   "priority": 3,
+   "hook_line": "Never heat your kitchen with an open oven.",
+   "note": "Winter CO / fire risk (gas ovens), matches our 'never' winter-home pattern. Frame 1: oven door open, family in coats. Payoff: use a safe heater, CO alarm.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 59,
+   "hook": "Why a habit takes 66 days, not 21",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 4,
+   "hook_line": "21 days to build a habit? Try 66.",
+   "note": "January resets; research average ~66 days (Lally et al. 2009; Which? Jan 2026). Frame 1: January gym crowd thinning by week 3. Payoff: start tiny, stack on an existing habit.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 60,
+   "hook": "Why you can see your breath in the cold",
+   "pillar": "world",
+   "status": "pending",
+   "published": null,
+   "priority": 5,
+   "hook_line": "That cloud from your mouth is a tiny weather system.",
+   "note": "Hidden world + winter (snowflake had the best start of the week). Warm moist breath cools, vapour condenses into droplets. Frame 1: breath puff at a bus stop.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 61,
+   "hook": "Why dogs spin in circles before lying down",
+   "pillar": "pets",
+   "status": "pending",
+   "published": null,
+   "priority": 6,
+   "hook_line": "Your dog circles before lying down for a reason older than dogs.",
+   "note": "Evergreen behaviour question. Wild ancestors flattening grass, checking for threats - call them theories. Frame 1: dog turning on its bed.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 62,
+   "hook": "Why you should never shovel heavy snow straight after a big meal",
+   "pillar": "danger",
+   "status": "pending",
+   "published": null,
+   "priority": 7,
+   "hook_line": "Never shovel heavy snow right after a big meal.",
+   "note": "Possible late-January Arctic cold (polar vortex weakening, NOAA/Severe Weather Europe Dec 2026). Heart strain; heart associations advise avoiding shoveling after a heavy meal. No medical advice beyond 'take breaks, push don't lift'.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 63,
+   "hook": "Why detox drinks don't detox you",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 8,
+   "hook_line": "Detox teas don't detox you. Your liver does.",
+   "note": "January myth (Which? 2026, BDA). Frame 1: someone sipping a 'detox' tea. Mechanism: liver and kidneys clear waste; no brand names.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 64,
+   "hook": "Why ice is so slippery",
+   "pillar": "world",
+   "status": "pending",
+   "published": null,
+   "priority": 9,
+   "hook_line": "Ice isn't slippery because it's wet. Not exactly.",
+   "note": "Hidden world + winter; follows black-ice (top views). Thin liquid-like surface layer; scientists still debate the details - say so.",
+   "added": "2026-12-25 weekly review"
+  },
+  {
+   "id": 65,
+   "hook": "Why viruses spread more in winter (it's not the cold)",
+   "pillar": "body",
+   "status": "pending",
+   "published": null,
+   "priority": 10,
+   "hook_line": "Winter colds aren't caused by the cold.",
+   "note": "US flu high (CDC, Dec 2026). Dry indoor air helps viruses survive and people crowd indoors. Don't overlap with wet-hair video; no treatment advice.",
+   "added": "2026-12-25 weekly review"
   }
  ]
 }
