@@ -1,0 +1,90 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim7/sfx",
+ "items": [
+  {
+   "id": "tractor_idle",
+   "text": "tiny toy tractor engine putt-putt idling, small and comic, steady",
+   "seconds": 4.0,
+   "loop": true
+  },
+  {
+   "id": "tractor_drive",
+   "text": "tiny toy tractor putt-putting slowly away, small comic engine",
+   "seconds": 3.0,
+   "loop": false
+  },
+  {
+   "id": "plate_drop",
+   "text": "ceramic plate dropping on a kitchen floor with toast, one clatter and crack, comic",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "pony_snort",
+   "text": "a pony snorting once, offended, close",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "cow_moo",
+   "text": "one cow mooing indoors, short, comic",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "chickens",
+   "text": "two chickens clucking quietly indoors",
+   "seconds": 4.0,
+   "loop": true
+  },
+  {
+   "id": "rain_window",
+   "text": "steady soft rain on a kitchen window, no thunder",
+   "seconds": 6.0,
+   "loop": true
+  },
+  {
+   "id": "car_crunch",
+   "text": "heavy metal car crunching once outside, muffled through a window",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "doorbell",
+   "text": "friendly two tone house doorbell, ding dong, once",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "tape_peel",
+   "text": "sticky tape peeling slowly off paper, very close, quiet room, no other sound",
+   "seconds": 3.0,
+   "loop": false
+  },
+  {
+   "id": "parachute",
+   "text": "large fabric parachute flapping and sinking past a window",
+   "seconds": 2.0,
+   "loop": false
+  },
+  {
+   "id": "radio_crackle",
+   "text": "short space helmet radio static crackle and beep",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "belly_thump",
+   "text": "one soft hollow comic belly thump",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "m_farm",
+   "text": "cheerful simple holiday postcard tune, ukulele and light whistle, slow, gentle, no vocals",
+   "seconds": 22.0,
+   "loop": true
+  }
+ ]
+}
