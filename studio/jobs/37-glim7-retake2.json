@@ -1,0 +1,16 @@
+{
+ "kind": "tts",
+ "out": "studio/glim7/voice-takes",
+ "items": [
+  {
+   "id": "094-CAPTAIN-d",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Oh. A few had a fight. It's honesty. It isn't cake."
+  },
+  {
+   "id": "094-CAPTAIN-e",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Oh, A FEW had a fight. It's honesty. It isn't cake."
+  }
+ ]
+}
