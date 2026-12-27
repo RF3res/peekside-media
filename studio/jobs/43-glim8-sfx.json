@@ -1,0 +1,666 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim8/sfx",
+ "items": [
+  {
+   "id": "e8_amb_hall_evening",
+   "text": "Quiet old wooden house interior in the evening, soft clock ticking, faint timber creaks, no voices, no music",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_kitchen",
+   "text": "Small cozy kitchen room tone, low fridge hum, faint tap drip, evening, no voices, no music",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_theo_kitchen",
+   "text": "Cheerful busy family kitchen room tone at night, bubbling pot, buzzing ceiling light, dog collar jingling now and then, no voices",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_street_dawn",
+   "text": "Quiet village street at dawn, a few songbirds, gentle breeze, distant river, no traffic, no voices",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_bedroom_night",
+   "text": "Very quiet child bedroom at night, faint crickets outside a closed window, soft room air",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_cave",
+   "text": "Warm damp cave interior, soft echoing water drips, muffled air, no animals",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_meadow_night",
+   "text": "Open grassy meadow under moonlight, crickets, soft wind through tall grass, one distant owl",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_street_panic",
+   "text": "Small town street commotion at night, many people murmuring and grumbling, doors and gates rattling, no clear words",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_high_wind",
+   "text": "Gentle lonely night wind high above a town, airy and soft, no birds, no voices",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_morning",
+   "text": "Bright Sunday morning garden in a village, birds chirping, light breeze, distant splash of a swimming pool",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_giant_breath_in",
+   "text": "One enormous slow sleeping child inhale heard from far underground, deep soft airy rumble, gentle, not scary",
+   "seconds": 5,
+   "loop": false
+  },
+  {
+   "id": "e8_giant_breath_out",
+   "text": "One enormous slow sleeping child exhale heard from far underground, deep warm sighing rumble, gentle",
+   "seconds": 5,
+   "loop": false
+  },
+  {
+   "id": "e8_giant_stir_nose",
+   "text": "Huge soft nose sniff and wrinkle with a sleepy low grumble, cartoon, gentle",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_house_rise_a",
+   "text": "Old wooden house gently lifting a little, slow upward creak with soft low swell and tiny china clink",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_house_sink_a",
+   "text": "Old wooden house gently settling back down, soft creak and padded low thump, tiny china clink",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_house_rise_b",
+   "text": "Wooden house lifting slowly and staying up, long suspended timber creak ending in tense stillness",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_house_rise_c",
+   "text": "Cozy wooden house lifting softly, warm mellow creak, light and relaxed",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_house_sink_c",
+   "text": "Cozy wooden house settling down with a contented soft wooden sigh and gentle thud",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_floor_giggle_small",
+   "text": "Very deep muffled sleepy child giggle coming from under wooden floorboards, short, warm, not creepy",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_floor_giggle_run",
+   "text": "Very deep muffled child belly laugh under floorboards while being tickled, two quick bursts",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_hill_giggle_far",
+   "text": "Distant deep giggle of a little girl giant echoing from a far hill across a valley, playful, soft",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "e8_cave_breathe_in",
+   "text": "Giant nostril sucking air in through a cave, rising whooshing wind with cloth flapping",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_cave_breathe_in_long",
+   "text": "Huge nostrils drawing three rising sniffing inhales, each bigger, comic sneeze build up, wind roaring into a cave",
+   "seconds": 3,
+   "loop": false
+  },
+  {
+   "id": "e8_cave_breathe_in_small",
+   "text": "Small curious sniff of a giant nose from a cave, short whoosh with a soft pop of a hat flying off",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "e8_cave_breathe_out",
+   "text": "Warm humid gust blowing out of a cave, soft whoosh",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_sneeze",
+   "text": "Gigantic cartoon child sneeze, explosive booming achoo followed by a rush of wind, comedic, not frightening",
+   "seconds": 2.2,
+   "loop": false
+  },
+  {
+   "id": "e8_eyelid_open",
+   "text": "Enormous heavy eyelid slowly opening, deep soft leathery slide with grass rustling",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_eye_slide_left",
+   "text": "Wet rubbery cartoon eyeball sliding quickly to one side, soft swoosh, tone falling",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_eye_slide_right",
+   "text": "Wet rubbery cartoon eyeball sliding quickly to one side, soft swoosh, tone rising",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_head_lift",
+   "text": "Massive slow earth groan as a giant lifts its head, soil and rocks shifting, deep and soft",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_town_tilt_creak",
+   "text": "Many wooden houses creaking as the ground slowly tilts, plates sliding, low strain",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_giant_sit_up",
+   "text": "Huge blanket of soil and grass rustling as a giant begins to sit up, deep rolling rumble",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "e8_giant_lie_back",
+   "text": "Huge soft body slowly lying back onto a grassy bed, long settling whoosh and gentle earth thud",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "e8_giant_tear_splash",
+   "text": "One enormous water drop falling with a whistle then a big deep splash into a hollow",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "e8_fingertip_tap",
+   "text": "Gigantic fingertip tapping very politely twice on a stone doorstep, deep soft double thump",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_coin_thud",
+   "text": "A gold coin as big as a carousel landing on a lawn, huge heavy thud with a long metallic ring",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "e8_soft_snore",
+   "text": "One small soft contented giant child snore, deep and short",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_giant_sock",
+   "text": "Enormous soft wool sock tiptoeing over rooftops, two muffled airy padded steps",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_boot_shadow",
+   "text": "Colossal leather boot swinging slowly overhead, deep ominous whoosh ending in a creak",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_boot_off",
+   "text": "Giant boot slowly pulled off a giant foot, leathery squeak and cartoon pop",
+   "seconds": 1.3,
+   "loop": false
+  },
+  {
+   "id": "e8_boots_skid",
+   "text": "Child muddy rubber boots running on wooden floor then squeaking to a sudden stop",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_broom_drop",
+   "text": "Wooden broom handle swinging down and clacking against a door frame",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_earth_dive",
+   "text": "Fast cartoon whoosh diving down through wooden floor and soil, opening into a huge deep space",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_earth_dive_end",
+   "text": "Soft fast airy dive through floorboards and earth ending in a warm hush",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_kid_run_floor",
+   "text": "Small child bare feet and socks pattering fast down a wooden hallway",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_fridge_slam_a",
+   "text": "Old refrigerator door slammed hard, rubber thud and bottles rattling",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "e8_fridge_slam_b",
+   "text": "Angry hard slam of a kitchen fridge door, glass jars clinking loudly",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "e8_hill_kick",
+   "text": "Big dull underground kick thump with soil and pebbles jumping",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "e8_cow_fly",
+   "text": "Surprised cow mooing while whooshing past a window, doppler pass, cartoon",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_cow_tree_moo",
+   "text": "Calm contented single cow moo from up in a tree, with leaves rustling",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_pepper_mill",
+   "text": "Wooden pepper mill grinding three short crunchy turns",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_pepper_shake",
+   "text": "Pepper shaker shaken vigorously, dry grainy rattling bursts",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_laundry_fly",
+   "text": "Many bedsheets and clothes snapping off a washing line and flapping away in a gust",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_milk_splat",
+   "text": "Milk pouring onto a wooden table and dripping onto the floor",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_shoes_run",
+   "text": "Child sneakers running quickly past on a kitchen floor, squeaks",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "e8_light_click_a",
+   "text": "Single old wall light switch click",
+   "seconds": 0.5,
+   "loop": false
+  },
+  {
+   "id": "e8_lamps_on_run",
+   "text": "Fast series of lamp switches and pull chains clicking on one after another, with tiny electric hums",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_porch_lamp_click",
+   "text": "One gentle porch lamp switch click with a soft warm glassy ping",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_lights_cascade",
+   "text": "Dozens of tiny light switches clicking faster and faster into a soft shimmering sparkle",
+   "seconds": 2.5,
+   "loop": false
+  },
+  {
+   "id": "e8_phone_ring",
+   "text": "Old corded house telephone ringing twice",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_paper_toss_a",
+   "text": "Rolled newspaper flicked through the air and landing on a porch with a soft slap",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_paper_toss_b",
+   "text": "Rolled newspaper spinning with a light flutter and tapping softly onto wood",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_paper_feather_a",
+   "text": "Very soft feathery paper whisper landing, barely audible flutter and pat",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_paper_feather_b",
+   "text": "Delicate airy paper glide ending in a tiny hush of a landing",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_dog_snore",
+   "text": "Small dog snoring once, comic",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_car_pass_a",
+   "text": "Small old family car puttering past with a cheerful engine",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_car_pass_b",
+   "text": "Same kind of small old car puttering past from the other side with a little rattle and one short toot",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_string_pin",
+   "text": "Thread stretched tight and pinned to a cork board, two quick pin pops",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "e8_hair_whoosh",
+   "text": "Quick soft rustle of hair blown forward and back by warm wind",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_photo_flip",
+   "text": "Photo unpinned from cork board, flipped, and pinned back with a paper flick",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "e8_bags_drop",
+   "text": "Shopping bags dropped on pavement, cans and an apple rolling",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_marker_write_short",
+   "text": "Dry erase marker squeaking a short quick word on a small whiteboard",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "e8_marker_write_long",
+   "text": "Dry erase marker squeaking a long careful sentence on a small whiteboard",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_marker_write_slow",
+   "text": "One slow hesitant dry erase marker stroke writing a single word, soft squeak, then cap tap",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "e8_marker_underline",
+   "text": "Two sharp firm marker squeaks underlining on a whiteboard",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_marker_write_tired",
+   "text": "Faint tired dry erase marker writing in small soft squeaks",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_board_wipe_a",
+   "text": "Cloth sleeve wiping a whiteboard in two quick swipes",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_board_wipe_b",
+   "text": "Palm rubbing a whiteboard clean with a squeaky single swipe",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_boots_stomp",
+   "text": "One heavy angry child boot stomp on wooden floor",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_boots_off",
+   "text": "Child pulling off two rubber boots and placing them neatly side by side on a floor",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_socks_glide",
+   "text": "Soft socks sliding smoothly on a floor and pavement, gentle swish",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_apples_drop",
+   "text": "Several apples rolling off a wooden table and thumping one by one into a wicker basket",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_plate_slide",
+   "text": "Ceramic plate sliding slowly across a wooden table and stopping",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "e8_plate_hop_a",
+   "text": "Ceramic plate with cutlery hopping once on wood with a rattle",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_plate_hop_b",
+   "text": "Ceramic plate wobbling and clattering on a window sill edge, precarious",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "e8_plate_tip",
+   "text": "Plate tipping off a window sill with a short scrape and a puff of dry powder",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_party_drum_near",
+   "text": "Single huge marching bass drum boom with a rubbery belly bounce",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_bread_thud_a",
+   "text": "Soft crusty bread loaf hitting a big drum skin, muffled dull thud",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_bread_thud_b",
+   "text": "Another soft bread loaf tapping a drum skin with a tiny crumb crackle, slightly higher",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_bike_roll",
+   "text": "Lone bicycle rolling past downhill, ticking freewheel and one tiny bell ting",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_boot_stamps",
+   "text": "Crowd of heavy boots stamping on a cobbled street, irregular",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_gate_slam",
+   "text": "Wooden garden gate slammed shut hard",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_door_click_tiny_a",
+   "text": "Tiny very gentle door closing click",
+   "seconds": 0.5,
+   "loop": false
+  },
+  {
+   "id": "e8_door_click_tiny_b",
+   "text": "Careful soft wooden door latch settling, hushed double tick",
+   "seconds": 0.5,
+   "loop": false
+  },
+  {
+   "id": "e8_mayor_yelp",
+   "text": "Short comic startled man yelp, high and brief",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_wind_hats",
+   "text": "Sudden big gust of wind carrying hats, fabric flapping and whistling away",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_roof_tear",
+   "text": "Large shingled church roof creaking loose and flying away with clattering tiles and whoosh",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_cow_fall_land",
+   "text": "Falling cartoon whistle then soft leafy crash into a tree",
+   "seconds": 1.4,
+   "loop": false
+  },
+  {
+   "id": "e8_fly_over_town",
+   "text": "Child flying through the night air, long rushing whoosh that ends in a soft rubbery flesh landing",
+   "seconds": 2,
+   "loop": false
+  },
+  {
+   "id": "e8_giant_sniff_dark",
+   "text": "Enormous curious sniff in darkness, close and airy",
+   "seconds": 1,
+   "loop": false
+  },
+  {
+   "id": "e8_hand_lift",
+   "text": "Huge gentle hand rising, smooth deep upward whoosh with soft creak",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_lip_wobble",
+   "text": "Deep cartoon child lip wobble whimper, very short, soft",
+   "seconds": 0.9,
+   "loop": false
+  },
+  {
+   "id": "e8_car_slide",
+   "text": "Parked car sliding slowly on a tilted road, tyres scraping softly, handbrake creak",
+   "seconds": 1.8,
+   "loop": false
+  },
+  {
+   "id": "e8_windows_rattle",
+   "text": "Every window in a village rattling at once from a deep voice, glass panes buzzing",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_light_woman_step",
+   "text": "Magical soft step made of light, warm shimmering chime with a hushed low pat",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_set_down",
+   "text": "Gentle soft landing of socked feet on a wooden back step with a small creak",
+   "seconds": 0.7,
+   "loop": false
+  },
+  {
+   "id": "e8_meadow_close",
+   "text": "Enormous eyelid closing softly, long grassy hush ending in a tiny pat",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_paint_brush",
+   "text": "Two wet paint brush strokes on a wooden door",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_mountain_move",
+   "text": "A mountain shifting, deep rocky rumble with small stones trickling, gentle",
+   "seconds": 1.6,
+   "loop": false
+  },
+  {
+   "id": "e8_cow_lift",
+   "text": "Gentle upward whoosh with leaves rustling and a puzzled little moo",
+   "seconds": 1.5,
+   "loop": false
+  }
+ ]
+}
