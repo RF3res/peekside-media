@@ -1,0 +1,16 @@
+{
+ "kind": "tts",
+ "out": "studio/glim8/voice-bean",
+ "items": [
+  {
+   "id": "182-BEAN-c",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It doesn't say... why, she went."
+  },
+  {
+   "id": "182-BEAN-d",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It doesn't say why she went."
+  }
+ ]
+}
