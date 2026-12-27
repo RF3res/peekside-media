@@ -1,0 +1,46 @@
+{
+ "kind": "tts",
+ "out": "studio/glim8/voice-takes",
+ "items": [
+  {
+   "id": "112-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nine years. And you were about to dig."
+  },
+  {
+   "id": "112-Y-d",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nine years. And you were about to dig."
+  },
+  {
+   "id": "132-BEAN-c",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Were you mad at me?"
+  },
+  {
+   "id": "132-BEAN-d",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Were you mad at me?"
+  },
+  {
+   "id": "147-BEAN-c",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Sorry, cow."
+  },
+  {
+   "id": "147-BEAN-d",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Sorry, cow."
+  },
+  {
+   "id": "210-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He said it back."
+  },
+  {
+   "id": "210-Y-d",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He said it back."
+  }
+ ]
+}
