@@ -1,0 +1,106 @@
+{
+ "kind": "tts",
+ "out": "studio/glim7/voice-takes",
+ "items": [
+  {
+   "id": "006-MOM-b",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "No reason."
+  },
+  {
+   "id": "006-MOM-c",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "No reason."
+  },
+  {
+   "id": "069-CAPTAIN-b",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "He went to live on a farm."
+  },
+  {
+   "id": "069-CAPTAIN-c",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "He went to live on a farm."
+  },
+  {
+   "id": "083-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Okay."
+  },
+  {
+   "id": "083-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Okay."
+  },
+  {
+   "id": "085-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's very happy."
+  },
+  {
+   "id": "085-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's very happy."
+  },
+  {
+   "id": "109-MOM-b",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "There's no farm."
+  },
+  {
+   "id": "109-MOM-c",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "There's no farm."
+  },
+  {
+   "id": "115-MOM-b",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I ran out of days."
+  },
+  {
+   "id": "115-MOM-c",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I ran out of days."
+  },
+  {
+   "id": "118-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I never got to say goodbye."
+  },
+  {
+   "id": "118-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I never got to say goodbye."
+  },
+  {
+   "id": "122-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, Captain. See you in the morning."
+  },
+  {
+   "id": "122-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, Captain. See you in the morning."
+  },
+  {
+   "id": "123-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, Captain."
+  },
+  {
+   "id": "123-Y-c",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, Captain."
+  },
+  {
+   "id": "124-CAPTAIN-b",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Oh. So that's what you said."
+  },
+  {
+   "id": "124-CAPTAIN-c",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Oh. So that's what you said."
+  }
+ ]
+}

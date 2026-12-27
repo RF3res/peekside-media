@@ -1,0 +1,726 @@
+{
+ "kind": "tts",
+ "out": "studio/glim7/voice",
+ "items": [
+  {
+   "id": "001-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Hello. I'm very happy."
+  },
+  {
+   "id": "002-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Captain?"
+  },
+  {
+   "id": "003-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Captain is your hamster. Two years ago, your mom told you he went to live on a farm."
+  },
+  {
+   "id": "004-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "He can't be here."
+  },
+  {
+   "id": "005-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Why not?"
+  },
+  {
+   "id": "006-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "No reason."
+  },
+  {
+   "id": "007-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Let's go back four hours."
+  },
+  {
+   "id": "008-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Put it back."
+  },
+  {
+   "id": "009-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "How did you see that?"
+  },
+  {
+   "id": "010-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. Your head is looking at me."
+  },
+  {
+   "id": "011-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I have eyes in the back of my head. I've told you a hundred times."
+  },
+  {
+   "id": "012-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I believed you. I just never wanted to meet them."
+  },
+  {
+   "id": "013-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Here's the rule. Every lie your family told, that somebody once believed, is now real. Old ones and new ones. Whoever told it has to take it back by Sunday midnight, or it stays forever."
+  },
+  {
+   "id": "014-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Nobody panic. I made a silly face in the mirror."
+  },
+  {
+   "id": "015-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And?"
+  },
+  {
+   "id": "016-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "And it stayed like that. As I have always warned you."
+  },
+  {
+   "id": "017-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Dad. When I was four, I swallowed a watermelon seed."
+  },
+  {
+   "id": "018-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Oh no."
+  },
+  {
+   "id": "019-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I take it back. Seeds don't do that. I wanted the last slice."
+  },
+  {
+   "id": "020-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Every lie. Write them all down."
+  },
+  {
+   "id": "021-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "This won't take long."
+  },
+  {
+   "id": "022-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I said, we'll see about a pony."
+  },
+  {
+   "id": "023-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "We're seeing it."
+  },
+  {
+   "id": "024-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "It was a no. It was always a no."
+  },
+  {
+   "id": "025-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Dad. Your face."
+  },
+  {
+   "id": "026-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "That one's true. My father told me."
+  },
+  {
+   "id": "027-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "And who told him?"
+  },
+  {
+   "id": "028-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Fine. Faces don't stay like that. I take it back."
+  },
+  {
+   "id": "029-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I've been lied to."
+  },
+  {
+   "id": "030-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. Your eyes."
+  },
+  {
+   "id": "031-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Not yet. I can see the whole hallway."
+  },
+  {
+   "id": "032-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I like the burnt toast. That's a lie?"
+  },
+  {
+   "id": "033-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Nobody likes the burnt toast."
+  },
+  {
+   "id": "034-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You eat it every morning."
+  },
+  {
+   "id": "035-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Well. Somebody was going to get it."
+  },
+  {
+   "id": "036-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Why does she water them in the rain?"
+  },
+  {
+   "id": "037-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "They like the company."
+  },
+  {
+   "id": "038-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What's under the fold?"
+  },
+  {
+   "id": "039-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Any of yours to add? Theo asked me how your Uncle Ray likes space."
+  },
+  {
+   "id": "040-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Did he?"
+  },
+  {
+   "id": "041-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Ray sells carpet."
+  },
+  {
+   "id": "042-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I think that's the door."
+  },
+  {
+   "id": "043-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Oh. Can you get it?"
+  },
+  {
+   "id": "044-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Dad believed you."
+  },
+  {
+   "id": "045-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You came back!"
+  },
+  {
+   "id": "046-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "It's a long drive. It's a small tractor."
+  },
+  {
+   "id": "047-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It took you two years?"
+  },
+  {
+   "id": "048-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "There was traffic. It was me."
+  },
+  {
+   "id": "049-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Did you get my letters?"
+  },
+  {
+   "id": "050-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Nobody mentioned any letters."
+  },
+  {
+   "id": "051-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Well, what's it like there?"
+  },
+  {
+   "id": "052-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "There's sunshine, and fields, and lots of friends. Sadly, there are no visitors."
+  },
+  {
+   "id": "053-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's exactly what your postcard said."
+  },
+  {
+   "id": "054-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "It's a very good postcard."
+  },
+  {
+   "id": "055-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "He looks great. Considering."
+  },
+  {
+   "id": "056-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Considering what?"
+  },
+  {
+   "id": "057-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "The drive!"
+  },
+  {
+   "id": "058-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "The drive. Considering the drive."
+  },
+  {
+   "id": "059-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I kept it for you. Get in."
+  },
+  {
+   "id": "060-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "What a nice shoe."
+  },
+  {
+   "id": "061-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It's your bed. I took you out every night, after lights out. It was our secret."
+  },
+  {
+   "id": "062-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "I'm very happy on the farm."
+  },
+  {
+   "id": "063-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And I said the same thing to you every night. What did I say?"
+  },
+  {
+   "id": "064-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "I have lots of friends."
+  },
+  {
+   "id": "065-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Your mom never knew about the slipper. So he doesn't either."
+  },
+  {
+   "id": "066-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You're not him. You're just what she told me."
+  },
+  {
+   "id": "067-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "She told you some lovely things."
+  },
+  {
+   "id": "068-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Then where's my Captain?"
+  },
+  {
+   "id": "069-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "He went to live on a farm."
+  },
+  {
+   "id": "070-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Don't say it."
+  },
+  {
+   "id": "071-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Then I haven't got anything."
+  },
+  {
+   "id": "072-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. Where's Captain? The real one."
+  },
+  {
+   "id": "073-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "He's right there! He's very happy. He has friends."
+  },
+  {
+   "id": "074-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Honey. Stop talking."
+  },
+  {
+   "id": "075-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Lots of friends!"
+  },
+  {
+   "id": "076-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "They all look up to him!"
+  },
+  {
+   "id": "077-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "I've been promoted."
+  },
+  {
+   "id": "078-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "And there's a big red barn!"
+  },
+  {
+   "id": "079-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "That was my car. Who is still believing this?"
+  },
+  {
+   "id": "080-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "I am."
+  },
+  {
+   "id": "081-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. Please."
+  },
+  {
+   "id": "082-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "It's a good farm. Nobody gets old there."
+  },
+  {
+   "id": "083-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Okay."
+  },
+  {
+   "id": "084-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Okay?"
+  },
+  {
+   "id": "085-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's very happy."
+  },
+  {
+   "id": "086-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "If Mom takes it back, he goes. If nobody asks, he stays. And you never have to know."
+  },
+  {
+   "id": "087-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Where did you get that?"
+  },
+  {
+   "id": "088-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "I parked in your mom's purse. This was in there."
+  },
+  {
+   "id": "089-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What does it say?"
+  },
+  {
+   "id": "090-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Scientists asked some grown-ups to be completely honest for three days. Other people just guessed how it would go."
+  },
+  {
+   "id": "091-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And?"
+  },
+  {
+   "id": "092-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "It went better than they guessed."
+  },
+  {
+   "id": "093-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "So nobody got hurt."
+  },
+  {
+   "id": "094-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Oh, a few had a fight. It's honesty. It isn't cake."
+  },
+  {
+   "id": "095-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's Mom's writing. Say it tonight. Crossed out. Tomorrow. Crossed out. After the weekend. Crossed out."
+  },
+  {
+   "id": "096-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "How long has she had this?"
+  },
+  {
+   "id": "097-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "There's a date at the top. Two years ago."
+  },
+  {
+   "id": "098-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "If she tells me, you go."
+  },
+  {
+   "id": "099-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "I'm very happy."
+  },
+  {
+   "id": "100-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Are you?"
+  },
+  {
+   "id": "101-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "It's the only one she gave me. I've been doing it for two years. I would quite like to sit down."
+  },
+  {
+   "id": "102-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. There's one left."
+  },
+  {
+   "id": "103-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "It's late. I'm just doing these dishes."
+  },
+  {
+   "id": "104-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She forgot about the other two eyes."
+  },
+  {
+   "id": "105-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. I can see you."
+  },
+  {
+   "id": "106-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I don't have eyes in the back of my head. I made that up."
+  },
+  {
+   "id": "107-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Then how did you always know about the cookies?"
+  },
+  {
+   "id": "108-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I just know you."
+  },
+  {
+   "id": "109-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "There's no farm."
+  },
+  {
+   "id": "110-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Captain died. It was a Tuesday. He was very old, and I was holding him."
+  },
+  {
+   "id": "111-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I was at school."
+  },
+  {
+   "id": "112-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "You came home so happy. You had a gold star for spelling. I thought, not today."
+  },
+  {
+   "id": "113-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And the next day?"
+  },
+  {
+   "id": "114-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Good days, I didn't want to spoil. Bad days, I didn't want to make worse."
+  },
+  {
+   "id": "115-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I ran out of days."
+  },
+  {
+   "id": "116-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I wrote to him. Every week."
+  },
+  {
+   "id": "117-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I know. I kept every one. I only managed to write back once."
+  },
+  {
+   "id": "118-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I never got to say goodbye."
+  },
+  {
+   "id": "119-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You're still here."
+  },
+  {
+   "id": "120-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "I'm leaving. It's a small tractor."
+  },
+  {
+   "id": "121-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "I'm not him. But I do have his ears."
+  },
+  {
+   "id": "122-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, Captain. See you in the morning."
+  },
+  {
+   "id": "123-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, Captain."
+  },
+  {
+   "id": "124-CAPTAIN",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Oh. So that's what you said."
+  },
+  {
+   "id": "125-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's here. That's why you water them in the rain."
+  },
+  {
+   "id": "126-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I should have told you."
+  },
+  {
+   "id": "127-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yeah. You should have."
+  },
+  {
+   "id": "128-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You gave him a tractor."
+  },
+  {
+   "id": "129-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I really wanted him to have a tractor."
+  },
+  {
+   "id": "130-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "New rule. In this house, we tell the truth."
+  },
+  {
+   "id": "131-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Great. How's my tie?"
+  },
+  {
+   "id": "132-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "It looks like you lost a bet."
+  },
+  {
+   "id": "133-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I miss Saturday."
+  },
+  {
+   "id": "134-RAY",
+   "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+   "text": "Does anybody know why I'm an astronaut?"
+  },
+  {
+   "id": "135-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Ray? You sell carpet."
+  },
+  {
+   "id": "136-RAY",
+   "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+   "text": "I was measuring a hallway. Then I was over Norway."
+  },
+  {
+   "id": "137-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Theo believed me."
+  },
+  {
+   "id": "138-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Take it back!"
+  },
+  {
+   "id": "139-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It's Monday."
+  },
+  {
+   "id": "140-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "So it stays."
+  },
+  {
+   "id": "141-RAY",
+   "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+   "text": "I get dizzy on a ladder."
+  },
+  {
+   "id": "142-RAY",
+   "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+   "text": "They want me back up on Thursday."
+  },
+  {
+   "id": "143-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "What's one thing your parents told you that you believed for way too long?"
+  },
+  {
+   "id": "144-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Think one little lie is trouble? In this one, your head turns red every time you tell one."
+  }
+ ]
+}
