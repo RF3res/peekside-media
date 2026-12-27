@@ -1,0 +1,86 @@
+{
+ "kind": "tts",
+ "out": "studio/glim8/voice-takes",
+ "items": [
+  {
+   "id": "018-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, floor."
+  },
+  {
+   "id": "035-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, floor."
+  },
+  {
+   "id": "154-BEAN-b",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Did she forget me?"
+  },
+  {
+   "id": "156-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Please."
+  },
+  {
+   "id": "157-BEAN-b",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Please isn't a because."
+  },
+  {
+   "id": "159-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I think it means, I'm scared, and I can't tell you why."
+  },
+  {
+   "id": "162-BEAN-b",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Me too."
+  },
+  {
+   "id": "176-BEAN-b",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "That's my mom."
+  },
+  {
+   "id": "180-BEAN-b",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "She didn't forget."
+  },
+  {
+   "id": "187-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Sorry, Mom."
+  },
+  {
+   "id": "189-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, floor."
+  },
+  {
+   "id": "190-BEAN-b",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Goodnight, ceiling."
+  },
+  {
+   "id": "bean-laura-0",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "text": "You didn't say goodnight."
+  },
+  {
+   "id": "bean-laura-1",
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "text": "It's dark. I want my mom."
+  },
+  {
+   "id": "bean-river-0",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "You didn't say goodnight."
+  },
+  {
+   "id": "bean-river-1",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It's dark. I want my mom."
+  }
+ ]
+}

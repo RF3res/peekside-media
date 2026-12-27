@@ -1,0 +1,1096 @@
+{
+ "kind": "tts",
+ "out": "studio/glim8/voice",
+ "items": [
+  {
+   "id": "001-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "What if your mom's weird house rules were keeping a giant asleep?"
+  },
+  {
+   "id": "002-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Shoes."
+  },
+  {
+   "id": "003-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It's just a carpet!"
+  },
+  {
+   "id": "004-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It is not about the carpet."
+  },
+  {
+   "id": "005-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Eight hundred people live on top of him. Your mom is the only one who knows."
+  },
+  {
+   "id": "006-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "On Friday night, you're going to break all six of her rules. Five of them won't wake him. One will."
+  },
+  {
+   "id": "007-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Nobody has ever told you why. Rule one. Shoes off at the door. Rule two. No running in the hall."
+  },
+  {
+   "id": "008-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. The hallway laughed."
+  },
+  {
+   "id": "009-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Old pipes."
+  },
+  {
+   "id": "010-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Rule three. Close every door softly."
+  },
+  {
+   "id": "011-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "There is still a cow in that tree. She seems to like it."
+  },
+  {
+   "id": "012-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Rule four. No pepper."
+  },
+  {
+   "id": "013-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Not even on eggs?"
+  },
+  {
+   "id": "014-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Not even near eggs."
+  },
+  {
+   "id": "015-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That was the year the church got a new roof. The old one is two towns over."
+  },
+  {
+   "id": "016-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Rule five. Lights out at nine."
+  },
+  {
+   "id": "017-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And rule six. Say goodnight to the floor."
+  },
+  {
+   "id": "018-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, floor."
+  },
+  {
+   "id": "019-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You like that one. You even wait a second, in case it answers."
+  },
+  {
+   "id": "020-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Every eleven seconds, your house goes up two inches, and comes back down."
+  },
+  {
+   "id": "021-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Why does it do that?"
+  },
+  {
+   "id": "022-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Old pipes."
+  },
+  {
+   "id": "023-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "When you're ten, you spend a night at Theo's, across the river."
+  },
+  {
+   "id": "024-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Theo. Your floor's broken."
+  },
+  {
+   "id": "025-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Why, what's it doing?"
+  },
+  {
+   "id": "026-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nothing."
+  },
+  {
+   "id": "027-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "What was that?"
+  },
+  {
+   "id": "028-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I was waiting for the house."
+  },
+  {
+   "id": "029-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Don't you have any rules?"
+  },
+  {
+   "id": "030-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Don't give the dog cheese."
+  },
+  {
+   "id": "031-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Why not?"
+  },
+  {
+   "id": "032-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Because we share a room."
+  },
+  {
+   "id": "033-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "A because. You've never had one of those."
+  },
+  {
+   "id": "034-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Say goodnight to the floor. I'm holding the phone down."
+  },
+  {
+   "id": "035-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, floor."
+  },
+  {
+   "id": "036-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Who was that?"
+  },
+  {
+   "id": "037-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "The floor."
+  },
+  {
+   "id": "038-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Nobody has heard you coming since you were five. You deliver two hundred and fourteen papers, and you've never woken a dog."
+  },
+  {
+   "id": "039-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The streets here make no sense. One is a perfect circle. One is long and wavy, and goes nowhere."
+  },
+  {
+   "id": "040-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Who builds a round street?"
+  },
+  {
+   "id": "041-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Nearly home!"
+  },
+  {
+   "id": "042-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He left work at five."
+  },
+  {
+   "id": "043-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So you and Theo open an investigation. You have string."
+  },
+  {
+   "id": "044-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "The caves are warm. And a bit wet."
+  },
+  {
+   "id": "045-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "It's so obvious."
+  },
+  {
+   "id": "046-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It's a volcano."
+  },
+  {
+   "id": "047-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "It's a volcano."
+  },
+  {
+   "id": "048-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Definitely a volcano."
+  },
+  {
+   "id": "049-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You tell the mayor. He's busy. He has been promising the town a swimming pool for nine years."
+  },
+  {
+   "id": "050-MAYOR",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "Friday night! Big party! Drums! We finally start digging!"
+  },
+  {
+   "id": "051-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "All week, your mom begs him to cancel. He asks why. She says please. By Friday she has no voice left, and he still has his drums."
+  },
+  {
+   "id": "052-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You pick that day to ask."
+  },
+  {
+   "id": "053-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Theo's mom lets him run. Why can't I?"
+  },
+  {
+   "id": "054-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It says, trust me. That's not a reason."
+  },
+  {
+   "id": "055-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It says, when you're older. How much older?"
+  },
+  {
+   "id": "056-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It says, taller."
+  },
+  {
+   "id": "057-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom. Six rules, ten years. Give me one because. Just one."
+  },
+  {
+   "id": "058-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It says, please. Please isn't a because."
+  },
+  {
+   "id": "059-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She holds it up a second longer. In case it helps."
+  },
+  {
+   "id": "060-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Dad. Do you know why we do all this?"
+  },
+  {
+   "id": "061-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "I've been asking for twelve years. I think it's the pipes."
+  },
+  {
+   "id": "062-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Rule one."
+  },
+  {
+   "id": "063-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Two."
+  },
+  {
+   "id": "064-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Three."
+  },
+  {
+   "id": "065-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Four. You don't even like pepper."
+  },
+  {
+   "id": "066-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Five."
+  },
+  {
+   "id": "067-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nothing. Ten years, and nothing happens!"
+  },
+  {
+   "id": "068-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You've said it every single night of your life."
+  },
+  {
+   "id": "069-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Dad? The house went up."
+  },
+  {
+   "id": "070-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "It does that."
+  },
+  {
+   "id": "071-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It hasn't come down."
+  },
+  {
+   "id": "072-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You've played in that meadow your whole life. It has eyelashes."
+  },
+  {
+   "id": "073-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Nobody move. Honey, is that an eye?"
+  },
+  {
+   "id": "074-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "It likes me."
+  },
+  {
+   "id": "075-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "She says yes. Yes? You told me it was pipes!"
+  },
+  {
+   "id": "076-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "She says, it is pipes. His."
+  },
+  {
+   "id": "077-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "There's a giant under our house."
+  },
+  {
+   "id": "078-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "She says the town is on his tummy. He hardly feels it. But we're right under his chin. He feels everything."
+  },
+  {
+   "id": "079-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It says, we're the babysitters."
+  },
+  {
+   "id": "080-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "A very tall lady once tucked a hill around her little one, like a blanket. She asked your great-great-grandmother to watch him. Just for one night."
+  },
+  {
+   "id": "081-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Nobody mentioned that a giant's night is a hundred years."
+  },
+  {
+   "id": "082-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Why didn't you tell me? I can keep a secret!"
+  },
+  {
+   "id": "083-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Mother, I'll call you back. No, I haven't told anyone."
+  },
+  {
+   "id": "084-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Your mom says, if people knew, they'd run. And if they all ran, he'd wake up."
+  },
+  {
+   "id": "085-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Then why didn't you tell me?"
+  },
+  {
+   "id": "086-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "She says you were four. You would have poked him."
+  },
+  {
+   "id": "087-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I would have poked him."
+  },
+  {
+   "id": "088-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He lifts his head, and the town tips five degrees."
+  },
+  {
+   "id": "089-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "She says, her grandma worked it out. At thirty degrees, everyone slides off."
+  },
+  {
+   "id": "090-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "It's not a volcano."
+  },
+  {
+   "id": "091-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It's not a volcano."
+  },
+  {
+   "id": "092-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Asleep, he hardly felt them. Awake, he feels every single boot."
+  },
+  {
+   "id": "093-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Ten degrees."
+  },
+  {
+   "id": "094-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mrs. Plum! Take your shoes off!"
+  },
+  {
+   "id": "095-PLUM",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "I beg your pardon?"
+  },
+  {
+   "id": "096-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And don't slam anything!"
+  },
+  {
+   "id": "097-PLUM",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Says who?"
+  },
+  {
+   "id": "098-MAYOR",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "Ignore the slope! Every pool needs a deep end!"
+  },
+  {
+   "id": "099-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Is he drumming on his tummy?"
+  },
+  {
+   "id": "100-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "They won't stop. They just want to know why."
+  },
+  {
+   "id": "101-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "People like a border."
+  },
+  {
+   "id": "102-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Rule one."
+  },
+  {
+   "id": "103-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Two hundred and fourteen houses. You can't run, and you can't make a sound. You've been training for this half your life, and nobody told you."
+  },
+  {
+   "id": "104-PLUM",
+   "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "Shoes off, because you are standing on his tummy."
+  },
+  {
+   "id": "105-BAKER",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "Close doors softly, because he kicks."
+  },
+  {
+   "id": "106-BAKER",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "That explains the cow. Take some bread. You look busy."
+  },
+  {
+   "id": "107-OLD",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "No pepper, because of his nose. What nose?"
+  },
+  {
+   "id": "108-OLD",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "That nose."
+  },
+  {
+   "id": "109-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You swap his drumsticks for two loaves of bread. He doesn't notice."
+  },
+  {
+   "id": "110-MAYOR",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "Why has it gone quiet?"
+  },
+  {
+   "id": "111-MAYOR",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "How long have I been standing on somebody?"
+  },
+  {
+   "id": "112-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Nine years. And you were about to dig."
+  },
+  {
+   "id": "113-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Lights out at nine, because they shine in his eyes. Oh."
+  },
+  {
+   "id": "114-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "It's working!"
+  },
+  {
+   "id": "115-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Why is he doing that?"
+  },
+  {
+   "id": "116-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I put pepper on the eggs."
+  },
+  {
+   "id": "117-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom, I broke all six. I was angry."
+  },
+  {
+   "id": "118-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "She says, be sorry later. Hug something."
+  },
+  {
+   "id": "119-MAYOR",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "There. I think it's over."
+  },
+  {
+   "id": "120-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Please don't be a mouth. Please don't be a mouth."
+  },
+  {
+   "id": "121-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He's a little kid."
+  },
+  {
+   "id": "122-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You didn't say goodnight."
+  },
+  {
+   "id": "123-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "What?"
+  },
+  {
+   "id": "124-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "There are two of you. A little one, and a tired one. The tired one stopped this week."
+  },
+  {
+   "id": "125-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's my mom. She lost her voice."
+  },
+  {
+   "id": "126-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "So I waited for the little one."
+  },
+  {
+   "id": "127-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's me. You're the floor?"
+  },
+  {
+   "id": "128-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You're the ceiling?"
+  },
+  {
+   "id": "129-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The boots tickled. The pepper itched. But the thing he couldn't sleep through was the quiet."
+  },
+  {
+   "id": "130-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I always say it back. In my head. Because I'm supposed to be asleep."
+  },
+  {
+   "id": "131-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I didn't say it on purpose."
+  },
+  {
+   "id": "132-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Were you mad at me?"
+  },
+  {
+   "id": "133-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "At my mom. You were just underneath."
+  },
+  {
+   "id": "134-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It's dark. I want my mom."
+  },
+  {
+   "id": "135-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Fifteen degrees."
+  },
+  {
+   "id": "136-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Wait! You have to lie down!"
+  },
+  {
+   "id": "137-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Why?"
+  },
+  {
+   "id": "138-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because there's a town on your tummy. Eight hundred people."
+  },
+  {
+   "id": "139-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "I thought I was hungry."
+  },
+  {
+   "id": "140-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "That's my dad, on the mailbox."
+  },
+  {
+   "id": "141-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "He's tiny."
+  },
+  {
+   "id": "142-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He's medium."
+  },
+  {
+   "id": "143-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Why has nobody got shoes on?"
+  },
+  {
+   "id": "144-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because you're ticklish."
+  },
+  {
+   "id": "145-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Why is there a cow in a tree?"
+  },
+  {
+   "id": "146-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because you kicked her."
+  },
+  {
+   "id": "147-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Sorry, cow."
+  },
+  {
+   "id": "148-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Why do I have to sleep?"
+  },
+  {
+   "id": "149-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because I..."
+  },
+  {
+   "id": "150-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You nearly said it. You nearly said, because I said so."
+  },
+  {
+   "id": "151-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because the dark goes faster when you're asleep."
+  },
+  {
+   "id": "152-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Why isn't my mom here?"
+  },
+  {
+   "id": "153-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I don't know."
+  },
+  {
+   "id": "154-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Did she forget me?"
+  },
+  {
+   "id": "155-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Twenty-five degrees. Five more, and everyone slides off."
+  },
+  {
+   "id": "156-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Please."
+  },
+  {
+   "id": "157-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Please isn't a because."
+  },
+  {
+   "id": "158-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I know. I said that to my mom today."
+  },
+  {
+   "id": "159-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I think it means, I'm scared, and I can't tell you why."
+  },
+  {
+   "id": "160-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Are you scared?"
+  },
+  {
+   "id": "161-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Yes."
+  },
+  {
+   "id": "162-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Me too."
+  },
+  {
+   "id": "163-MAYOR",
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "text": "We got the pool."
+  },
+  {
+   "id": "164-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "The round street. The wavy one. Nobody planned those. Somebody drew them!"
+  },
+  {
+   "id": "165-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You need every light in town. If you're wrong, he'll sit up to look, and everyone slides."
+  },
+  {
+   "id": "166-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom! Turn on the lights!"
+  },
+  {
+   "id": "167-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "She can't hear me. Could you say it? Quietly?"
+  },
+  {
+   "id": "168-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Mom?"
+  },
+  {
+   "id": "169-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Lights on, please."
+  },
+  {
+   "id": "170-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "But that's rule five!"
+  },
+  {
+   "id": "171-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Honey? Don't you want to know why?"
+  },
+  {
+   "id": "172-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She has kept that rule her whole life. She doesn't ask why."
+  },
+  {
+   "id": "173-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "That's the sun. That's me. Whose hair is that?"
+  },
+  {
+   "id": "174-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Your blanket's bunched up. Lie back."
+  },
+  {
+   "id": "175-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Twenty. Ten. Five."
+  },
+  {
+   "id": "176-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "That's my mom."
+  },
+  {
+   "id": "177-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "She's walking."
+  },
+  {
+   "id": "178-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "She drew it on his blanket with one finger, in case he woke up. People just built their streets along the lines."
+  },
+  {
+   "id": "179-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Every time he breathes, she takes another step. She has been coming back all night."
+  },
+  {
+   "id": "180-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "She didn't forget."
+  },
+  {
+   "id": "181-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "She left you a picture. We've been living in it."
+  },
+  {
+   "id": "182-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "It doesn't say why she went."
+  },
+  {
+   "id": "183-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No. It just says she's coming back."
+  },
+  {
+   "id": "184-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "That's better."
+  },
+  {
+   "id": "185-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And the town is flat again."
+  },
+  {
+   "id": "186-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You don't have to write it. I know what please means now."
+  },
+  {
+   "id": "187-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Sorry, Mom."
+  },
+  {
+   "id": "188-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "You still didn't say goodnight."
+  },
+  {
+   "id": "189-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Goodnight, floor."
+  },
+  {
+   "id": "190-BEAN",
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "text": "Goodnight, ceiling."
+  },
+  {
+   "id": "191-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No pepper, because of the church."
+  },
+  {
+   "id": "192-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I thought they'd run."
+  },
+  {
+   "id": "193-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "They just took their shoes off."
+  },
+  {
+   "id": "194-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I can't finish rule six. Nobody ever told me why."
+  },
+  {
+   "id": "195-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because he says it back."
+  },
+  {
+   "id": "196-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Every night?"
+  },
+  {
+   "id": "197-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "In his head. He's supposed to be asleep."
+  },
+  {
+   "id": "198-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Shoes."
+  },
+  {
+   "id": "199-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Because he's ticklish."
+  },
+  {
+   "id": "200-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Because I just cleaned that carpet."
+  },
+  {
+   "id": "201-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "This time, it is about the carpet."
+  },
+  {
+   "id": "202-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Was that mountain there yesterday?"
+  },
+  {
+   "id": "203-GIANT",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "Hello. How was he?"
+  },
+  {
+   "id": "204-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "An angel."
+  },
+  {
+   "id": "205-GIANT",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "Did he wake up?"
+  },
+  {
+   "id": "206-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Once. He asked where you were."
+  },
+  {
+   "id": "207-GIANT",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "At dinner. There was dessert."
+  },
+  {
+   "id": "208-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He found your drawing."
+  },
+  {
+   "id": "209-GIANT",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "Goodnight, Bean."
+  },
+  {
+   "id": "210-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "He said it back."
+  },
+  {
+   "id": "211-GIANT",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "He looks so peaceful. I'll give him five more minutes."
+  },
+  {
+   "id": "212-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "How long is five more minutes?"
+  },
+  {
+   "id": "213-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Ten months."
+  },
+  {
+   "id": "214-DAD",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "A hundred years. One coin."
+  },
+  {
+   "id": "215-GIANT",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "Are you free on Friday? He has a sister."
+  },
+  {
+   "id": "216-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Shoes."
+  },
+  {
+   "id": "217-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "What's the strangest rule in your house?"
+  },
+  {
+   "id": "218-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Your mom said it was pipes. So watch this next: what if every lie she ever told you came true?"
+  }
+ ]
+}
