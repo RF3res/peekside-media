@@ -1,0 +1,46 @@
+{
+ "kind": "tts",
+ "out": "studio/glim7/voice-takes",
+ "items": [
+  {
+   "id": "041-DAD-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Ray sells carpet."
+  },
+  {
+   "id": "041-DAD-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Ray sells carpet."
+  },
+  {
+   "id": "052-CAPTAIN-b",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "There's sunshine, and fields, and lots of friends. Sadly, there are no visitors."
+  },
+  {
+   "id": "052-CAPTAIN-c",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "There's sunshine, and fields, and lots of friends. Sadly, there are no visitors."
+  },
+  {
+   "id": "094-CAPTAIN-b",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Oh, a few had a fight. It's honesty. It isn't cake."
+  },
+  {
+   "id": "094-CAPTAIN-c",
+   "voice_id": "cjVigY5qzO86Huf0OWal",
+   "text": "Oh, a few had a fight. It's honesty. It isn't cake."
+  },
+  {
+   "id": "131-DAD-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Great. How's my tie?"
+  },
+  {
+   "id": "131-DAD-c",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Great. How's my tie?"
+  }
+ ]
+}
