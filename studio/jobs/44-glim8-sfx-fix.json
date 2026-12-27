@@ -1,0 +1,54 @@
+{
+ "kind": "sfx",
+ "out": "studio/glim8/sfx",
+ "items": [
+  {
+   "id": "e8_amb_hall_evening_2",
+   "text": "Quiet old wooden house interior in the evening, soft clock ticking, faint timber creaks, no voices, no music, close microphone, clearly audible",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_amb_bedroom_night_2",
+   "text": "Very quiet child bedroom at night, faint crickets outside a closed window, soft room air, close microphone, clearly audible",
+   "seconds": 4,
+   "loop": true
+  },
+  {
+   "id": "e8_light_click_a_2",
+   "text": "Single old wall light switch click, close microphone, clearly audible",
+   "seconds": 0.5,
+   "loop": false
+  },
+  {
+   "id": "e8_kid_run_floor_2",
+   "text": "Small child bare feet and socks pattering fast down a wooden hallway, close microphone, clearly audible",
+   "seconds": 1.2,
+   "loop": false
+  },
+  {
+   "id": "e8_meadow_close_2",
+   "text": "Enormous eyelid closing softly, long grassy hush ending in a tiny pat, close microphone, clearly audible",
+   "seconds": 1.5,
+   "loop": false
+  },
+  {
+   "id": "e8_string_pin_2",
+   "text": "Thread stretched tight and pinned to a cork board, two quick pin pops, close microphone, clearly audible",
+   "seconds": 0.8,
+   "loop": false
+  },
+  {
+   "id": "e8_bread_thud_a_2",
+   "text": "Soft crusty bread loaf hitting a big drum skin, muffled dull thud, close microphone, clearly audible",
+   "seconds": 0.6,
+   "loop": false
+  },
+  {
+   "id": "e8_socks_glide_2",
+   "text": "Soft socks sliding smoothly on a floor and pavement, gentle swish, close microphone, clearly audible",
+   "seconds": 1,
+   "loop": false
+  }
+ ]
+}
