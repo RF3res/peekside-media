@@ -1,0 +1,26 @@
+{
+ "kind": "tts",
+ "out": "studio/glim8/voice-takes",
+ "items": [
+  {
+   "id": "219-DAD-b",
+   "voice_id": "nPczCjzI2devNBz1zQrb",
+   "text": "Honey? Why is our house going uphill?"
+  },
+  {
+   "id": "220-Y-b",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mom... what did I do?"
+  },
+  {
+   "id": "221-N-b",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You woke a giant. Your whole town lives on his tummy. If he sits up, everyone slides off."
+  },
+  {
+   "id": "222-N-b",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And yesterday, you thought these were just dumb rules."
+  }
+ ]
+}
