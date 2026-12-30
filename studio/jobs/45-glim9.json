@@ -1,0 +1,1016 @@
+{
+ "kind": "tts",
+ "out": "studio/glim9/voice",
+ "items": [
+  {
+   "id": "001-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"What if your math homework was secretly landing a real spaceship?\""
+  },
+  {
+   "id": "002-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"He's changed his mind again!\""
+  },
+  {
+   "id": "003-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Three people are in there. Friday's homework is their landing.\""
+  },
+  {
+   "id": "004-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"I'm done. It's only homework.\""
+  },
+  {
+   "id": "005-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"They're drifting! Vance, you're his teacher! Get that book open! Why this kid?\""
+  },
+  {
+   "id": "006-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Nobody panic. And nobody tell him.\""
+  },
+  {
+   "id": "007-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"When am I ever going to need this?\""
+  },
+  {
+   "id": "008-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"Your teacher's here. She says she was passing.\""
+  },
+  {
+   "id": "009-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I brought a spare worksheet. In case you ran out of fun.\""
+  },
+  {
+   "id": "010-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"What were you passing?\""
+  },
+  {
+   "id": "011-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Your house.\""
+  },
+  {
+   "id": "012-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Why do I get extra? Nobody else gets extra.\""
+  },
+  {
+   "id": "013-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Nobody else needs it like you do.\""
+  },
+  {
+   "id": "014-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"Smooth.\""
+  },
+  {
+   "id": "015-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You have an eff. One more blank page and you repeat the grade, without your best friend, Theo."
+  },
+  {
+   "id": "016-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"He's sitting down.\""
+  },
+  {
+   "id": "017-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"In September, that ship's steering computer died.\""
+  },
+  {
+   "id": "018-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"So your desk lamp copies your page. Only your page. And the ship does whatever it says.\""
+  },
+  {
+   "id": "019-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Toast.\""
+  },
+  {
+   "id": "020-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"The most expensive ship ever, and it runs on a pencil.\""
+  },
+  {
+   "id": "021-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Is that a seven or a chair?\""
+  },
+  {
+   "id": "022-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"Seven. His chairs are neater.\""
+  },
+  {
+   "id": "023-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"It has studied your writing all year. Now it can't read anybody else's.\""
+  },
+  {
+   "id": "024-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Question nine. You don't know. So you say so.\""
+  },
+  {
+   "id": "025-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"A shut book lets go of the wheel. The truth holds it still.\""
+  },
+  {
+   "id": "026-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Oh, that's lovely.\""
+  },
+  {
+   "id": "027-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Why is she still passing?\""
+  },
+  {
+   "id": "028-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"No idea. She likes my noodles.\""
+  },
+  {
+   "id": "029-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"You think Ms. Vance hates you.\""
+  },
+  {
+   "id": "030-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"I got it right, and you still took points off.\""
+  },
+  {
+   "id": "031-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Forty what? Forty miles? Forty ducks? You never write the units.\""
+  },
+  {
+   "id": "032-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "In nineteen ninety-nine, NASA lost a spacecraft at Mars. One team used English units. Another used metric."
+  },
+  {
+   "id": "033-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"A whole spacecraft?\""
+  },
+  {
+   "id": "034-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"You lost two points. You got off easy.\""
+  },
+  {
+   "id": "035-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"He's thinking!\""
+  },
+  {
+   "id": "036-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Thinking is good. Lids on.\""
+  },
+  {
+   "id": "037-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"It's a dog.\""
+  },
+  {
+   "id": "038-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"That was half the spare fuel!\""
+  },
+  {
+   "id": "039-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"He's given it a tail.\""
+  },
+  {
+   "id": "040-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"What do I put in the report?\""
+  },
+  {
+   "id": "041-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Scenic route.\""
+  },
+  {
+   "id": "042-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"How do we make it stop?\""
+  },
+  {
+   "id": "043-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"It has to dry.\""
+  },
+  {
+   "id": "044-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"How long does juice take?\""
+  },
+  {
+   "id": "045-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"Is it apple?\""
+  },
+  {
+   "id": "046-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Do you mind?\""
+  },
+  {
+   "id": "047-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"He's asleep on us.\""
+  },
+  {
+   "id": "048-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "You'll wake him."
+  },
+  {
+   "id": "049-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"He's drooling on question four.\""
+  },
+  {
+   "id": "050-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"Everybody go home. Quietly.\""
+  },
+  {
+   "id": "051-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Goodnight, kid.\""
+  },
+  {
+   "id": "052-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"The pool closes at eight. Are you coming?\""
+  },
+  {
+   "id": "053-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"I've always got homework.\""
+  },
+  {
+   "id": "054-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"Me too. Extra spelling. Until I'm thirty.\""
+  },
+  {
+   "id": "055-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"I'll do one. I can do your writing. You just sort of fall over.\""
+  },
+  {
+   "id": "056-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"It won't take it. Question five says banana. With an extra na.\""
+  },
+  {
+   "id": "057-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"That's not him. He would have drawn it.\""
+  },
+  {
+   "id": "058-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"Vance! There's a second child!\""
+  },
+  {
+   "id": "059-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"He's allowed a friend.\""
+  },
+  {
+   "id": "060-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Question six. I don't know this one.\""
+  },
+  {
+   "id": "061-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"So guess. Everybody guesses.\""
+  },
+  {
+   "id": "062-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"You have never guessed. Not once.\""
+  },
+  {
+   "id": "063-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Ninety. It looks like an answer.\""
+  },
+  {
+   "id": "064-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Hold on!\""
+  },
+  {
+   "id": "065-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"That ship had three legs to land on. Now it has two.\""
+  },
+  {
+   "id": "066-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"He guessed.\""
+  },
+  {
+   "id": "067-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"See? Nobody got hurt!\""
+  },
+  {
+   "id": "068-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"Can he fix it?\""
+  },
+  {
+   "id": "069-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"He doesn't know it's broken.\""
+  },
+  {
+   "id": "070-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"The pool was great. You did four cannonballs. You haven't thought about question six.\""
+  },
+  {
+   "id": "071-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Question six. Did you guess?\""
+  },
+  {
+   "id": "072-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"It's one question.\""
+  },
+  {
+   "id": "073-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Yes. It was.\""
+  },
+  {
+   "id": "074-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Vance? He wrote ninety, so we turned ninety. It took a leg off.\""
+  },
+  {
+   "id": "075-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"And Monday was thirteen. I still have soup in my ears.\""
+  },
+  {
+   "id": "076-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"The juice was worse.\""
+  },
+  {
+   "id": "077-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"There's an easy way to check. You really hope it doesn't work.\""
+  },
+  {
+   "id": "079-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"It's past his bedtime! Why is he writing?\""
+  },
+  {
+   "id": "080-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Oh no.\""
+  },
+  {
+   "id": "081-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"There are people in there.\""
+  },
+  {
+   "id": "082-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Three.\""
+  },
+  {
+   "id": "083-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"I broke their ship.\""
+  },
+  {
+   "id": "084-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"You guessed on your homework. The rest is my fault.\""
+  },
+  {
+   "id": "085-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Why didn't anybody tell me?\""
+  },
+  {
+   "id": "086-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"We told the experts. Their hands shook. So the ship shook. And it won't read typing.\""
+  },
+  {
+   "id": "087-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "And the eff?"
+  },
+  {
+   "id": "088-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Your answers were good. You left off the units. I could have let it go.\""
+  },
+  {
+   "id": "089-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Why didn't you?\""
+  },
+  {
+   "id": "090-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"If you passed, the extra homework stopped.\""
+  },
+  {
+   "id": "091-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"You told me he was struggling.\""
+  },
+  {
+   "id": "092-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"I thought I was bad at math. All year.\""
+  },
+  {
+   "id": "093-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I know. I let you.\""
+  },
+  {
+   "id": "094-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Do you even like me?\""
+  },
+  {
+   "id": "095-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I've had dinner in that car for eight months.\""
+  },
+  {
+   "id": "096-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"That's not what I asked.\""
+  },
+  {
+   "id": "097-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Then get somebody else.\""
+  },
+  {
+   "id": "098-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"It only reads you.\""
+  },
+  {
+   "id": "099-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Then you should have been nicer to me.\""
+  },
+  {
+   "id": "100-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"You pass, whatever happens Friday. You and Theo move up together.\""
+  },
+  {
+   "id": "101-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"What about them?\""
+  },
+  {
+   "id": "102-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"That's my homework. It always was.\""
+  },
+  {
+   "id": "103-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"You have no homework. You check twice.\""
+  },
+  {
+   "id": "104-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"You knew.\""
+  },
+  {
+   "id": "105-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"About the ship. I voted to tell you. Two hundred to one. I should have anyway. Sorry.\""
+  },
+  {
+   "id": "106-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"The ship still gets here Friday. Nobody is steering it.\""
+  },
+  {
+   "id": "107-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Vance, if he's stopped, leave him be. He's a kid. He got us this far.\""
+  },
+  {
+   "id": "108-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"Should I take the dog down?\""
+  },
+  {
+   "id": "109-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"The dog stays up.\""
+  },
+  {
+   "id": "110-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"What dog?\""
+  },
+  {
+   "id": "111-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Who is this?\""
+  },
+  {
+   "id": "112-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"It's the homework.\""
+  },
+  {
+   "id": "113-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Oh. Hello. You draw a very good dog.\""
+  },
+  {
+   "id": "114-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"I took your leg off.\""
+  },
+  {
+   "id": "115-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"You did. We had three.\""
+  },
+  {
+   "id": "116-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"What will you do? When you get home?\""
+  },
+  {
+   "id": "117-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Stand on some grass. Four years is a long time to look at a floor.\""
+  },
+  {
+   "id": "118-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Are you scared?\""
+  },
+  {
+   "id": "119-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Hugo is. I'm just holding his soup.\""
+  },
+  {
+   "id": "120-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"So. What are you doing on Friday?\""
+  },
+  {
+   "id": "121-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Homework.\""
+  },
+  {
+   "id": "122-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"I said nobody got hurt. It took their leg off?\""
+  },
+  {
+   "id": "123-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"I'm the one who wrote it.\""
+  },
+  {
+   "id": "124-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"I'm the one who said guess. Sorry, spaceship.\""
+  },
+  {
+   "id": "125-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"He seems nice.\""
+  },
+  {
+   "id": "126-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"The dog, the juice, one late-night loop. Fuel for one try! No eraser!\""
+  },
+  {
+   "id": "127-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Theo. Take the eraser outside.\""
+  },
+  {
+   "id": "128-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"I'm going to sneeze.\""
+  },
+  {
+   "id": "129-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "Tell his nose, no!"
+  },
+  {
+   "id": "130-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"You're welcome.\""
+  },
+  {
+   "id": "131-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"It's shaking. That's my hand. Why did you pick me? I'm bad at math!\""
+  },
+  {
+   "id": "132-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"In September, I asked your class a question with a number missing.\""
+  },
+  {
+   "id": "133-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"The whole class made up an answer. So did two hundred experts. You wrote: I don't know.\""
+  },
+  {
+   "id": "134-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I can land a ship with that.\""
+  },
+  {
+   "id": "135-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Questions one to seven are just turns. Tonight you know what they look like.\""
+  },
+  {
+   "id": "136-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Question eight is not a turn. It's how high they are.\""
+  },
+  {
+   "id": "137-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "Height! Sixty-two!"
+  },
+  {
+   "id": "138-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"Our screen says a hundred! One of us is broken! Get it wrong, and they hit the ground! Pick one!\""
+  },
+  {
+   "id": "139-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"Eighty-one! It's in the middle!\""
+  },
+  {
+   "id": "140-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I don't know.\""
+  },
+  {
+   "id": "141-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Good. I can use that.\""
+  },
+  {
+   "id": "142-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Oh, that's lovely.\""
+  },
+  {
+   "id": "143-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"Holding steady. At sixty-two.\""
+  },
+  {
+   "id": "144-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Sixty-two what?\""
+  },
+  {
+   "id": "145-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Miles.\""
+  },
+  {
+   "id": "146-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"A hundred what?\""
+  },
+  {
+   "id": "147-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"Kilometers.\""
+  },
+  {
+   "id": "148-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Sixty-two miles is about a hundred kilometers.\""
+  },
+  {
+   "id": "149-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"So it's the same height! You just didn't finish writing.\""
+  },
+  {
+   "id": "150-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"Brakes are on. That's five kilometers down, every minute.\""
+  },
+  {
+   "id": "151-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"How long do we keep them on?\""
+  },
+  {
+   "id": "152-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"All the way down. A hundred, divided by five.\""
+  },
+  {
+   "id": "153a-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It took it. Brakes off in..."
+  },
+  {
+   "id": "153b-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Twenty."
+  },
+  {
+   "id": "153c-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Nineteen."
+  },
+  {
+   "id": "153d-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Eighteen."
+  },
+  {
+   "id": "154-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Wait. Eighteen what?\""
+  },
+  {
+   "id": "155-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Seconds! Then no brakes, and we drop!\""
+  },
+  {
+   "id": "156-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"I've got it!\""
+  },
+  {
+   "id": "157-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Don't! One flip and we're empty!\""
+  },
+  {
+   "id": "158a-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Nine."
+  },
+  {
+   "id": "158b-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Eight."
+  },
+  {
+   "id": "159a-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Four."
+  },
+  {
+   "id": "159b-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Three."
+  },
+  {
+   "id": "160a-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "Twenty..."
+  },
+  {
+   "id": "160b-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "minutes."
+  },
+  {
+   "id": "161-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"The desert. Nice and flat.\""
+  },
+  {
+   "id": "162-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"On two legs? We'll fall over!\""
+  },
+  {
+   "id": "163-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Then it needs something to lean on. Something it can find in the dark.\""
+  },
+  {
+   "id": "164-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"Excuse me?\""
+  },
+  {
+   "id": "165-CTRL",
+   "voice_id": "pNInz6obpgDQGcFmaJgB",
+   "text": "\"Nobody lands a spaceship on a house!\""
+  },
+  {
+   "id": "166-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Next to a house. It can lean.\""
+  },
+  {
+   "id": "167-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Is that a house or a chair?\""
+  },
+  {
+   "id": "168-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"House.\""
+  },
+  {
+   "id": "169-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"Fine. But they take their boots off.\""
+  },
+  {
+   "id": "170-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Which one's yours?\""
+  },
+  {
+   "id": "171-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"The one with the nosy lamp.\""
+  },
+  {
+   "id": "172-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Nine hundred thousand miles since Monday. The last one is your street.\""
+  },
+  {
+   "id": "173-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"It's standing!\""
+  },
+  {
+   "id": "174-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Hello. You're smaller than your handwriting.\""
+  },
+  {
+   "id": "175-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"I didn't spill any!\""
+  },
+  {
+   "id": "176-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-HUGO",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-DOT",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "177-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You gave me a bee? I landed a spaceship!"
+  },
+  {
+   "id": "178-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"On a house.\""
+  },
+  {
+   "id": "179-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"Next to a house, he said.\""
+  },
+  {
+   "id": "180-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I'm sorry. I marked something wrong. All year.\""
+  },
+  {
+   "id": "181-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Can I have that in writing?\""
+  },
+  {
+   "id": "182-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Bad at math: zero days.\""
+  },
+  {
+   "id": "183-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I put the units.\""
+  },
+  {
+   "id": "184-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"So, no more extra homework?\""
+  },
+  {
+   "id": "185-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"No.\""
+  },
+  {
+   "id": "186-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"You could still be passing. Sometimes.\""
+  },
+  {
+   "id": "187-CAPTAIN",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Seven plus five?\""
+  },
+  {
+   "id": "188-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Twelve.\""
+  },
+  {
+   "id": "189-VANCE",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Twelve what?\""
+  },
+  {
+   "id": "190-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"I'm glad I only got spelling.\""
+  },
+  {
+   "id": "191-THEO",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"What does mine do?\""
+  },
+  {
+   "id": "192-SUB",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "\"He can't spell left. So we only go right.\""
+  },
+  {
+   "id": "193-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Now watch this one, because something's asleep under your house too, and only Mom knows.\""
+  }
+ ]
+}

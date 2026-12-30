@@ -1,0 +1,81 @@
+{
+ "kind": "tts",
+ "out": "studio/glim9/voice-takes",
+ "items": [
+  {
+   "id": "001-N-t2",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"What if your math homework was secretly landing a real spaceship?\""
+  },
+  {
+   "id": "003-N-t2",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Three people are in there. Friday's homework is their landing.\""
+  },
+  {
+   "id": "024-N-t2",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "\"Question nine. You don't know. So you say so.\""
+  },
+  {
+   "id": "066-CAPTAIN-t2",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"He guessed.\""
+  },
+  {
+   "id": "090-VANCE-t2",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"If you passed, the extra homework stopped.\""
+  },
+  {
+   "id": "093-VANCE-t2",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I know. I let you.\""
+  },
+  {
+   "id": "105-MOM-t2",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"About the ship. I voted to tell you. Two hundred to one. I should have anyway. Sorry.\""
+  },
+  {
+   "id": "133-VANCE-t2",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"The whole class made up an answer. So did two hundred experts. You wrote: I don't know.\""
+  },
+  {
+   "id": "140-VANCE-t2",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I don't know.\""
+  },
+  {
+   "id": "141-Y-t2",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Good. I can use that.\""
+  },
+  {
+   "id": "144-Y-t2",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Sixty-two what?\""
+  },
+  {
+   "id": "146-Y-t2",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"A hundred what?\""
+  },
+  {
+   "id": "154-Y-t2",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "\"Wait. Eighteen what?\""
+  },
+  {
+   "id": "180-VANCE-t2",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"I'm sorry. I marked something wrong. All year.\""
+  },
+  {
+   "id": "189-VANCE-t2",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"Twelve what?\""
+  }
+ ]
+}
