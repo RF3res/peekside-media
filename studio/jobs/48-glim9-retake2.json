@@ -1,0 +1,16 @@
+{
+ "kind": "tts",
+ "out": "studio/glim9/voice-takes",
+ "items": [
+  {
+   "id": "153e-DOT-r1",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It took it. Brakes off in twenty."
+  },
+  {
+   "id": "153e-DOT-r2",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It took it! Brakes off, in twenty."
+  }
+ ]
+}
