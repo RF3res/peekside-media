@@ -1,0 +1,136 @@
+{
+ "kind": "tts",
+ "out": "studio/glim9/voice-takes",
+ "items": [
+  {
+   "id": "019-HUGO-r1",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Toast.\""
+  },
+  {
+   "id": "019-HUGO-r2",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Toast.\""
+  },
+  {
+   "id": "034-VANCE-r1",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"You lost two points. You got off easy.\""
+  },
+  {
+   "id": "034-VANCE-r2",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "\"You lost two points. You got off easy.\""
+  },
+  {
+   "id": "035-HUGO-r1",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"He's thinking!\""
+  },
+  {
+   "id": "035-HUGO-r2",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"He's thinking!\""
+  },
+  {
+   "id": "056-DOT-r1",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It won't take it. Question five says banana. With an extra nah."
+  },
+  {
+   "id": "056-DOT-r2",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It won't take it. Question five says banana. With an extra nah."
+  },
+  {
+   "id": "079-CAPTAIN-r1",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"It's past his bedtime! Why is he writing?\""
+  },
+  {
+   "id": "079-CAPTAIN-r2",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"It's past his bedtime! Why is he writing?\""
+  },
+  {
+   "id": "107-CAPTAIN-r1",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Vance, if he's stopped, leave him be. He's a kid. He got us this far.\""
+  },
+  {
+   "id": "107-CAPTAIN-r2",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Vance, if he's stopped, leave him be. He's a kid. He got us this far.\""
+  },
+  {
+   "id": "145-HUGO-r1",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "Miles!"
+  },
+  {
+   "id": "145-HUGO-r2",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "Miles!"
+  },
+  {
+   "id": "153a-DOT-r1",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It took it. Brakes off in"
+  },
+  {
+   "id": "153a-DOT-r2",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "It took it. Brakes off in"
+  },
+  {
+   "id": "176-CAPTAIN-r1",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-CAPTAIN-r2",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-HUGO-r1",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-HUGO-r2",
+   "voice_id": "iP95p4xoKVk53GoZ742B",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-DOT-r1",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-DOT-r2",
+   "voice_id": "SAz9YHcvj6GT2YYXdXww",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-MOM-r1",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-MOM-r2",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-THEO-r1",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"Nobody touch the page!\""
+  },
+  {
+   "id": "176-THEO-r2",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "\"Nobody touch the page!\""
+  }
+ ]
+}
