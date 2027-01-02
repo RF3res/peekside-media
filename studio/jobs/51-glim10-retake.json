@@ -1,0 +1,16 @@
+{
+ "kind": "tts",
+ "out": "studio/glim10/voice-retake",
+ "items": [
+  {
+   "id": "098-GRANDPA-r",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "My... grandpa."
+  },
+  {
+   "id": "098-GRANDPA-r2",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "My. Grandpa made this."
+  }
+ ]
+}
