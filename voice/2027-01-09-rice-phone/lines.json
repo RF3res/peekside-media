@@ -1,0 +1,16 @@
+{
+ "voice_id": "8GmsjNWRZ3Rk8VmRpvBZ",
+ "lines": [
+  {"id": "v1", "text": "Rice won't save your wet phone."},
+  {"id": "v2", "text": "In a drying test, uncooked white rice came dead last."},
+  {"id": "v3", "text": "Apple now says it plainly: don't put your iPhone in rice."},
+  {"id": "v4", "text": "Tiny bits of rice can get inside and damage it."},
+  {"id": "v5", "text": "And water inside starts corroding the metal right away."},
+  {"id": "v6", "text": "So what works? Power it off."},
+  {"id": "v7", "text": "Port facing down, tap it gently against your palm."},
+  {"id": "v8", "text": "Then leave it somewhere dry, with moving air. No hairdryer."},
+  {"id": "v9", "text": "Wait up to a full day before you plug it in."},
+  {"id": "v10", "text": "The twist? A wet sponge left in open air lost almost twice the water of one buried in rice."},
+  {"id": "v11", "text": "So next time yours splashes down, remember..."}
+ ]
+}
