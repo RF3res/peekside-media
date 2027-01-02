@@ -1,0 +1,66 @@
+{
+ "kind": "tts",
+ "out": "studio/glim10/voice-takes",
+ "items": [
+  {
+   "id": "001-Y-t2",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm just saying. It's six-fifteen, and that man has ketchup."
+  },
+  {
+   "id": "002-N-t2",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That is you. That is your principal. And you honestly think you just saved him from jail."
+  },
+  {
+   "id": "006-GRANDPA-t2",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Says it right here."
+  },
+  {
+   "id": "071-N-t2",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He never lied for fun. Your grandpa cannot read."
+  },
+  {
+   "id": "073-GRANDPA-t2",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "For my grandchild, who spells beautifully."
+  },
+  {
+   "id": "083-DEV-t2",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "There is no ketchup law."
+  },
+  {
+   "id": "088-Y-t2",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "New rule! A gentleman never reads the last page!"
+  },
+  {
+   "id": "091-GRANDPA-t2",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "I cannot read it."
+  },
+  {
+   "id": "095-GRANDPA-t2",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Show me where it starts."
+  },
+  {
+   "id": "098-GRANDPA-t2",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "My."
+  },
+  {
+   "id": "105-GRANDPA-t2",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Enjoy... any... time."
+  },
+  {
+   "id": "108-GRANDPA-t2",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Misprint."
+  }
+ ]
+}

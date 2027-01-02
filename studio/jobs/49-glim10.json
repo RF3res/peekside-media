@@ -1,0 +1,536 @@
+{
+ "kind": "tts",
+ "out": "studio/glim10/voice",
+ "items": [
+  {
+   "id": "001-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm just saying. It's six-fifteen, and that man has ketchup."
+  },
+  {
+   "id": "002-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "That is you. That is your principal. And you honestly think you just saved him from jail."
+  },
+  {
+   "id": "003-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Let me tell you how you got here."
+  },
+  {
+   "id": "004-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Ketchup. Not after six."
+  },
+  {
+   "id": "005-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Why not?"
+  },
+  {
+   "id": "006-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Says it right here."
+  },
+  {
+   "id": "007-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "It does not say that. It has never said that. You could check. But who checks Grandpa?"
+  },
+  {
+   "id": "008-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "This man remembers every phone number on the street."
+  },
+  {
+   "id": "009-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "I do not write things down. I keep them."
+  },
+  {
+   "id": "010-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Never read a menu. It insults the cook. Ask what she is proud of."
+  },
+  {
+   "id": "011-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Glasses? And let my eyes retire?"
+  },
+  {
+   "id": "012-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "He won't wear his glasses. Don't start."
+  },
+  {
+   "id": "013-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Your mother signs the forms. I let her. It makes her feel tall."
+  },
+  {
+   "id": "014-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "I'm five foot nine."
+  },
+  {
+   "id": "015-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "You see? It is working."
+  },
+  {
+   "id": "016-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "One staple means maybe. Two means you mean it."
+  },
+  {
+   "id": "017-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "And when a person asks how you are, you answer. All of it."
+  },
+  {
+   "id": "018-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You write all of them down. It is your school project. On Friday, he has to read it out loud."
+  },
+  {
+   "id": "019-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "And the fox opened a bakery."
+  },
+  {
+   "id": "020-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Last night the fox was a dentist."
+  },
+  {
+   "id": "021-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Good books change."
+  },
+  {
+   "id": "022-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And you think, wow. We own a very good book."
+  },
+  {
+   "id": "023-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Monday, Mrs. Ortiz makes a terrible mistake. She says, 'How are you?'"
+  },
+  {
+   "id": "024-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm glad you asked."
+  },
+  {
+   "id": "025-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "and that was my left sock. Now. The right sock."
+  },
+  {
+   "id": "026-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Eleven minutes. You lose all of recess. And you feel great, because you did it correctly."
+  },
+  {
+   "id": "027-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "No menu, thank you. Mrs. Ortiz, what are you proud of?"
+  },
+  {
+   "id": "028-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Nobody has asked this woman that in twenty-two years."
+  },
+  {
+   "id": "029-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Is it me? Did I move you?"
+  },
+  {
+   "id": "030-ORTIZ",
+   "voice_id": "EXAVITQu4vr4xnSDxMaL",
+   "text": "It's the soup, baby. I've been cutting onions since seven."
+  },
+  {
+   "id": "031-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You don't hear that. You hear one thing. The rule works."
+  },
+  {
+   "id": "032-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "By Wednesday, they call you the Law."
+  },
+  {
+   "id": "033-DEV",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Who told you all this?"
+  },
+  {
+   "id": "034-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "A man who has never been wrong."
+  },
+  {
+   "id": "035-DEV",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Everybody has been wrong. I'm going to check."
+  },
+  {
+   "id": "036-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Wednesday. Supper. Six-fifteen."
+  },
+  {
+   "id": "037-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And your principal reaches for the bottle."
+  },
+  {
+   "id": "038-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Sir. Put the bottle down."
+  },
+  {
+   "id": "039-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I'm just saying. It's six-fifteen, and that man has ketchup."
+  },
+  {
+   "id": "040-DEV",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "I looked it up. There is no ketchup law."
+  },
+  {
+   "id": "041-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "It might be local."
+  },
+  {
+   "id": "042-DEV",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "There is no ketchup law. Anywhere. Not even Canada."
+  },
+  {
+   "id": "043-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Two hundred people. Laughing. One of them is a baby. Even the baby gets it."
+  },
+  {
+   "id": "044-BELL",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Printed! Lovely. One for home, and one for the stage. Tomorrow, Grandpa reads!"
+  },
+  {
+   "id": "045-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You made it all up."
+  },
+  {
+   "id": "046-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "I made some of it better."
+  },
+  {
+   "id": "047-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Everybody laughed at me."
+  },
+  {
+   "id": "048-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "How many is everybody?"
+  },
+  {
+   "id": "049-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Two hundred. And a baby."
+  },
+  {
+   "id": "050-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And right there, you decide something. A mean something. He is not getting out of this. Tomorrow, he reads every fake rule to every one of those people."
+  },
+  {
+   "id": "051-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "It is bad luck to read about yourself."
+  },
+  {
+   "id": "052-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "You just made that up."
+  },
+  {
+   "id": "053-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Read it to me tonight. To check your spelling."
+  },
+  {
+   "id": "054-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "So you read it to him. He asks for it again. Then again. He must be very worried about your spelling."
+  },
+  {
+   "id": "055-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Rule six. A person must be pacific."
+  },
+  {
+   "id": "056-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Then you write page seven."
+  },
+  {
+   "id": "057-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Two staples."
+  },
+  {
+   "id": "058-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "This is the one for the stage. Make him read every page."
+  },
+  {
+   "id": "059-BELL",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Lovely!"
+  },
+  {
+   "id": "060-BELL",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "See you at one! All morning I'm picking up two hundred cupcakes."
+  },
+  {
+   "id": "061-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Two in the morning. You want a glass of water. That's all you want."
+  },
+  {
+   "id": "062-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Rule one. Never read a menu. It insults the cook."
+  },
+  {
+   "id": "063-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Aw. He's practicing."
+  },
+  {
+   "id": "064-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Wait."
+  },
+  {
+   "id": "065-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Rule two. Glasses are for eyes that have given up."
+  },
+  {
+   "id": "066-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Rule four. Your mother signs the forms."
+  },
+  {
+   "id": "067-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Word for word. Your words, your order, even the one you said wrong."
+  },
+  {
+   "id": "068-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "and that is why a person must be pacific."
+  },
+  {
+   "id": "069-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You meant specific."
+  },
+  {
+   "id": "070-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "The menu. The glasses. The fox that keeps changing jobs. The forms."
+  },
+  {
+   "id": "071-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He never lied for fun. Your grandpa cannot read."
+  },
+  {
+   "id": "072-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He left school at nine, to work. And he has been very, very interesting about it ever since."
+  },
+  {
+   "id": "073-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "For my grandchild, who spells beautifully."
+  },
+  {
+   "id": "074-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You could go in. But then he'd know that you know."
+  },
+  {
+   "id": "075-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "And then you remember. Page seven. In a yellow bag. At Mrs. Bell's house."
+  },
+  {
+   "id": "076-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "You have no idea where Mrs. Bell lives. You honestly thought she lived at school."
+  },
+  {
+   "id": "077-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "One o'clock. Mrs. Bell gets there at one. So does your grandpa."
+  },
+  {
+   "id": "078-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Mrs. Bell! Page seven!"
+  },
+  {
+   "id": "079-BELL",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "It's lovely! Sit down!"
+  },
+  {
+   "id": "080-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Never read a menu. It insults the cook."
+  },
+  {
+   "id": "081-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "When a person asks how you are, answer. All of it. Bring a chair."
+  },
+  {
+   "id": "082-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Ketchup. Not after six."
+  },
+  {
+   "id": "083-DEV",
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "There is no ketchup law."
+  },
+  {
+   "id": "084-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Not for you."
+  },
+  {
+   "id": "085-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He is killing. Six pages, not one mistake. They love him. You might get away with this."
+  },
+  {
+   "id": "086-BELL",
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Oh, there's one more page!"
+  },
+  {
+   "id": "087-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "He has never heard this page. There is nothing in his head for it."
+  },
+  {
+   "id": "088-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "New rule! A gentleman never reads the last page!"
+  },
+  {
+   "id": "089-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "No."
+  },
+  {
+   "id": "090-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "No more of those."
+  },
+  {
+   "id": "091-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "I cannot read it."
+  },
+  {
+   "id": "092-MOM",
+   "voice_id": "XrExE9yKIg1WjnnlVkGX",
+   "text": "Dad."
+  },
+  {
+   "id": "093-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Forty years of forms. She did not know."
+  },
+  {
+   "id": "094-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "You sign very nicely."
+  },
+  {
+   "id": "095-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Show me where it starts."
+  },
+  {
+   "id": "096-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Nobody claps. Nobody coughs. Not even the baby."
+  },
+  {
+   "id": "097-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "Two hundred people wait, the way you wait for someone important."
+  },
+  {
+   "id": "098-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "My."
+  },
+  {
+   "id": "099-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "I wrote that to get you."
+  },
+  {
+   "id": "100-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "I gathered. You stapled it like you meant it."
+  },
+  {
+   "id": "101-Y",
+   "voice_id": "bIHbv24MWmeRgasZH58o",
+   "text": "Grandpa... how are you?"
+  },
+  {
+   "id": "102-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Embarrassed. Lighter. My left knee is complaining. Hungry. Proud of you."
+  },
+  {
+   "id": "103-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "That is not all of it. We will need a bench."
+  },
+  {
+   "id": "104-N",
+   "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+   "text": "One month later. Six-fifteen."
+  },
+  {
+   "id": "105-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Enjoy... any... time."
+  },
+  {
+   "id": "108-GRANDPA",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "text": "Misprint."
+  }
+ ]
+}
